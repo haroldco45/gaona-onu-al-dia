@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T01:08:07.749Z",
+  "actualizado": "2026-11-29T09:16:24.703Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -43,14 +43,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Francia pide una reunión urgente del Consejo de Seguridad de la ONU tras los ataques rusos contra embajadas en Kiev",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdnN1dXM4ZzIzd3lRYmFmVWM1aG9mMjNzUURFcmI1WEsyck9EN0xGMThxSjRrQ1g4X282aDg4a29mSDFYTFNKeHZpd1VWdmhOWjFJMmFkT1UxNlY0b3ZGNFRRNURXendLdW9VREQ5N3VaQmE5dndzbF9LcjVoQXRpbnJxNnl3Zko2aG1MWjRnNnpuMS0tTnY4cTcweHhnLTc3VUlIeVpRV19NVlZjZi11al93ZGI4YkVVUjVTMDZpVW1UdnhHQlhySk5JRVZNTWVGNUNpcnpwTW84R2J3M3l1NEdsZWIwSXc5ZUlBalg2QnhsRUUtZGVCUg?oc=5",
-      "medio": "France 24",
-      "fecha": "2026-11-20T12:48:17.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
       "titulo": "JEP y ONU se reúnen para abordar los desafíos de la implementación del Acuerdo de Paz en Colombia",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzFDclE4N3pyWGxFakMxR2RPRzc3Y25mYV9YUmc0eTZoMXFZc3NWbTdheS1La3AxMTFSdE9wVUNlTVpWMVdPNzdFUFIzT1oySFU4NElzamsycG9LSDdGVkVUQWdBdmhJQURMVTAyRW13R3lENnFpcFFoeWpqOUVtQzliOXRINVJaal9SeVN3MndKRkpPanZvM1pQaHZDTHlraFFCTkZJcFRJalhzcDZQWGgySllXMHlFZVczbXRJbDQyMmNkWEJvNldDNXHSAeABQVVfeXFMTjR4UTB3N0J3cWgyMDQ0Ylo5ZFBUZHkwNWpJcnM2RVNKZW1sdFdzRTl5VVl4LVo3Zzlud05JUlBNNlB4YzNqNUZqZ2gxR0tWZkVkNUR0eFh3aG1DVjV5dXdVbWJvM1hoMXRqNDBEU2M2NDV5NHRmSTlMZU5oOU5BWmJMc2pMeFo0RWo3a3g5Sk9TcmNUWFc0c0tqOUpRdVVZS09oV1F3TVNHNFVQaXlVM0dwa0xEVm8ySkRaNmFYWFVoMUxwYk01WW42SnZNbjVaWDVVNWIzd0FIMkhHVVJWb2M?oc=5",
       "medio": "Caracol Radio",
@@ -67,10 +59,18 @@
       "imagen": ""
     },
     {
+      "titulo": "Francia pide una reunión urgente del Consejo de Seguridad de la ONU tras los ataques rusos contra embajadas en Kiev",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdnN1dXM4ZzIzd3lRYmFmVWM1aG9mMjNzUURFcmI1WEsyck9EN0xGMThxSjRrQ1g4X282aDg4a29mSDFYTFNKeHZpd1VWdmhOWjFJMmFkT1UxNlY0b3ZGNFRRNURXendLdW9VREQ5N3VaQmE5dndzbF9LcjVoQXRpbnJxNnl3Zko2aG1MWjRnNnpuMS0tTnY4cTcweHhnLTc3VUlIeVpRV19NVlZjZi11al93ZGI4YkVVUjVTMDZpVW1UdnhHQlhySk5JRVZNTWVGNUNpcnpwTW84R2J3M3l1NEdsZWIwSXc5ZUlBalg2QnhsRUUtZGVCUg?oc=5",
+      "medio": "France 24",
+      "fecha": "2026-11-20T08:00:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "Aún no hay secretario General de la ONU: Grynspan y Grossi van por delante, pero son vetados por miembros permanentes del Consejo de Seguridad",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPeU5vd0F3SGtpZDVtdHFsVHVvVmF6ZGJUWVZwVHlQTHRjRzRJemZNUEJ3WlNkNV9PVll6RG5OSlR1dE9zSmRGQkJqRnFIWTE1aFlxcWpDSnNTZ3lnWC0zRUViYkpmTVFROUp2eGVfQTZWRVFfUHdLRHF0aUNxclNWeFdOQldRR0N2UVN3eXc1UzVuczV2ZTJ5UnRXTERKTUhvQlBHYWoxTEk0Yk96aURjWE9FQ19RRjVDN0lKdU94X002akp2TnI2ZW9PZHA2cjhWR3BHQUhib2F5MTd2a1J1TGRYaXA1T1FTMnN4Z216N05WNkpFd3FHOS1PQkZpNFQ5bDZZa0VlYjJBTlUydG9fazJhQXlpNExmakHSAbQCQVVfeXFMT08tVWxLY2FBVEpvRWxLbHl3RVVab2tLT1hVM3RteEI5ek1Ib3FpUjFTejVNSHdldE1nbzcyOFRLY3h5aXkwbTlqS0w2cmF3SFNuZllkcEtrU2ZaaGdsbnFFUkRZOVl1MzdYNjduYzNpN3lEUkNxUV8zcEFBSjhPNnp0VElmdFRSbWprdW96RlJwNGNudTBJUFdiN09EZThkbzhCdjVKY19ZS0JtVXFBTHVjTmtXWU1aS3pnN1YxUXh3aW9RaVUzYUpXV2JGNjlfSU1HYm5rVWh1UWFra25ZV0w3X0luYnN1aUtZSEpjVi1uZzVtOEZWNG5Ia2s3RGh2SWlMNFM3VDBrQVBlWkVWVi1UMG9aYW5oeFFCSWQ0RFhvTUhYaDJEWGpBYzYtUW85dkVFamY?oc=5",
       "medio": "Infobae",
-      "fecha": "2026-11-20T11:48:00.000Z",
+      "fecha": "2026-11-20T08:00:00.000Z",
       "resumen": "La incertidumbre diplomática continúa, pese a la cumbre que protagonizaron Trump, Xi y Putin en China, adonde reclamaron que se hicieran reformas estructurales al foro global ...",
       "imagen": "http://www.bing.com/th?id=ONUT.CB0Om0XhCOry6U_lq4OUvg&pid=News&w=640&h=360&c=7"
     },
@@ -172,8 +172,8 @@
     },
     {
       "titulo": "Colombia votó en contra de resolución de la ONU que exige a Israel detener la explotación de recursos palestinos",
-      "url": "https://cambiocolombia.com/poder/articulo/2026/11/colombia-voto-en-contra-de-resolucion-de-la-onu-que-exige-a-israel-detener-la-explotacion-de-recursos-palestinos",
-      "medio": "Cambio Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2FpOFVVcm9YYWpFUnZEVm1yNlJFNzBPYW5iTl90ZHZjUWEtZW0zc1VvNmhtLXhFYlZ4bElKUFR3bGpPa2cydzFzaGhtWl9XaTFFYmRiUDZuMVhRcmVFNG5iMGYyWWdySFkyZnA2VlZUS0E1RkM4eDFlZUVQSkxIZGk1djVJLVJ4VjUtV1FySzRxaXFFanAxR2ZzY2VvRVljdzBHd3BiRDlZYzh4TUpIT3pKclhoRUlZQkJyVktCdzlQNFAzSGRfV3hFQ3c4dFpPcjhlaGFqZEZpRnZSOC1xZ1pFb0c5Nm1XcTVMVG9xSFJGSVR6?oc=5",
+      "medio": "CAMBIO Colombia",
       "fecha": "2026-11-13T08:00:00.000Z",
       "resumen": "Colombia votó en la Segunda Comisión de la ONU contra la resolución que exige a Israel cesar la explotación de los recursos naturales en el Territorio Palestino Ocupado y el Golán sirio.",
       "imagen": "http://www.bing.com/th?id=ONUT.1tFZ-gW51RC_LKWR8pCyEA&pid=News&w=640&h=360&c=7"
@@ -265,6 +265,14 @@
       "fecha": "2026-11-10T08:00:00.000Z",
       "resumen": "Un total de 37 académicos y académicas que estudian la memoria, la justicia transicional y los procesos de paz publicaron una carta abierta dirigida al embajador de Colombia ante la ONU Mauricio Gaona ...",
       "imagen": "http://www.bing.com/th?id=ONUT.1tFZ-gW51RC_LKWR8pCyEA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "La ONU cuenta 328 civiles muertos en Ucrania en septiembre: su plan de invierno busca ayudar a más de dos",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OckRDTGhHOEVfNllHX2RLeWh1Y0FYUGljYkN4UmJoaUd5dUNSb284VVhqLTlTSVhYQ1JzT3F6WmtGX1RwV19YOTVRRUNHZW11U2dWWnJDXzdWY3B2eDdXN1FVWdIBY0FVX3lxTE1OckRDTGhHOEVfNllHX2RLeWh1Y0FYUGljYkN4UmJoaUd5dUNSb284VVhqLTlTSVhYQ1JzT3F6WmtGX1RwV19YOTVRRUNHZW11U2dWWnJDXzdWY3B2eDdXN1FVWQ?oc=5",
+      "medio": "Más Colombia",
+      "fecha": "2026-11-10T01:03:18.000Z",
+      "resumen": "",
+      "imagen": ""
     },
     {
       "titulo": "Académicos cuestionan a embajador ante la ONU por críticas al Acuerdo de Paz",
@@ -630,14 +638,6 @@
       "titulo": "Jefe de misión de verificación ONU responde a críticas sobre el acuerdo del embajador Gaona",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTExhcUVkN2tpSTR0cUo2REVobDhiUHhNdXNkMWFpaHk4aUxnX1lTNDFET3dpR0Y3QUhDSE5kbmx0TFlneVlpS3QwTG1Udmg0QkdmR3c2a3ZHMFo4UEN5dDZrc3l4eUJ1dDBvejRUV3dRMkFIVHVkVlh3UjBEMi1halpfTTVzcS1aUGFJZGRDRUVQam5HRGJzOXR5SHkwMnFrUnQxTnhqZ2dzU2hMVUR0NEZwX1VabHZnTGNscWdRbFB4SXJoa2FzbWEtSTIydnJoZERZdE42UV9FV3Q4eFVQeXV2MllnQWhLUGNRWjZvVEhQdlN4NUtZaFNuUEMtbEnSAZMCQVVfeXFMTk8wS0hyQTlxZ1pTUGpwaXc2eXJad2V4eGZsazNmWEtvb2w2bEpULUxrN2w2ZGhPV3hlZEZCTWU4N0F5aFBwT29BekVVeVpaLVZZWUV3YjUzLXM0b2sxa3NKT1BWNzFKVXdiQV94Um05RkJSRWNUWVQ3VXhWSndWNW9zRFNKY3JnV1llYmJWQ3pIX3ZyX3VVeTRfQ3V6NXlrM1p6ZVVVa0JuYmw3NC1ZZ1Y0b0NranJFakJYQWF5NUIwLWVxbHRYZUNMMnU1a2J2U1plWVVJdDVRVkJtbmZ5QVpzUHVPbjl1aWlacWtjdFAwZnlpTldlcFI0NjU0Uk5aaUtKNlhTZ0h3Ri1RSnNxeVNXVmM?oc=5",
       "medio": "El Espectador",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "“Sí es un éxito”: Miroslav Jenča de la ONU responde a la polémica por el acuerdo de paz con las Farc",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGlPZ0FtQTE5TGJKMVFIODRrRjVTWUQxYXRKRUhHLVBQY1pzRFdfLTVJS2laTkRTSDZDeEtUYmZvbmRhR1ZveGQxaXAwSUExRWNwRVdrUEV6TUpjSFVJZ3dqZjZiNFoyS1ZBSnE3MGxJR2VWa1JXNDBhU2xKTjJPclRDcWRLeU0yZlFyYjNHdFVDVy01SUlwdnJrVjNTV1FULXV0WlJWTVlZamtKWXo5NGt6NnlLZ0dndVB2SzIyQUZtVUFrX3c1UEVzSFBnWWdqbDMwcHl6anFDM0Uz?oc=5",
-      "medio": "Revista Semana",
       "fecha": "2026-11-06T08:00:00.000Z",
       "resumen": "",
       "imagen": ""
