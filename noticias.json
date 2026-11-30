@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T00:39:22.736Z",
+  "actualizado": "2026-11-30T09:40:26.165Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -15,6 +15,14 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rb0dxd1pKSTJzZHc5UFVnSG90TXJxb1dJMlNQcXFuXzRfQldWR01CblNlOXFmTkRNR21hRG1UVUxlUi1rTjRCbVE3bjVkZ09zLTNJeHhBeUp0SU1NV0JHRWx6cm5xVE5EYWRyTQ?oc=5",
       "medio": "teleSUR",
       "fecha": "2026-11-25T19:34:28.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "La intriga aumenta mientras la ONU lucha por elegir a su nuevo líder",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2Q4SGk5OHluUnZwQkJ1amg4TnVZRnhYZzFUZVZSQlRZMTFualVGenl3ZjFoMjFOLU12bFhUcWtaRUJkdFpfQ1FtemJtbnhlTV9xX2xqdVFYN2FXV01reTVISVRIR2NJZ08taDY4NHVQdDdFbXFDRXdjaHFwbDc5OEJMSE9yREZXaXRud2hvdDEyLVdrOUg4SjduTnRKT3h5UU9JOFRIcUp1ald4QldBRW5fc3FkakcydHfSAdQBQVVfeXFMTzNhV1NOYmF0VTh2ZW9wMGdkWU44aVhndWtkZEVZanozTDJFTU4xYkc4c1MtVUFGdVNvSE85TU1Nc1NIQXJsc1A4V1hGM2NpeHRqenVjdnhkVXJjclh4bzMwVVRfN294aEpLazFxS0VKQUNpeEdjV0p6SkN1dzBmTFVpN1lSTmtweFBiR3hRU0VrekJOWF96YVExOFdkNTI1elZhODdGWGdXb2F5X3A2LUdkSXZJM0NBVGZrUmkyNDI3OFJvV3ZxY01zWE5wdVhZWDJOalg?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-11-25T05:35:00.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -39,6 +47,14 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFIyVkF2a2xWOFEyYzNoRE9jOG94RllMOXpIMUpHNlhpdm90Mk5fY2tGdEtMVC1GUjlqdFV2cUlGWC0yanZzQ2g3czFuQzc4UlJ4LW1pM2dLRVZESTZEbjBtanRtQUc1WDNGLXhDeVZScFliekZXZDM0RDVRSEJYQld0bXNHcFo5c0NUWG9qb0lnbEVvU0VuUkg0eHNVNTBQbnFhS1lVZW5WZw?oc=5",
       "medio": "La Linterna Azul",
       "fecha": "2026-11-24T05:20:46.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Director Ejecutivo de WFP advierte al Consejo de Seguridad de la ONU que un “triple cuello de botella” está agravando el hambre",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlhRT2gxOUhMdjJBRVpJUlNsV0hrQXU5UVpFVmM0REw5bDhJX0tobThsZUp1aTVJUkhBX0l2YlJLazRJMVFBYWc4NlJfNmZTV3VnMWVVSjRHdzBpRjd5OVdJU0ktNkRuR1dobjJMWnljNjQxb0dsejRtWU5fQ1piWjlCbTFsd29SMlVYNXpvQ2xLcFEwN1FHQzkxRUpkRGpZMnI1LS1VV1Nta21Sd1FkRW9HZmlEOU1KOWc?oc=5",
+      "medio": "UN World Food Programme",
+      "fecha": "2026-11-23T12:00:00.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -499,14 +515,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.HnvYYL3w0vPIh0Go3o4bvw&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Misión de la ONU puso en marcha su mandato con el reto de mantener presupuesto y presencia territorial pese al nuevo recorte de funciones",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTmxqSWNPMTMtT0VvUFZCQWF1LS1SYWlNMmpaUkk3NV9SVWJlZk1yMC1vZlBvazRBOWJkbDFGSjFUdVZwWERxeWhDWG1PckpTdEdsLXIwYWlZTjhETklQMUk3UnBLTl9vanR6OHVYSUpaWWMyQU9pVVhSRXV4MFNSZFk5d2VidU1PWkpBODZsb1B4bTBNbTRVQjFPOGFxaXotVlZKaGx1QkRIUzB1ZDFvN3RTZVluaDRoV0Z4U3BSdDVia19YUEFHYWphckFJNC03SkJFbVZFMWNvblpiWmIyeW9mOTB5dlhoTFR4eHU1djdzdndYOTQ1UzdiS2xXMnRQVGN1WmxXNHZOejhVbFNBMEJUQ2hNYXdjTVpHaFJ5RdIBpAJBVV95cUxNUEhhOG1fMmE4cTN2ZUg5YzZKWFowZzR1b1FINUMxN2xwRFA4S196VktveE11N2NCbXo1djFVX0N3aE0yZFFWcXowVWV6U3JHX19oNXN4aktYVDhBZzM5azhPSlM3SnJLWVh4UjRVWDRWM1hMYTVKT1VNdE5lUjRHRnA5TTFPQjRJN1VTZmEtSWdYLXFmaVM3eUxfYjkyMFlPTzAwR0NGYVNjVkNLX0VlVDlZblR5dXBZQk1PYXJNT29yakl5bjB6aTdwYldiM2VvT3EwWmpuSzdDN2UyM2pGclpUSVVSNlNpNVFsZThLWmo2Y3dJeWo3Z2N6Vm1KWEp2bVBuQVJDZ0trb254YmdDY2Nia21RaXFvendqVHRuZUh5enVR?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-06T11:44:42.000Z",
-      "resumen": "El jefe de la Misión, Miroslav Jenča, afirmó que el organismo internacional valora los avances de la paz pese a postura crítica del Gobierno.",
-      "imagen": "http://www.bing.com/th?id=ONUT.5ZqRNTHm3w5qvTBZnOc2MQ&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "ONU: Nuevo mandato en Colombia, presupuesto y reforma rural",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1c05MdkcwUl9DUklHaURTLUpOVWVJdDdqMnE4UVoyZnc3bkZOdzAyTmZyYk91NGhpeWZELWhEZzBPNVlMeTJ5Vk5pQm15a3k2M3BHUC1SYUxFVTZGOXZlSDRqSTRnSlVzN2xhSEoxT3B2YTBfUzExeTFyZUFMZw?oc=5",
       "medio": "Estrella Digital Colombia",
@@ -529,6 +537,14 @@
       "fecha": "2026-11-06T09:35:00.000Z",
       "resumen": "Se refirió de forma indirecta a las declaraciones del embajador de Colombia ante Naciones Unidas, Mauricio Gaona.",
       "imagen": "http://www.bing.com/th?id=ONUT.uPulyoMg3FqQlvg76i73Kw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Misión de la ONU puso en marcha su mandato con el reto de mantener presupuesto y presencia territorial pese al nuevo recorte de funciones",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTmxqSWNPMTMtT0VvUFZCQWF1LS1SYWlNMmpaUkk3NV9SVWJlZk1yMC1vZlBvazRBOWJkbDFGSjFUdVZwWERxeWhDWG1PckpTdEdsLXIwYWlZTjhETklQMUk3UnBLTl9vanR6OHVYSUpaWWMyQU9pVVhSRXV4MFNSZFk5d2VidU1PWkpBODZsb1B4bTBNbTRVQjFPOGFxaXotVlZKaGx1QkRIUzB1ZDFvN3RTZVluaDRoV0Z4U3BSdDVia19YUEFHYWphckFJNC03SkJFbVZFMWNvblpiWmIyeW9mOTB5dlhoTFR4eHU1djdzdndYOTQ1UzdiS2xXMnRQVGN1WmxXNHZOejhVbFNBMEJUQ2hNYXdjTVpHaFJ5RdIBpAJBVV95cUxNUEhhOG1fMmE4cTN2ZUg5YzZKWFowZzR1b1FINUMxN2xwRFA4S196VktveE11N2NCbXo1djFVX0N3aE0yZFFWcXowVWV6U3JHX19oNXN4aktYVDhBZzM5azhPSlM3SnJLWVh4UjRVWDRWM1hMYTVKT1VNdE5lUjRHRnA5TTFPQjRJN1VTZmEtSWdYLXFmaVM3eUxfYjkyMFlPTzAwR0NGYVNjVkNLX0VlVDlZblR5dXBZQk1PYXJNT29yakl5bjB6aTdwYldiM2VvT3EwWmpuSzdDN2UyM2pGclpUSVVSNlNpNVFsZThLWmo2Y3dJeWo3Z2N6Vm1KWEp2bVBuQVJDZ0trb254YmdDY2Nia21RaXFvendqVHRuZUh5enVR?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-11-06T08:00:00.000Z",
+      "resumen": "El jefe de la Misión, Miroslav Jenča, afirmó que el organismo internacional valora los avances de la paz pese a postura crítica del Gobierno.",
+      "imagen": "http://www.bing.com/th?id=ONUT.5ZqRNTHm3w5qvTBZnOc2MQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "“Respeto y tomo nota\": la respuesta de la Misión de la ONU a las críticas del embajador Mauricio Gaona contra el acuerdo de paz",
@@ -603,9 +619,9 @@
       "imagen": "http://www.bing.com/th?id=ONUT.dwpDBUj2G5kqs2oPdR8mXA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "La ONU reivindica el «éxito» del acuerdo de paz en Colombia tras las críticas del Gobierno",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFQ2enhabjN6a1VabElmdkI0S2xLUnZlZmdTbnY0X0JyemlTaHpOcWNqd1dpelZLN2h1Mld1a21GY3VuU29OXzlpQk5UdkQxUm0yMGlWcU5CYUxjTWlISTZGdEUwUVFqc2dKZEMwamVUdndwS01RTXlGQkM3aWNUR296bHRsNnJheWpyVzRZa0c5MmlVUjFkMlBZVlBDTUJid3VjZll1Rlk5WUlzdDlSb2I1Q19xUUY0U2h4TWhQZw?oc=5",
-      "medio": "Eje21",
+      "titulo": "La ONU reivindica el \"éxito\" del acuerdo de paz en Colombia tras las críticas del Gobierno",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2RnV3NGbFVjbXJ1OWo1U3N6TFNhQXlOeDQzZGNDN2JYeWdqNVZZc3lQQjFkUTVWZUVoZHlUOE84Z2R3QkRJWmRoSUVoNk5yb1JpeThVR1VqZ1Bta1R0bGwybkJTWFNyekxjZ1dLNGI0TmxOeG5ac21NQ3cyS1RjR0ZsT3U2TUxyUjNzdzV3?oc=5",
+      "medio": "Yahoo",
       "fecha": "2026-11-06T08:00:00.000Z",
       "resumen": "Bogotá, 6 nov (EFE).- El jefe de la Misión de Verificación de la ONU en Colombia, Miroslav Jenca, aseguró este viernes que respeta las críticas del Gobierno al acuerdo de paz, pero subrayó que, pese a ...",
       "imagen": "http://www.bing.com/th?id=ONUT.wkWYaqUqiadguv4VI4SOyA&pid=News&w=640&h=360&c=7"
@@ -624,22 +640,6 @@
       "medio": "Revista Semana",
       "fecha": "2026-11-06T08:00:00.000Z",
       "resumen": "Mauricio Gaona ratificó el respeto mutuo y la disposición de seguir trabajando junto a la Misión de Verificación de la ONU. Siga los últimos detalles de la política en Discover, lo que solo acá puede ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "Debate en la ONU tras postura de Colombia sobre el Acuerdo de Paz: Misión de Verificación reafirma su rol e imparcialidad",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0l4VU5KWW1YQUdZeF9rZ0pwdWthUFhwVGNYQjVxM25zM3Z6M0FGa1JnTnp2ZktTRU14Ql96OFZnSWJiaDkwckszMmtGNU1tRF9hUC1PQ09IQ0JXbHVRT2NxbklBZkRoWXBpVzdRV3NzeXg2VE1BODZuZEoxZlNkd2h0ZHRTNHlYekRWSENTYlJwNWRrMU5aS3p3TC1GRGFRTW5aRjBYME9UVi1yMFVyTWZ3c29mNzEwQkE?oc=5",
-      "medio": "Pulzo",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Jefe de misión de verificación ONU responde a críticas sobre el acuerdo del embajador Gaona",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTExhcUVkN2tpSTR0cUo2REVobDhiUHhNdXNkMWFpaHk4aUxnX1lTNDFET3dpR0Y3QUhDSE5kbmx0TFlneVlpS3QwTG1Udmg0QkdmR3c2a3ZHMFo4UEN5dDZrc3l4eUJ1dDBvejRUV3dRMkFIVHVkVlh3UjBEMi1halpfTTVzcS1aUGFJZGRDRUVQam5HRGJzOXR5SHkwMnFrUnQxTnhqZ2dzU2hMVUR0NEZwX1VabHZnTGNscWdRbFB4SXJoa2FzbWEtSTIydnJoZERZdE42UV9FV3Q4eFVQeXV2MllnQWhLUGNRWjZvVEhQdlN4NUtZaFNuUEMtbEnSAZMCQVVfeXFMTk8wS0hyQTlxZ1pTUGpwaXc2eXJad2V4eGZsazNmWEtvb2w2bEpULUxrN2w2ZGhPV3hlZEZCTWU4N0F5aFBwT29BekVVeVpaLVZZWUV3YjUzLXM0b2sxa3NKT1BWNzFKVXdiQV94Um05RkJSRWNUWVQ3VXhWSndWNW9zRFNKY3JnV1llYmJWQ3pIX3ZyX3VVeTRfQ3V6NXlrM1p6ZVVVa0JuYmw3NC1ZZ1Y0b0NranJFakJYQWF5NUIwLWVxbHRYZUNMMnU1a2J2U1plWVVJdDVRVkJtbmZ5QVpzUHVPbjl1aWlacWtjdFAwZnlpTldlcFI0NjU0Uk5aaUtKNlhTZ0h3Ri1RSnNxeVNXVmM?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "resumen": "",
       "imagen": ""
     }
   ],
