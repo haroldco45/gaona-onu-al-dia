@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-05T08:17:21.041Z",
+  "actualizado": "2026-12-05T17:26:06.674Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Misión de Verificación",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nSk4zM2ZuWTVjQV9Rb3luN3p2RnJhYUZhNlhnVHVmMzBiQUZ6S0JiSldBeXowWVluN0U5aVpJZ0JxUmpTTzh3dW1qaUlYeUxGQy0xWDJMVHU3WU84b3c?oc=5",
+      "medio": "El Pilón",
+      "fecha": "2026-12-05T10:01:03.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Gaona, el constitucionalista de papel",
+      "url": "https://www.lasillavacia.com/opinion/gaona-el-constitucionalista-de-papel/",
+      "medio": "La Silla Vacía",
+      "fecha": "2026-12-05T09:16:00.000Z",
+      "resumen": "Gaona ahora reza el discurso de los Firmes por la Patria, y su crítica contra el autoritarismo y la impunidad parece insumo de hemeroteca.",
+      "imagen": "http://www.bing.com/th?id=ONUT.aFiIEVPUDcGCPkdT0CnWsQ&pid=News&w=640&h=360&c=7"
+    },
     {
       "titulo": "MinInterior y jefe de misión de la ONU en Colombia coordinan acciones para implementar el Acuerdo de Paz tras cambios en su mandato",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVZ6SUp5VEdEMVRvbmFUQVNuRUlKekxxaFg2azN4eUM1a3dSNFlXdW5nYWM0MVJLbXBPWThMRExCYkQ4YlRyajlaRl9mcnR2TVE5am52d0xWWjAtTVdfV2tfZDlvVlFVX2ZEbVRlYXZmSFhKU3l1UVY2TlMwR1lWMVpQOHo1dU1SdWdkZndNbldtY3BnTUVBVUtzdUU2MW0ydVNYdk5sbU9hRG1VRkFhbXlyN2lHVk5kdTV4c3NqbXAwTXdhRmxFamRB0gHPAUFVX3lxTFBISEFLTklMSHdrd0lDUEFOMjl3dG1XUngxbzMzWDZ1ZlNxLVktN3pWMUVybXFpLWtJNk1tNVoyU2hPNTVCTDdTaWs0bENBMjFiQlVpN0JnR2hrUGN2b1dETU9CMUpNdlV2TXR6Nk1uSGVwTU1DU0swdTg4cHBxRzU0RERXNE9SajBMWktpSy1xSDFrR09idl9VM0xsb281ckxWSE03X0hxeVdNR2pwRm44UnJmS1hDRUxGRWNoRFA2aDVLWUJMQTd4ck9OZXZ4WQ?oc=5",
@@ -16,7 +32,7 @@
       "medio": "El Espectador",
       "fecha": "2026-12-04T15:06:00.000Z",
       "resumen": "El ministro de Interior se reunió con el líder de Misión de la ONU tras la ratificación del mandato de la organización hasta octubre de 2027.",
-      "imagen": "http://www.bing.com/th?id=ONUT.ek8aoRHZ6C-M492Eb9Voug&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.FINTUnTzT3UG0XuhPnS05Q&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Juez de Bogotá ordenó al embajador ante la ONU, Mauricio Gaona, desbloquear a un periodista en X",
@@ -28,8 +44,8 @@
     },
     {
       "titulo": "Juez ordena desbloqueo de periodista por parte del embajador colombiano en la ONU",
-      "url": "https://uruguayaldia.com.uy/juez-ordena-desbloqueo-de-periodista-por-parte-del-embajador-colombiano-en-la-onu/",
-      "medio": "uruguayaldia.com.uy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalhNN01iZWZtYVlmWERncWtGdGtKTEU4UXVTMFlGUXhYMU9HNXdueERDN3RMczM3YUFRV2dsOVhHQ0Z1T2txbl9zY0hzTFljWlRSRTNwdERra3JYV0czSEJYWmZkdkVuWkp3MmhJY1VpdXFscF9WdFVib1JkcHhyMkZVY3FtWDgzRnh3NWotTzJRWmJCeHV3QmhaVUJyVTJNN1lfSV9rbmI1Nk5kaFJJ?oc=5",
+      "medio": "Uruguay Al Día",
       "fecha": "2026-12-03T11:09:00.000Z",
       "resumen": "Un juez ordenó al embajador colombiano en la ONU desbloquear a un periodista en redes, protegiendo su libertad de expresión y acceso a información pública.",
       "imagen": "http://www.bing.com/th?id=ONUT.zU0CkJ8nvIG-ChCTUWrXtw&pid=News&w=640&h=360&c=7"
@@ -116,8 +132,8 @@
     },
     {
       "titulo": "Grossi continúa en carrera hacia la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0l2N2RPeVZOdjc0a0w4blgyOGsxZWtOeFo4dTNCX3o1SE43cGdYNkZ5MHVjOV9aQXZ4b1J5VUZxM1ZEWHNJX2VwTmQ3d3dCT2k4YTFfTjNwMHFZRG1PWkhMYUZ0cm5weXphSVhjMlFhbTN4NmItU2ZYWDZrTklVc3JrWTFXUEZQTTRWQzlZTWw1eUR1M2tyQ0FNSmFYMmY3Ym5RRW9hMjlkY1lKVWlzNDJST05UTEZsMDNKN1hmblYxSWkxNXBCUzJBUXh5V3NLdHl0S9IB4wFBVV95cUxPSzF0N1NUSEt3LUNGNUViWGNUd3lEdkVLSEZZTlpISUxEYV9QcUxKdTdEYWVyYjRMZnVtVE9XcjQ1WWtWdHp3bmZGSnZNQnYwUm5aSU1EMTE3d3dwRTBnb0hhamVyWURPQVpQSWNFZi13V2tUX29LRlNyTUVhY1pONzRNU3FKd1lOdmtXdnl4MGZLcWZKM09UUTlsaWwxQk8zU0lOOFBDY1p6a09TMjJKQTRrdHh1VlZnTFNhTXA1cjA0SFRfNl9GNFY1bENWUGp0UTZpdndmSDRQenFVRW5uWkxuQQ?oc=5",
-      "medio": "Agencia Noticias Argentinas",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXh6NUZZaDFMeEFtZXdTVHkwZ0staFlSUTFPVWZyVXVJZTBaVHJWbG1VSDVYcFgydENuZUtYNXl5aHNyN1pZSHdTbFp5Zjd4LVlXRDAwYzJTLThUWVFDVDB6d0ZXNndPZGNDY2xNNGJNeldEMUFEQ1NYUDJDS0cxdF80bXdsTVdxLUVFbERiMEJxcGNpOFQ1ejlzLVlzdzR1UjEyLUNn?oc=5",
+      "medio": "Tucuman24",
       "fecha": "2026-12-01T12:41:48.000Z",
       "resumen": "",
       "imagen": ""
@@ -625,22 +641,6 @@
       "fecha": "2026-11-08T08:00:00.000Z",
       "resumen": "",
       "imagen": ""
-    },
-    {
-      "titulo": "\"La gran falacia es que hay paz\": Mauricio Gaona por \"falencias\" del acuerdo con las FARC",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0JvMlctUThpQjUwOUtBQnR0dm15d0dxTnBBa0FnbXh2R2ptWnoxQ29GU19WT2NXcG9meWtUZUZlUWlqczBHWkF5NGx4MEwzVlJENFU2c2Y5Tm9lQkM1OFJNV1hvQ0tWTW5vR0FxN1E0bl9CUVllMkptd3p0ME9SdXpYRE5hbk1yMjdsbU5QUlpiWUZOQko1QlZTMEJWSmlyS2pVT05NSF9mS04y0gGsAUFVX3lxTFBqaElLQk1Ia0NQYTIwUzJVM3NyaVZaZ2VkbEpaNzl6dThsUnRIWS1vOXBzblFZejZoUDB2Ym14eWJrem9ZbUM5WjlGel9zeU1lVFdoMk83VlFGbzdVTFp0YWx1c1NPNjRJbFlHZk5iOWFjZnh1ajJCNDNBVE1tbGEwWWRiODlQcldoejVEbHJlbk5JT1JkZHV3TTFvenZ6bzZEQ0N0b1FWSE1fSEg?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-08T08:00:00.000Z",
-      "resumen": "Mauricio Gaona, embajador de Colombia ante la Organización de las Naciones Unidas (ONU), defendió sus declaraciones sobre el acuerdo de paz y respondió a las críticas del expresidente Juan Manuel Sant ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.N3MB3I0DxiIwNfByESyB0Q&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Los señalamientos contra el embajador de Colombia en la ONU: “Ha creado un ambiente de incertidumbre en la misión”",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX0l0MHlzQnJVXzBpN2xXenVNZFJIbE5VOTdSYk50X2NJTHBZcnFPT0ctTFE0a2h5SkdlWWt1bkNPaEJsbHdfRk1kLUVvZzZuVWFiTEdqaGJCdTZRSUNFTzF6MV80bnRCdEsydXNKc0xadlJBWlh4eWMyLUN0ZzJmdDh2dk1od0xiV2dnenlsNnNINExhYWtDbmhjS3pzRDBmTmZEZDVyMlpkcjM1WnhvUVBzRVBBTTlTOW9Gb0hweTBuaUFjQXI1cHBOelNEbmpBcW5YTjJsekVhbS1SbFozV3dFRjk2TWhrVGpsMVFtUkVlUGZoTEHSAYoCQVVfeXFMT0p6LVNSeWozNUExZ2FlNG5IM0kxRFFTaWlnRGFGR0cxcnBvYmY1MnpTVkh3T0tfUEROWmNXT2g5VGhiaFdVblNUZ1VSUmVibGxsMUY1dE9LTEdiaDRGTzBEUGNUV18wOWotRmF4RE5oNmxqTjR1NWY1SUhBdXBrNkQ5OGpfQ3prUWI2UHBnZy1ib0VtVFMwdjJrdFhnVG5LaElLcF9VWkVjMXdFSkRFMEdmdXFMZ3ZtSUNkcURoN2tBMzh5b1lKaExGQUp2UTNwUm9NSFJWTF9yc2FPaUV0cFpEMHdZV3BJSzBVajJ4Y0pKbjhZaHhsUmk3bjNUQ3RyV2NkOHp0VGlialE?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-11-08T01:30:00.000Z",
-      "resumen": "El repentino traslado de seis trabajadores, cuatro de ellos de carrera, pone en la mira al abogado Mauricio Gaona, que niega las acusaciones ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.ywYmXozWU_x7gCKWY-tc8w&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [
