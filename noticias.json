@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-17T10:26:47.201Z",
+  "actualizado": "2026-12-17T16:52:16.584Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Naciones Unidas sigue sin sucesor para Guterres tras once votaciones fallidas",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkRQYWIyS3NpQzI0ODRncFpnZDZUZ3VmSmNjdnh0LTJaT3JUS2FscTNSd2ZPZF8xV2Jxd1B5WnB0Qlp6S0huYTBxZEdCQmpBUUJkNGVoMzlIYmNOc2F3LU9BbUM3TXE1QlBuaVBNVVhqdU15TTFWLURaby1KMjRxQnZ3WHBUTE0xTGVGSEVOMmhhUktidVlMaNIBoAFBVV95cUxPalRxdXJ0VlBYNkd1WEZkbFNES1NvUGY4aGdQUFJ4VlN2T1VOWDNOQmtuWnMyNTBnaGFUUHU5WjhvdU84XzdqeDRzRGlRdndEUEYtUHdtVWdnaFNmTVZsOUNuM2xyRnB0YlBsdC15Mm5jRnNnSkZhbzZlRWxURER6MHhZdTJzX2Q0Q3BDZnNITnF1Zld1X01LVkhGV3BQMDF3?oc=5",
+      "medio": "CDN",
+      "fecha": "2026-12-17T12:43:38.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
     {
       "titulo": "Antonio Guterres planteó la posibilidad de designar un titular interino en la ONU ante la falta de consenso sobre su sucesor",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZEpWdTl2TWdCd19wQW5HQkFRSzJiOEtKUUtoclBwenFxSEZaNklPLVFjVGdMdlJydEZjbE9FVGF3NENuckhnWFJaeXEzVTdMRTRMamJzb1N5RHpkNUNvRDF1UUY0aC1DX1hsY1lOdkQyUlJrVm0tV2pYNTFjLTlmUEU0N3BCM0dLdEcyNFR1WUVNY2JBY1BtYXFGUXljVDhaWG0tWGVLekNGckdlX1JLeXNUVUxmOXU4ZEpiT2NWTEtMaFcwNTFnOUYxal9fNFdyaENfd1dha2lLcDlKNGVuV1k1d2FaQXo3UFhhY0E3UEZJZkgyT0dodTFqUXRZZVBHclZzNtIBnwJBVV95cUxNQzJ3NHpIMm9OYlUzWnN5RGVzMXVuTUZLeW1uQXdRLV84QXZKMmE0VkJpYUhpaW90WXFyV2VuRVFKQl96UjgzRjhsYmRnbkN4LWZlaEgxQnBMTHVSWGR3dF9IUXpKOTBpUXI1b0dma1BBX3Y2X21scTFOQmZVdW5zM25zTWN6ZkppR1E1YVNaZVdIV3ZiNGhqYnNIVjZ6dWt3SGNXU2l2eW9RZVBUM2UxclllZlNMYk9fa2RTX1RrSEk2eXdHN1M5NXo4MHB3Q1dOZ3FjUzZ6RTFxRmNJRGJnUmdEb1B5eFhkbVNWbV9XREFGbG55S2oyNDlRS25ocENvYUFzMElLdnY3eGZJR0JVSENDU2lMLU5mSDVuYzJCMA?oc=5",
@@ -16,6 +24,14 @@
       "medio": "Tenemos Noticias",
       "fecha": "2026-12-17T00:08:12.000Z",
       "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU aún no define el sucesor de Antonio Guterres",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEVtYVFybjRDSmRpZ05vYTFjd1RjLWZNVXhoUlBITDlVWFhueEFvMktBcF9RdzZJOUdHZWhLaWNqMWtNYjBTaWlHTFhQeDJtb3pLek9TTkE4RG9pcVVXbFZUOW9KR1Vuejc5eWE4SG5MQmhLVy1OODVlUG8tSkU2WlpIZ1lCRmpiRVdMclJwQ2VmbkJzbWc5OVhuclFEaG1HZ1YtZ2ZBbTExZw?oc=5",
+      "medio": "Escambray",
+      "fecha": "2026-12-16T23:19:00.000Z",
+      "resumen": "Este miércoles volvió a fracasar una nueva votación, en la que la costarricense Rebeca Grynspan recibió un buen respaldo pero también, el veto de Estados Unidos y Rusia ...",
       "imagen": ""
     },
     {
@@ -244,7 +260,7 @@
     },
     {
       "titulo": "De la Espriella se reserva decisiones clave de la diplomacia colombiana ante la ONU y fija nuevas reglas para su embajador",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS2I3SGlPOXpTSkNGNmo2VnFNSm1fakdQeU1NZGJJWXIyVnVkME92M01OQnBtb0Nkc0NTQThlbVZELTFBenk4aUROanFwOF90aE1BVHo0NXc2QlFKcHdNRWRkN3dGOF8xT00tTEczdnpZTFlGNlFTQkxwYU9WNHR0SWtJQnlESlA5dVBpSHhIYk1TaGJzY0pRdzVGeFhhTGNWd1oxQkVoc2QwanlhOHhDM2ZYdWZRTUV5a2lRcFFCcW5abkdJVjRoU0tOaDBUNW54LWFHd0NITkNaUjQ1TU1BRk1pV3Q4WTdEUXVnM3FwZDBPZ1RGZkE?oc=5",
+      "url": "https://diariolalibertad.com/2026/12/15/de-la-espriella-se-reserva-decisiones-clave-de-la-diplomacia-colombiana-ante-la-onu-y-fija-nuevas-reglas-para-su-embajador/",
       "medio": "Diario La Libertad",
       "fecha": "2026-12-15T15:27:00.000Z",
       "resumen": "El presidente Abelardo de la Espriella estableció nuevas reglas para el manejo de la política exterior colombiana ante la Organización de las Naciones Unidas ...",
@@ -468,11 +484,11 @@
     },
     {
       "titulo": "\"Ningún país está exento\": Gaona pide a ONU regular drones tras atentado a De la Espriella",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVg5a0JJSktENEdpQjg1djlLUTdmX05IMTZxNzJveHNEendPUDJxamRhdVRTTnpuNXRySS1feXFTZVZNWWJWRnludjZOV3lPb1J2bTZ3QTI3b2tTQzhNbmFjZVlZNzNGcEotM3h5WTVTTXdiZlFaVFNCMmR5d20yVGRYM3NBUnBlTjBLM2xZbFpQSURTZDkxWjNfbDRKWWEwSXNUMHQ5cVBzWFhBUlNDRW9LdXpwLVh0QWZaRzQwQXNIMklmckV1Z0ljb1UtUGozdEkxYjdXUWpjV05Bb3fSAfIBQVVfeXFMTlI2Y3RHaW5tVGhod2IzT2RoZzNwQ1RSdk9Kd3Y4Q3ptUm43QndhamU0VHEyUDl3Q2ltT2VhMDAxRWlIdnVaZGN1LV96UmcxZjBfZVFWWWVHT0FxSDlJY3FucTF2N0RZUjBrNUxhT0ZGcnF6dHpwNUdpWlMyaEczWUQ1Nmx0NURkWklTZXBGTVJ4LW9OSW8yckFmLXdZSFFmbGxZYVVsQ3lhbkRLeFlrS0VMTG52elBpVzZGTkh1Z2ktMlFST1draW5sSE5PSjE3VnFKM3pPOTNVbkZLTUJhNlhKaHRQdmFIc25PMnR5ak9udnc?oc=5",
+      "url": "https://www.elespectador.com/politica/ningun-pais-esta-exento-embajador-gaona-pide-a-onu-regular-drones-tras-atentado-a-de-la-espriella-en-pasto/",
       "medio": "El Espectador",
       "fecha": "2026-12-11T12:36:00.000Z",
       "resumen": "El embajador ante las Naciones Unidas, Mauricio Gaona, condenó el ataque en Pasto (Nariño) que dejó dos víctimas mortales.",
-      "imagen": "http://www.bing.com/th?id=ONUT.pMhsq6ifiWrmKoDKbEgJLw&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.0ordLqWbJlS6OwS6glN-0g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia pide ante el Consejo de Seguridad de la ONU regular el uso indiscriminado de drones tras el atentado contra el presidente De La Espriella",
@@ -604,9 +620,9 @@
     },
     {
       "titulo": "Juez de Bogotá ordenó al embajador ante la ONU, Mauricio Gaona, desbloquear a un periodista en X",
-      "url": "https://ifmnoticias.com/judicial/juez-de-bogota-ordena-al-embajador-ante-la-onu-mauricio-gaona-desbloquear-a-un-p/",
-      "medio": "ifmnoticias",
-      "fecha": "2026-12-04T09:43:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW81MW9XXzFHM2ZLdGxmOS12Wl9Gb2Vycld5c05xdy1lWmxtUVBSOG5ZWmN1dTZXd2N4Z04yanJwdjd0Snhtak5wTldVVHhrMjhVajR2TlgyTzFPMGl3QkRRaEVJMVg3WHJTTXV2ZTR6OUVmVTRiNFo2NjBQTFJya29ibURmRGVGbFdUdndHMWdmRllrUVpaRndiaDRpYm1TaDg5VmU3ZHVoNnVBQWFXcW16R3M?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-04T08:00:00.000Z",
       "resumen": "Un juzgado de familia de Bogotá amparó por vía de tutela los derechos a la libertad de expresión, a la libertad de prensa y a la participación en el ...",
       "imagen": "http://www.bing.com/th?id=ONUT.XpEfmUw_tIwdXbYLbA1UDQ&pid=News&w=640&h=360&c=7"
     },
@@ -625,22 +641,6 @@
       "fecha": "2026-12-03T11:09:00.000Z",
       "resumen": "Un juez ordenó al embajador colombiano en la ONU desbloquear a un periodista en redes, protegiendo su libertad de expresión y acceso a información pública.",
       "imagen": "http://www.bing.com/th?id=ONUT.zU0CkJ8nvIG-ChCTUWrXtw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Juez le ordenó al embajador de Colombia ante la ONU Mauricio Gaona desbloquear a periodista: el fallo defiende la libertad de expresión, la libertad de prensa y la ...",
-      "url": "https://www.infobae.com/colombia/2026/12/03/juez-le-ordeno-al-embajador-de-colombia-ante-la-onu-mauricio-gaona-desbloquear-a-periodista-el-fallo-defiende-la-libertad-de-expresion-la-libertad-de-prensa-y-la-participacion-en-el-debate-publico/",
-      "medio": "Infobae",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "resumen": "Un juzgado de Bogotá protegió los derechos del comunicador Juan Carlos Rincón Escalante, quien denunció que el embajador colombiano ante Naciones Unidas le había impedido interactuar con su perfil dig ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.V2XnY2Mi9NaOtQRiSfYKIA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "ONU en punto muerto por sucesión de Guterres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xN0RXSkUybHNUb01aVWo2a2hLYnhGX1Y5d1JvTkV5UWx0djBFWWlkM2J0ekZlajRYQmpkeVJPMzQ4bVNxRlZzN3NEcEhWX2NGWGNLRmJuOUU1RUZiNG5lZDFTSDdrMjhWcDVBVkIzbFQ0NHNNd3prQVJB?oc=5",
-      "medio": "Insular FM",
-      "fecha": "2026-12-03T03:27:15.000Z",
-      "resumen": "",
-      "imagen": ""
     }
   ],
   "videos": [
