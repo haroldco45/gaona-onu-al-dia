@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:19:02.910Z",
+  "actualizado": "2026-12-18T22:20:42.602Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -9,6 +9,22 @@
       "fecha": "2026-12-18T14:50:16.000Z",
       "resumen": "",
       "imagen": ""
+    },
+    {
+      "titulo": "La ONU aprueba retirada de cascos azules del Líbano",
+      "url": "https://www.msn.com/es-co/noticias/otras/la-onu-aprueba-retirada-de-cascos-azules-del-l%C3%ADbano/ar-AA2jTamH",
+      "medio": "DW on MSN",
+      "fecha": "2026-12-18T11:57:00.000Z",
+      "resumen": "La misión de ayuda y apoyo del organismo internacional se encuentra presente en el país árabe desde 1978.",
+      "imagen": "http://www.bing.com/th?id=ONUT.CLrEuBm9rk6gx5X_iCzZhQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU intentará elegir secretario general interino este lunes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3ZXeFVpcnFhTUtCbnd1cDRZZ09yUjdMeC04OFlzMzdqRmtzVERuNE00QktqVnpDcFJRblUyRUl4ZVZ6RzB2OGtoRVQxV0ZlTV9QZndjbk9CeUZUY1NWZVlDNzktTzFGMDNlT25lMnY3NXNIa2pGTnZ4OUxHSkdSeERCZUNxaDJKZ0EwdmU2aXpMUTY1ak1XT0JaeHFFb2JBeWEzWlpxLTRBYU4tRzFTTDBMdVFCLTVnTG53dnJB0gHSAUFVX3lxTE9qcVNMRDRSV2tfdWM5R1kwWUJYTmZ2R2xjNUh3bzVEMWFVYUtNT2E0VHByUDhhNGttMUl2NGcycFRFSTJZQ2pIbC1WVjlXY1RWdXQtdUZ6amc0QmtIZWJERFgzbkZjY01aa09vLW9RRk9yMHdWWEZTUTljeG1WVlplel9VUGlBUkhGaDF4UU1sdUNhNF9Wb1o3VGd6aEhVQ0FzNm9CZUJUbmduVW9Fa3pnMFFWZExtOUFGWEM0MXhpa3RvSVpCWWtVMldqR3ZMSUVwQQ?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-18T08:48:00.000Z",
+      "resumen": "Ante el bloqueo para definir un sucesor de Antonio Guterres, los miembros del Consejo buscarán un reemplazo temporal mientras eligen al siguiente secretario general.",
+      "imagen": "http://www.bing.com/th?id=ONUT.jjPz7vi17CvdFS1Y3x419A&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Guterres reconoce «fracaso» de la ONU en la protección de la población civil",
@@ -267,7 +283,7 @@
       "imagen": "http://www.bing.com/th?id=ONUT.9hpXFWdEscD82QpPAg-vmQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Colombia ONU Palestina: De La Espriella centraliza el voto y subordina la misión",
+      "titulo": "Colombia ONU Palestina: De la Espriella centraliza el voto y subordina la misión",
       "url": "https://www.msn.com/es-es/noticias/otras/colombia-onu-palestina-de-la-espriella-centraliza-el-voto-y-subordina-la-misi%C3%B3n/ar-AA2jGuXu",
       "medio": "Moncloa on MSN",
       "fecha": "2026-12-16T04:04:41.000Z",
@@ -443,7 +459,7 @@
       "imagen": ""
     },
     {
-      "titulo": "Gobierno de Colombia reitera su respaldo a la Declaración de la CELAC sobre la elección del próximo Secretario General de la ONU",
+      "titulo": "Gobierno de Colombia reitera su respaldo a la Declaración de la CELAC sobre la designación del próximo Secretario General de la ONU",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYk10bExkT3FXVmNaZnA5UVpNX2lnb2o1WXRhVEtUT2hJNlFCbVZHalQ2UXBJMUpMYnJQaGljVWs1b0c2MVRscDdrSWdQSGhWTjZMUmZQZ3BfTWhMUzR5T3V1eFM1NjhJZU9pQWh1V3VnVDNhZkJYRUNDMG1VYlRBWWVXNnNFTl9PM3VlbnpETTctWHRIZm5CajJMUUNyVW1oak9ocEJfUmtGVW45TXJtTXZDdnBrYUdMMVdZQ1ZLNTA4aktORHNZMWxjaWZDRjVQN3RxZ21fdGZ0MXJWazhQeE55S3dyZUpPQmtpdzVSNm50VGNtTFN4Q1BuYnR3T05xYm1nRXljdmhqZjBuSmc?oc=5",
       "medio": "Ministerio de Relaciones Exteriores de Colombia",
       "fecha": "2026-12-14T13:47:53.000Z",
@@ -596,11 +612,11 @@
     },
     {
       "titulo": "\"Ningún país está exento\": Gaona pide a ONU regular drones tras atentado a De la Espriella",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVg5a0JJSktENEdpQjg1djlLUTdmX05IMTZxNzJveHNEendPUDJxamRhdVRTTnpuNXRySS1feXFTZVZNWWJWRnludjZOV3lPb1J2bTZ3QTI3b2tTQzhNbmFjZVlZNzNGcEotM3h5WTVTTXdiZlFaVFNCMmR5d20yVGRYM3NBUnBlTjBLM2xZbFpQSURTZDkxWjNfbDRKWWEwSXNUMHQ5cVBzWFhBUlNDRW9LdXpwLVh0QWZaRzQwQXNIMklmckV1Z0ljb1UtUGozdEkxYjdXUWpjV05Bb3fSAfIBQVVfeXFMTlI2Y3RHaW5tVGhod2IzT2RoZzNwQ1RSdk9Kd3Y4Q3ptUm43QndhamU0VHEyUDl3Q2ltT2VhMDAxRWlIdnVaZGN1LV96UmcxZjBfZVFWWWVHT0FxSDlJY3FucTF2N0RZUjBrNUxhT0ZGcnF6dHpwNUdpWlMyaEczWUQ1Nmx0NURkWklTZXBGTVJ4LW9OSW8yckFmLXdZSFFmbGxZYVVsQ3lhbkRLeFlrS0VMTG52elBpVzZGTkh1Z2ktMlFST1draW5sSE5PSjE3VnFKM3pPOTNVbkZLTUJhNlhKaHRQdmFIc25PMnR5ak9udnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUjZjdEdpbm1UaGh3YjNPZGhnM3BDVFJ2T0p3djhDem1SbjdCd2FqZTRUcTJQOXdDaW1PZWEwMDFFaUh2dVpkY3UtX3pSZzFmMF9lUVZZZUdPQXFIOUljcW5xMXY3RFlSMGs1TGFPRkZycXp0enA1R2laUzJoRzNZRDU2bHQ1RGRaSVNlcEZNUngtb05JbzJyQWYtd1lIUWZsbFlhVWxDeWFuREt4WWtLRUxMbnZ6UGlXNkZOSHVnaS0yUVJPV2tpbmxITk9KMTdWcUozek85M1VuRktNQmE2WEpodFB2YUhzbk8ydHlqT252d9IB8gFBVV95cUxOUjZjdEdpbm1UaGh3YjNPZGhnM3BDVFJ2T0p3djhDem1SbjdCd2FqZTRUcTJQOXdDaW1PZWEwMDFFaUh2dVpkY3UtX3pSZzFmMF9lUVZZZUdPQXFIOUljcW5xMXY3RFlSMGs1TGFPRkZycXp0enA1R2laUzJoRzNZRDU2bHQ1RGRaSVNlcEZNUngtb05JbzJyQWYtd1lIUWZsbFlhVWxDeWFuREt4WWtLRUxMbnZ6UGlXNkZOSHVnaS0yUVJPV2tpbmxITk9KMTdWcUozek85M1VuRktNQmE2WEpodFB2YUhzbk8ydHlqT252dw?oc=5",
       "medio": "El Espectador",
       "fecha": "2026-12-11T12:36:00.000Z",
       "resumen": "El embajador ante las Naciones Unidas, Mauricio Gaona, condenó el ataque en Pasto (Nariño) que dejó dos víctimas mortales.",
-      "imagen": "http://www.bing.com/th?id=ONUT.pMhsq6ifiWrmKoDKbEgJLw&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.0ordLqWbJlS6OwS6glN-0g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia pide ante el Consejo de Seguridad de la ONU regular el uso indiscriminado de drones tras el atentado contra el presidente De La Espriella",
@@ -622,23 +638,7 @@
       "titulo": "ONU Colombia condenó las muertes de Miriam Riascos y de Hugo Riascos en atentado contra Abelardo de la Espriella",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQVZvSWI1VWRENVp3eEp2WFpocXViZFNzdW5HMWVaZ1lfOXFtMUF0TFduM0UxTjhQRVVZQVhNNVFjbFFzUXEwTTVYRDZxV1Bzc0ZTbTh3SmJsc2hIU0RSTkpCWFNkMWVyZnQ3b1p4ZWd1VGhMdF93TnhoSVBWRlZWcEJ6d2hXOWZjZnNaVUZDNE8yS05Fb1p3QW9jcTFhM3FOcjBkYzFKNFFQU1h5eTJ2SjROVVdtNjcxd05Sa3BVUmpQcFc3SjhYNW82d3hMWDB4U2VQZ19WLUtGa2hyZXZxSGdZVEYtcGVxMnByNEN30gGIAkFVX3lxTFAxZmhXeFV0aWZjUHU5VDFVUXJWazVnd0VLNGtEQTE1NWs5MEVnek5XcXp4cWtTRXZydTNIRmxmWUhLSi02Rmd4a2NLYTRHeWJqSVRTcFdIajJUbEhvb2dTYXlzMENwOHFKZno4RXVsN1hGUF9XYzlibEc0ZUZYSUxMSWsyRmt1TVJxck15cDYzMG8xYzM4N29QUnA0aGgxWHpkYzRSTFlPZFJycFJoQ1hyOHdkZ19OaUxlNDBENHo5bjlKWjFJNHpxLXJoUTVmYlppSk9rQXVoWXhaaUNTZHYxMzQ3ZkQwN1VfMGZuclFvd1JCN21DVktOajdCbjJnTUg2V0RRNUp3dg?oc=5",
       "medio": "Infobae",
-      "fecha": "2026-12-10T13:49:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "En una carrera contrarreloj, Naciones Unidas elige entre Grynspan, Nusseibeh o iniciar un 2027 sin líder para suceder a António Guterres",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLWYtazJZdXhRd0I5UTBNdUh6emdfRXpHQ0RwSE1pXzNFdVh5ZWJiNWJOcVNXOTNYQVVrcXJLbGxLTGNmSEplZWQ2bE9rbHZUYUZKWDZpbHB6aENsR3dDZGVFN0JyWS1lSXdaUVZIM2JLaTVsZ1lzQlZXaEUwSVd6M01FVXdDZmw4cE9rQ09nV2doam1DaW93VFZfRGxBN2RkazB3VW02WjItdDJXRXRYb3ExYWNKRkpSckZKYlh0SVBzNnVjdlQtbWlRdWxDQWY1N29Venp6bTdyN05WMEZwZU9ZRjJuV0RDRXZGcGVCZkFVUndKa1VaNjFkbTNaV2tySEdFdEVkSTlZOUhQR3l2VzM4cnc3Z9IBmwJBVV95cUxNM0VIS0FMYkJiSmprMHBscUYwdzFhcV90OFVxUzhCSjZpMVd0cWQ4YjRPVm9DaUlpREFnZk9fTXRJUF9YN1FNOVcwWTRkX2tTYkJ0bEFzZ19BQzZ5RVNkRGNrTVdIeGprMEdWb0ZvQ2VhaWl5QmFfZFVqYkowR3J3cWVDYkV6UnE3dWdyeGZqM240NEhxdWU0VGpwdmRvZVh4Q3AwYTRfbkF2YkMwNUFDUUlpb09hODdKc1JJYzN3TUd2Z1U5N2JpZWYwc0tTZ3B5R0czNE1pX2VyVjVqSmpSMGxnT25XX1hfY1lNUkxhVTNidGNtVUhpM1RGaFRBbHcweTJRcGtUUkMxMXhWUzV2WGk5dmVmUzVtUmFZ?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-09T18:05:15.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad en Pasto: De la Espriella anunciará nuevas medidas para Nariño",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85VWtwNDhwT1lBSVNPM18zYk1Gajk2SE00dFR6ZXRXazhiWTFGXzNndzNhSzFxU0FEd1FIV2otLXkxYmQtanJMdHZVNVlVYVdaNFNFNGxxWjlkMXdKdU54NjRhM0FGM2hVT1U1c2REUExIZw?oc=5",
-      "medio": "Minuto30",
-      "fecha": "2026-12-09T16:18:55.000Z",
+      "fecha": "2026-12-10T08:00:00.000Z",
       "resumen": "",
       "imagen": ""
     }
