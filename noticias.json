@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T06:25:01.950Z",
+  "actualizado": "2026-12-18T13:14:02.373Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -15,6 +15,14 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOXZxdnJkOGFod2JxZ29TZ1cxY0dqY3lkR3YxZ1JldUFjNF9uWUhZai1lbHVvNDdqT3ZCQXFYSWJ1UGlIbnE1NWhGbzhJOVM4UE5lY0JESVZ3amV6eXk1dGM2UTRzbGRlYTltWThnLXZfQmEwYWlhQnZVSkh6aHpyMmtVQXlCaHY4RTNpSTR2Q3FNOE1JcXp2S2ZKX1l5SzBlOG9zSFlyTzZGemZ6TlEwVXZtZWY2VzFXNXZqdnNHenMzTlFRSE94NDVaYWJHaVBi?oc=5",
       "medio": "Tenemos Noticias",
       "fecha": "2026-12-17T23:14:04.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Guterres se despide del Consejo de Seguridad con una autocrítica por Gaza y Ucrania",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWNJZXFWaVhTLThyWnJlb01NMFB5S0syc3h1NGdOMUZUblVzZk05dzlMaUEtVkdtMHpyVXZLNGdmWndWTW9vdk9uOVh0TEEybVVtNExDVlVNNnF3VnR6bW5XRHQ2Z2xid0lLUzZYVkVYekxtSUFLY0o3Y2dBWllDVGkzWTNWZVlQak9zT1YwTnRScGl0T0HSAZ4BQVVfeXFMTV9uckNuX0Z1LWFwSF9ZQ2w5NFh5U3pLT2lqNGdVSk82UXprNEFIQ09vb2Z4elZtR3FwMnNZaWxPYV9CY21lTHBXclVZNkZSdE80VGhJaExsem9sMVdSR3lURmU3d1NJVE03V2JYZFliZllvangwcjUtZ1JZemw1LU1tLVNIMlhEeWNXN2xOOE1tOVFneUdnUmNiYkpLRWc?oc=5",
+      "medio": "RCC Media",
+      "fecha": "2026-12-17T23:11:49.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -73,14 +81,6 @@
       "fecha": "2026-12-17T13:01:01.000Z",
       "resumen": "",
       "imagen": ""
-    },
-    {
-      "titulo": "Guterres reconoce los \"fracasos\" de la ONU en su despedida del Consejo de Seguridad",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUW1XMWlKU0tjYWgtSWE4WUZ6V2tkelNOQXhoc2pDeG5tTVBMc3llbVFhbmdtVjhuS2tnOHhnZ1JHbWJMVXlBckJ5RlZyMDl5am94b3hrZW9Eb0g0SHdDY0cxWldFMEdoSExhTWVtNVp1X2ttaUpoMnkyaklUWXNiN05ZX1paZllzc1k0RFJqVWgzZWpnTlhlZmo4MTJPYUZyVTcxeTBZUjBIVks2MGZNVmNYZXBJai11cW9zS0s2X1FUb0E?oc=5",
-      "medio": "Diario Libre",
-      "fecha": "2026-12-17T12:45:00.000Z",
-      "resumen": "Hasta ahora, el Consejo de Seguridad ha sido incapaz, tras once votaciones informales, de consensuar un candidato para sustituirle por las discrepancias entre sus cinco miembros permanentes (EE.UU., ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.ptAHXHRgVMJrWvllCenFAQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Naciones Unidas sigue sin sucesor para Guterres tras once votaciones fallidas",
@@ -161,6 +161,14 @@
       "fecha": "2026-12-16T21:44:51.000Z",
       "resumen": "",
       "imagen": ""
+    },
+    {
+      "titulo": "Guterres reconoce los \"fracasos\" de la ONU en su despedida del Consejo de Seguridad",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUW1XMWlKU0tjYWgtSWE4WUZ6V2tkelNOQXhoc2pDeG5tTVBMc3llbVFhbmdtVjhuS2tnOHhnZ1JHbWJMVXlBckJ5RlZyMDl5am94b3hrZW9Eb0g0SHdDY0cxWldFMEdoSExhTWVtNVp1X2ttaUpoMnkyaklUWXNiN05ZX1paZllzc1k0RFJqVWgzZWpnTlhlZmo4MTJPYUZyVTcxeTBZUjBIVks2MGZNVmNYZXBJai11cW9zS0s2X1FUb0E?oc=5",
+      "medio": "Diario Libre",
+      "fecha": "2026-12-16T21:23:00.000Z",
+      "resumen": "A solo dos semanas de finalizar su mandato, Guterres recordó la responsabilidad del Consejo de Seguridad en la aplicación de los principios de la ONU y la necesidad de coherencia en su accionar ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.VAeRWE8DuJ39W3dmKQDI1w&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "De la Espriella asume control directo de cinco temas de Colombia ante la ONU",
@@ -332,8 +340,8 @@
     },
     {
       "titulo": "Haití aboga por incluir en lista de sancionados de ONU a quienes financian a las pandillas",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0dSWWRjd2NfX01qT25NY2ZlUkRwZ2IwaW4wbnk5STEza2NJcFZOMUlDeHJKYUZfT1g4T1c3V3ZaVjZWUHJCUEVzeWxKVXFPS2JFUExOT3NoODUwTlJSTkhXcm13aUFySFNmQmxfUm5JalEwbDdHWTlMY0VfUEc4eTRZVHlEc1VyZ19kQjB2dWc3N3R4OVU2cUFCZ3E5XzZoampYcGd4TnNoaDdYTmRJVkpHbUpEcGVEUjZBZ0RlYzNhcW_SAc4BQVVfeXFMTmpiUHJWd0JDaktjb2pGcDZBTERKcjg3RVVuWkFlMmhqaTljbFhQMUpRa2szTnd2cmVfdUtDdGozNzYydGRYSWFTaEFMUHZCZGloUWtzTU44SE9GY1V0Z0h6ZEctRDBsUkhOV3RsRTcwQjEtV2ZMZEZmS1VfUExMQlZtZzZESnBnMVFaVXpBNHY1MTVGek9xcUI0ZjZoSEZvOTlFdG1EUjRIeXdXcXBRMXdZQmFBcWhRUHR2RE91VFVPdTVwTVB5RWNIcGE0Z0E?oc=5",
-      "medio": "Diario El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdFRldmtuMzgtVGFval9Na2Q0LUVkdk1MN2I3c3N6dkxHR2NrVnh5RUJQNzRyd05Ndk4yeFpOcWFkcFJqclhIX3BCTXhld2xpNkhtZndsMHJMNmk5RXcydktJejFGRktJZ0kxZ3ZTWXVOYmJEdFVubGUzczI3UDJVYkZOaEVERWRTdHMyVDRBdWowU2xTSXNZNHI0UXB0TUM1YVlMdVRraW1yYWhYVVk4aEZ3cVBZRHlRQjNTWU1vVXR2c3E2SUdlOVY4NHZIbzlyZnA1bXNuNVpxcG_SAfYBQVVfeXFMTnZ3RU5fMmFDdUxNNzRlb1Z4dHVPMXhxR2hlNlM3ZC1SbTBOaW53NFRSb29HVFgtdHFqOWxPel92VTNJNVZ0WF9jVlFDaDNfSkhfVG9lWFotdUgwMDFMc1ZTWGlENDV2SlZoOV9lTkpvQ2RmX3B2NWRaWDF1bGItMGNxMjZHbldoalY2b2JZekVCRzBCcXZidENGQkJkRU5VVFhnVGwzTXpRTC1UQ09QM0tLZ1paNEFzaXphVU1lc3VCU2tCN1BLS0pOejRlVlREZmRPOV9meVI2TUUtY2VsZkNZX1pzYm1wNFBiYzFTd1VSbW9uOFlR?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-12-15T16:30:00.000Z",
       "resumen": "",
       "imagen": ""
@@ -464,7 +472,7 @@
       "medio": "Valora Analitik",
       "fecha": "2026-12-14T08:40:00.000Z",
       "resumen": "La Celac ha respaldado desde 2025 la aspiración de que el próximo secretario general de Naciones Unidas sea una persona de América Latina o el Caribe.",
-      "imagen": "http://www.bing.com/th?id=ONUT.HXR_33Ylyam0dLuqzrT31g&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.gOX8JT_U40xdv-Wn8kO0vA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Secretario general de la ONU: Colombia le mete la ficha a que el próximo sea latino",
@@ -584,7 +592,7 @@
       "medio": "El Espectador",
       "fecha": "2026-12-11T12:36:00.000Z",
       "resumen": "El embajador ante las Naciones Unidas, Mauricio Gaona, condenó el ataque en Pasto (Nariño) que dejó dos víctimas mortales.",
-      "imagen": "http://www.bing.com/th?id=ONUT.pMhsq6ifiWrmKoDKbEgJLw&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.0ordLqWbJlS6OwS6glN-0g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia pide ante el Consejo de Seguridad de la ONU regular el uso indiscriminado de drones tras el atentado contra el presidente De La Espriella",
@@ -631,14 +639,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWElfOWNFRXM2cF9qYnBvdnJlTm1NQjdKTERBRkFjU0dYVDAwQUE4cnNEd3BMTzZOekE0WDAwb25EdG4yTkVSMjlsT0NJSEpWVzRCSkpUMmMybjlJa2JsNjJpUDZ6cnNvTmhGb29nZktCckJpUlBDb3dRV1lYNF9TcHVEa1hpbFBRc3hRcVJ2cVM0MWJLeDh1RmtVX214anVRei1pbDc1aEVOWHhOSUE?oc=5",
       "medio": "Forbes México",
       "fecha": "2026-12-08T14:26:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Consejo de Seguridad de la ONU aprueba una resolución sobre la protección médica en los conflictos",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORU4yTXUzcC04a21hZXFISTBQem5jOXRKMXV5TjVZd3JyY2E0akpMQ0M5Wnpwa3FQRkZxSmJwY00wR0hwM2VjTm1RdDlERXJOUDdoel9XdnBOOGQtN1VuZURkcmtkMzhGUnpJcHE1endvR08zY01XQnphZ1ZMdnZfUjFDbU5TM2pXQ0VESzBxSGVzZFRqdTZxcg?oc=5",
-      "medio": "Yahoo",
-      "fecha": "2026-12-08T08:00:00.000Z",
       "resumen": "",
       "imagen": ""
     }
