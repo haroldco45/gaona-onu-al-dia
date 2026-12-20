@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T21:36:59.722Z",
+  "actualizado": "2026-12-20T00:38:35.450Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -9,6 +9,14 @@
       "fecha": "2026-12-19T07:01:00.000Z",
       "resumen": "No cabe la menor duda de que se estableció una restricción al margen de la actuación del embajador Mauricio Gaona.",
       "imagen": "http://www.bing.com/th?id=ONUT.YW3dnNO8UUKDX1gQ1f4Y0Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba denuncia ante el Consejo de Seguridad de la ONU escalada de agresiones de EEUU contra su paz y seguridad",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa1dkajk0UkdfZmU0a2E1WWY3TXh2Zk5iakxJTnNFTzh6bjdteGpSWDdZZkRTVDh5WFRtYnJHQ0IyOE1UOEw5VFdweUhjZTRsY1Y2TmVwUTB1cWxHZnBrb0hpeXNKZExPTFFOS1MwZHZkb0doSjI0MlNhWFQyUUh2TndNNHlRUHpHbHBMa3p4QUxjSDc2MTJobnJncDZpQVFqUXEteFlaUnpaY05fSmgxVWJIdmdDazlEQ2lqb0JHcDVSS3RqUzlVTWZzVS0xS1lreV8zTnFUWTVfYkE?oc=5",
+      "medio": "Victoria",
+      "fecha": "2026-12-19T06:06:21.000Z",
+      "resumen": "",
+      "imagen": ""
     },
     {
       "titulo": "(OPINIÓN) Mauricio Gaona: un embajador con autonomía restringida. Por: Bernardo Henao Jaramillo",
@@ -108,7 +116,7 @@
     },
     {
       "titulo": "António Guterres reconoce los fracasos de la ONU al despedirse del Consejo de Seguridad",
-      "url": "https://notigram.com/internacional/en-el-mundo/antonio-guterres-reconoce-los-fracasos-de-la-onu-al-despedirse-del-consejo-de-seguridad-20261217-1842176",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWlRoYklBTTZYeVg1Yk81d01ac1V3T0lCUVVVZU1fNW5NcTA5RTVTUEFqWTEtMENFc3M5c19OZ3p2cGFCNDdmUVZQeTQ2eTRhQUo3Z2FCM1hGblgzZ01MQkYxckdQVWVxbHFTbkNsZDF6R0JPc0VwSzZzbE5qcUxwSHhZSWN1eGs1MV9iR1RNWVNtQ1EwQmx5NHNOY2UtNGZWYWYtbWNPZEpReElpRGFtS25rY3FiNVMyR20yaEoydFRmbHMxVzdSd25oT2pibnQ1aXV2MElKOXl1eF9hTVQyUmtFRjRhQQ?oc=5",
       "medio": "Notigram",
       "fecha": "2026-12-17T14:38:00.000Z",
       "resumen": "António Guterres reconoció los fracasos de la ONU para proteger a civiles en conflictos como Gaza, Ucrania y Sudán.",
@@ -116,11 +124,11 @@
     },
     {
       "titulo": "António Guterres reconoce los «fracasos» de la ONU en su despedida del Consejo de Seguridad",
-      "url": "https://confirmado.com.ve/antonio-guterres-reconoce-los-fracasos-de-la-onu-en-su-despedida-del-consejo-de-seguridad/",
-      "medio": "confirmado",
+      "url": "https://efe.com/mundo/2026-12-17/antonio-guterres-fracasos-onu-despedida-consejo-seguridad/",
+      "medio": "Agencia EFE",
       "fecha": "2026-12-17T13:43:00.000Z",
-      "resumen": "El secretario general de la ONU, António Guterres, reconoció este jueves los «fracasos» de la organización a la hora de proteger a la población civil en ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.7KiNdY1qjkbfMzE6-d8TWw&pid=News&w=640&h=360&c=7"
+      "resumen": "El secretario general de la ONU, António Guterres, reconoció los \"fracasos\" de la organización a la hora de proteger a la población civil en varios conflictos armados, entre ellos los de Ucrania y Gaz ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.No0iiFL1NTDkrOG7bK2ELw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "La ONU se encamina a un inédito interregno por el pulso de las potencias en el Consejo de Seguridad",
@@ -520,7 +528,7 @@
       "medio": "Valora Analitik",
       "fecha": "2026-12-14T08:40:00.000Z",
       "resumen": "La Celac ha respaldado desde 2025 la aspiración de que el próximo secretario general de Naciones Unidas sea una persona de América Latina o el Caribe.",
-      "imagen": "http://www.bing.com/th?id=ONUT.gOX8JT_U40xdv-Wn8kO0vA&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.HXR_33Ylyam0dLuqzrT31g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Secretario general de la ONU: Colombia le mete la ficha a que el próximo sea latino",
@@ -628,19 +636,11 @@
     },
     {
       "titulo": "\"Ningún país está exento\": Gaona pide a ONU regular drones tras atentado a De la Espriella",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVg5a0JJSktENEdpQjg1djlLUTdmX05IMTZxNzJveHNEendPUDJxamRhdVRTTnpuNXRySS1feXFTZVZNWWJWRnludjZOV3lPb1J2bTZ3QTI3b2tTQzhNbmFjZVlZNzNGcEotM3h5WTVTTXdiZlFaVFNCMmR5d20yVGRYM3NBUnBlTjBLM2xZbFpQSURTZDkxWjNfbDRKWWEwSXNUMHQ5cVBzWFhBUlNDRW9LdXpwLVh0QWZaRzQwQXNIMklmckV1Z0ljb1UtUGozdEkxYjdXUWpjV05Bb3fSAfIBQVVfeXFMTlI2Y3RHaW5tVGhod2IzT2RoZzNwQ1RSdk9Kd3Y4Q3ptUm43QndhamU0VHEyUDl3Q2ltT2VhMDAxRWlIdnVaZGN1LV96UmcxZjBfZVFWWWVHT0FxSDlJY3FucTF2N0RZUjBrNUxhT0ZGcnF6dHpwNUdpWlMyaEczWUQ1Nmx0NURkWklTZXBGTVJ4LW9OSW8yckFmLXdZSFFmbGxZYVVsQ3lhbkRLeFlrS0VMTG52elBpVzZGTkh1Z2ktMlFST1draW5sSE5PSjE3VnFKM3pPOTNVbkZLTUJhNlhKaHRQdmFIc25PMnR5ak9udnc?oc=5",
+      "url": "https://www.elespectador.com/politica/ningun-pais-esta-exento-embajador-gaona-pide-a-onu-regular-drones-tras-atentado-a-de-la-espriella-en-pasto/",
       "medio": "El Espectador",
       "fecha": "2026-12-11T12:36:00.000Z",
       "resumen": "El embajador ante las Naciones Unidas, Mauricio Gaona, condenó el ataque en Pasto (Nariño) que dejó dos víctimas mortales.",
-      "imagen": "http://www.bing.com/th?id=ONUT.pMhsq6ifiWrmKoDKbEgJLw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Atentado contra Abelardo De La Espriella llegó a la ONU y Colombia hizo pedido oficial",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHVTTW5BTzFydDJBUGhJSnQ5SWRuNTFTVlNaNWxyRTVhRktWQ3J1LTBERjNCQ3Y0Zk5Xamp5M1cwQnZxVlM1WW9GcnJIc3lGeXBPaC1qNWJVYzdCTFEtTm8tSEpSWEpwTElOSmx0UENuSjRWb0R0emdhNk5FbkNXeWRkUFR2UmI4cXRNYVdWcWhQYUpON0xia3NFYkU0amRnUFFPVXlWMURCTGk3X29pSXZNdDItRDNaTnRqazdpbHlXeWV4Wlh5QnVZWHdJdndSZ21DM3N3SVrSAd4BQVVfeXFMTXhPVjBFTHB5dEYwZmFJN2R4S2U3aTZGUHR6QWRYVmxodjFEMXBGMmE0MVpRWG9TSkFJLU9XRVdMWUhISGpZTmpiemJ2bDRDN2J3VU5mWGxiWEtnZWV1UlBPLUJVakpNQUFJMXM4U0cyYjBWRkd5X2s5cEQ0dDhFQ3lqN3EwOGlhSXRIWWhfeklGWmo4VGQwX3VnZkdDcDN6aHNtUUM3c2NXRHBWOUNkQmJHSUV4QWpTUlE4cXJvUVBSWUN1SVE1ckJBTF9WblhKUHh1Y1MwbFRmR080OFNn?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "resumen": "Mauricio Gaona, el embajador de Colombia en el Consejo de Seguridad de la ONU expuso el hecho que tenía como propósito acabar con la vida del presidente.",
-      "imagen": "http://www.bing.com/th?id=ONUT.KaeCY4Z1ooY1gS47mn3YQA&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.0ordLqWbJlS6OwS6glN-0g&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [
