@@ -1,12 +1,44 @@
 {
-  "actualizado": "2026-12-21T06:06:41.140Z",
+  "actualizado": "2026-12-21T15:59:53.156Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "El Consejo de Seguridad de Naciones Unidas busca una jefa interina como salida de emergencia para relevar a Guterres",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcVp4blJZOFlEanNZb1pZd09pVjl4ZmdFY094aVl3LUc3dHJyUE5NbzlfcUJlMFZpbnJwX2FfYTVMNjNQZ1F6LUlsTXlLV3dGRzBYN1Rydm1uU2drVVRCb25VUTJBQmN1ZUpEbVBpdmpWQ2VGNXZCTXpkN0FqY2xfOU1ZalZtN1I0TGo0M2x4ZUJzR1c4XzZQQ29JVExWRE81TDZ6WjhMaDVhN3ExQ0t5dkdkdlpMNGdfdTd5Zmo2N19qaHhiNnQ5bmtQX05zTFd2ZjZYRi1mVFFXclpDQzd4WFlwVy1RbjZpd2lXOXpzeVrSAfABQVVfeXFMTlZqX2RtX0E0TTE1TUYxeXc1cFJfRmJTNU10ZEtaSms3XzVPdmNseTVxRGFkb2g4VFB1X3VHaW44VVpUaFRpX1dKU1MxVHY1blV1X3o5cU9BdmhLNmYxTXB5QTZJOUZKNS00WkIyVnVnMWhTUkc1VlRnYmdSQS1MVU9PUUUybEJBMW13Znh5UUxNWkRmZ25VcmNUMHNYck9SNzdfcGg4VU5XaTdKeXpES1V3bVNpX1c2U2FHSTFCZFpmVkQwRmRPZHVkZVJ6QUNPSjZKUS00VWtDd1lUMzB1SV9zV2VWb3hPZTYyRktqYlUt?oc=5",
+      "medio": "El Periódico",
+      "fecha": "2026-12-21T09:40:31.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "La ONU, sin sucesor de Guterres tras once votaciones en el Consejo de Seguridad",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaVFWVkl1Vk01UmVyYUpFS2ZfWUxVY0tXWWdmU2ZXTllEekxtRElfd0lXM0hVRGZUcmlXU2Q1RDQwLU1mTzVwYVotQ0Fnblk5VXhVbGpmRHhlbmRaTFJndC1KUmpzc1o1cXdyaXgtaTJCSTJzN2tvQ1dSNkd2NU1XWVhTbTJuTVBjVW92XzZSU0JHa3dvLTl5X0lXNzNlUVRzT28yWHo4V1ZaOTRtRy1OM0FlOXV6TzVpVmxwX3hTZ24zaFpVR1VR0gHMAUFVX3lxTFByeHJrQUNTOE5oUXVhR0tDXzJ0V3QwVTNsZlhFM0ktcXpkeXhjNklBX2VVallNTGdrRjJMRS01QzNKTWxwMkNMM19FUC0zR2R0TFFRU0didzdieFI0UFgwU1VwN3FfZHQ5T1czMF9XcDEyUWFOUTRQeG1JUnZjdEE0MFhCbzduOU1DZEZjUXNVS1BwMEl1M0wyRVdMTkkyM2FpM1VoMHJRUWpVRl9IUU1Ed2tRYkktX2xYaDZwNWlwbHp1Zm5xTGlTU3Y1LQ?oc=5",
+      "medio": "Estrella Digital",
+      "fecha": "2026-12-21T07:45:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Consejo de Seguridad busca este lunes un secretario general interino para la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1dqVUxBeGlDRkJSNm9VeXU4QTFYZjFiTGdBdlBtVGpkYzF2WXcyNlJhNHNIUjJUanpHY3ZOUnQyWEo3VEtFSmd5aVg0MFA3bFJhZl8tcE9vdHEtUHQ1WElPaVM3RnJWcDF2cnZOTWhHNlFZWl84UzRYSjR6RTBFcWlQajI2UlI3eWtn?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-21T06:00:00.000Z",
+      "resumen": "El Consejo de Seguridad de la ONU se reúne este lunes para proponer un secretario general interino con un mandato inicial de dos meses.",
+      "imagen": "http://www.bing.com/th?id=ONUT.7cuTj_AWrm11tEjZ6uGsIw&pid=News&w=640&h=360&c=7"
+    },
     {
       "titulo": "El Consejo de Seguridad debatirá un relevo provisional de Guterres ante el disenso para un nuevo secretario general",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMUFwbllzd3BfY2xXNzNXNm9oLXRmMUxYbWFCSkczX0ZKYnZGYkpDS2pfeFRUNldISDdvazBEamRYNDZpRDRHMjE0bllubWp0cHc2WU1QWmxCeFdHSmFNdTVSQTlBc2FMZXEyeTVxR2F4Q2Vra3BDeHd3VGNXVHdKUUhUb2VMN2E5T3IxTjBNUU1QS1lqUXJ5UlIzbUJ0R3RRN1JoZEZEck5IZ3BJLTRxemdBZHViRDAtNWtfRlcwMmxFcmJBVGJHNlI4MnJQaEoyS01CX29VcFR5UlFXR3VNWVMyRHpjc0tGTzBJ0gHwAUFVX3lxTE9NY3U2cVZsMnNPMXFLZnN1X29uU3QyQktvUk9uZVlsSXpFQjJ4MEtJVTI1WHdyUllOWUNLU3BBd3JlaUhsbzVtN1FVc0ZySHNVQmpyenMyTFhCcVN6TFdERWdNVDB0b0ZGejhWNTB5T19Tcm1RYVVGTEY3em44V2R1aWplUkoxdUpXTmFjc1NCQjBkY1V3Z3BfSVMyUVI4VUpuUk84cHBHTWFyaWRpcW1LYnVjMzl6eGNwZHBZMDNtS3gyWjF5bVFic29tT0xoNEFKNHRzMmVzM21rRXRudmpMek9FX25Qa2wtUmdOMFVOWA?oc=5",
       "medio": "Teleprensa",
       "fecha": "2026-12-21T05:32:16.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU debatirá un relevo interino de Guterres ante el disenso sobre un nuevo secretario general",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR0Nsb2FXTVJBT1JXRF9TNDlWWkdSVlJvMkRGR1g1Wll1cElHMXh1WF83MC03VXRSbDR5b0VDTVFCSmtUdTRuRXJzT3ZuWlBtSEJITU9tSkw2WTVBdWN6ckVMaTNRWTZZVFQwbVNtRHl2QnBGQVk4SFpwYjV1OWg5MTduTEZRYVZRWllQVkwydnE3YjRHMmVtbHN5TV9ac3p6S0FuQlN2cWkydmI3M3htbFBlalNoWFhZZG02SGRGaElLY0lpbXNZSE16X1R0TlpGejRxcGZidjRGU0d6cXAwRGU1OVFaZG8?oc=5",
+      "medio": "Notimérica",
+      "fecha": "2026-12-21T05:29:17.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -76,7 +108,7 @@
     },
     {
       "titulo": "Consejo de Seguridad de la ONU intentará elegir secretario general interino este lunes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3ZXeFVpcnFhTUtCbnd1cDRZZ09yUjdMeC04OFlzMzdqRmtzVERuNE00QktqVnpDcFJRblUyRUl4ZVZ6RzB2OGtoRVQxV0ZlTV9QZndjbk9CeUZUY1NWZVlDNzktTzFGMDNlT25lMnY3NXNIa2pGTnZ4OUxHSkdSeERCZUNxaDJKZ0EwdmU2aXpMUTY1ak1XT0JaeHFFb2JBeWEzWlpxLTRBYU4tRzFTTDBMdVFCLTVnTG53dnJB0gHSAUFVX3lxTE9qcVNMRDRSV2tfdWM5R1kwWUJYTmZ2R2xjNUh3bzVEMWFVYUtNT2E0VHByUDhhNGttMUl2NGcycFRFSTJZQ2pIbC1WVjlXY1RWdXQtdUZ6amc0QmtIZWJERFgzbkZjY01aa09vLW9RRk9yMHdWWEZTUTljeG1WVlplel9VUGlBUkhGaDF4UU1sdUNhNF9Wb1o3VGd6aEhVQ0FzNm9CZUJUbmduVW9Fa3pnMFFWZExtOUFGWEM0MXhpa3RvSVpCWWtVMldqR3ZMSUVwQQ?oc=5",
+      "url": "https://caracol.com.co/2026/12/18/consejo-de-seguridad-de-la-onu-intentara-elegir-secretario-general-interino-este-lunes/",
       "medio": "Caracol Radio",
       "fecha": "2026-12-18T08:48:00.000Z",
       "resumen": "Ante el bloqueo para definir un sucesor de Antonio Guterres, los miembros del Consejo buscarán un reemplazo temporal mientras eligen al siguiente secretario general.",
@@ -292,8 +324,8 @@
     },
     {
       "titulo": "Tras once votaciones, el Consejo de Seguridad fracasó en su intento de designar al nuevo secretario general de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWUw4aGJ1ZGhCLXFXNXY3aFpha3JsV1RGYmIyYS1KdHlBODVDZUtlNUE1X0dlTVdWRGpmdHlfVEJYWV9xU1NtbkdkTDFEQnBTQXlxcHItMWFtaGtteVZBajBINGhDUUJtaHN2WkE4LWw4ZXVEcUtUVDBBM2xMdU1ETE5ERlFReXVYWmUwcENlNmhTdUF5NXA5LW1MdWRxcUF1Zk5tMVlaejJnNjNtTXFYQnN5YlluQnZZbWp1NWpTNXFFMFV1UG0zdkdpa1FHWm03eXBGS2dacXZDN2FpR1E?oc=5",
-      "medio": "FM Impacto 107.3",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVGtNMjg5eU9qQmpzVFREeWhtS3N2cGVLQjVkTHdMYWJvSFBKbG5BaktoRzItWkZRQTR0SmZMZnFsbThfRjg3VG11S1Bjbjc2Y3o0N1VSLWRhTUdRQkh3QjNYZEZJUVNjc1Z5XzVHSWRUdV9oS1NURERLclFoMnFBMWZVSzhITWFSUm56TldXbW4wMkNVR1oyUHJwLW1tZmJDN3BpYkE1ek9tN1lYcUFudVVwdzloa0VoU25Dd3AyVG9VZWVxb3I1N1hLRHR0RlVPRE9JVndfNmNNNE1vMFEtVzVuQlJseFczV1U3dERaQS1FX2RnNFhBaW5sblp4MzNhSTdN0gGeAkFVX3lxTE5jM1c3YThQeUVnVHlsLWt4WUd5cG81aWdrMzRPcUlLQVV6eWEyOTJMZGZqUVNxaFl0RDlSeTJFejE5dEkzbFRaX242c1puSjhTamNSSzlRbHpHT0xJVHN0dUg5dlJXQVhPeHBHQjZFZkhHWjQxN3p4OTZUSDNrem5iVXZaT0NxcFJvekJyOEdSTWViWGU1dVhtb3dzSXhQcW9CRjFHc0FWaUhrcFF1ZnNVa3RUbG5vaEVTbmNaNFdXWWxXNURWSWthTC1PWmhTXzlaenlpWFFrQ3JUdWVCR1RRWVVlOVpaRk16cDBFSF9KVVR3cFR1LTRGUmhrOWdvUXljcXJCZ2hZMjl2cXJjcVFhYllQb2hwaWM5V2FTVnc?oc=5",
+      "medio": "Infobae",
       "fecha": "2026-12-16T12:04:00.000Z",
       "resumen": "Es la primera vez que no se puede elegir a un secretario General, ante la ausencia de un acuerdo geopolítico entre EEUU, China y Rusia. Ahora, el Consejo deberá resolver si nombra a un secretario gene ...",
       "imagen": "http://www.bing.com/th?id=ONUT.tLbMf2ulh-ZjpL6WZO97pg&pid=News&w=640&h=360&c=7"
@@ -609,38 +641,6 @@
       "fecha": "2026-12-12T07:50:00.000Z",
       "resumen": "Colombia pide en la ONU regular los drones tras el atentado a su presidente: 729 incidentes y 620 heridos desde 2024. España tiene mucho en juego.",
       "imagen": "http://www.bing.com/th?id=ONUT.j4LWPZgRrDpyp40jSidutg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Colombia lleva a la ONU propuesta para limitar ataques con drones tras 729 incidentes desde 2024",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjNLWF9xWXJ5MlN5b3RDbEszZTk2a2x4WldLQzBJdVlHLUtKcEcyZTAwMG1iVTVudE5Od2ZiR3M2bW9uaGdsRjFzNGt4TEQ0SEVKVUZPRnAwNS1VSmhfck1rSmtPM3cxWmxCMGxMLW1odHNNRGFkckVsdWl2V19XVVVmbUxkN205ZGtrbndNbHA0ZTN3WDJzeTBxSGw4MGhXUWg4YW9sejFLc21CdzRVRFlKa0syLUszaHZqZVdXbC1BQ2FRR2w1SUlQNGZscmRsMWpKUkZTX2HSAfMBQVVfeXFMTUxEVGNiOGRMR0paUmFQb3BXUE9pTEFzUFFnbFhVSDF2bUFrOWFvTXJGZUZlUXA2aVpFZFpfdUJxU3YyWFR3RVlwbkg3X3Y4OWFRXzlBMWMtWTF6Rl8tUjVwaXBlWXhycGFLX01BMkh4SnFBekxDZDU1bDhtaEFob2l3NEwxOW5WeER6MXNmYnJ5REFRaVNBcjAxQ3p6VGg1ZHFia2RkUnFqWnJVQzhRRk1IX3pSVlpaQ1BWLUVSdmxQVFNYWDJQa2hEQUhObGJ1Z3NuUXZnQlFOTVRielhQQTZ0TzFfQ2dwWl9LWTNYZ2pQZnhZ?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-12T01:20:00.000Z",
-      "resumen": "El embajador Mauricio Gaona advirtió que el uso de estos dispositivos ha dejado cerca de 620 heridos y 61 muertos en el país desde abril de 2024 ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.11qhMq9aBndM5-8hWVCDeg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Colombia pidió a la ONU regular el uso de drones: van 729 incidentes, 61 muertos y 620 heridos desde 2024",
-      "url": "https://www.minuto30.com/colombia-pidio-a-la-onu-regular-el-uso-de-drones-van-729-incidentes-61-muertos-y-620-heridos-desde-2024/1740615/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-12T01:09:00.000Z",
-      "resumen": "El embajador ante el Consejo de Seguridad dijo que los ataques con drones crecieron 76 % entre 2025 y 2026 y pidió medidas para proteger a la población civil.",
-      "imagen": "http://www.bing.com/th?id=ONUT.rRTmkenIjeNvc5URNNsMzw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Colombia pide a la ONU regular drones tras atentado",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwOU9WSGREM1JWenBQRmJ4ZkJoTVhiUC1lZ2FXSEJRRGp1V2JaOWUtZ1dCU196OUF1eUtJTzNGZmp6TWFOWm52aFh5X3hEN0dGLXdQc0lOa2E2azM0c0hYdFRtSWtkUENrSGF5akRZQWw5RFNJdjdN?oc=5",
-      "medio": "Estrella Digital Colombia",
-      "fecha": "2026-12-11T19:59:36.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Colombia pide en la ONU regulación urgente del uso de drones tras atentado contra el presidente en Pasto",
-      "url": "https://www.pulzo.com/nacion/drones-en-colombia-onu-recibe-llamado-urgente-para-regulacion-tras-atentado-en-pasto-PP5378207A",
-      "medio": "Pulzo",
-      "fecha": "2026-12-11T18:45:00.000Z",
-      "resumen": "Colombia pide a la ONU regular drones tras atentado en Pasto, alertando por 729 incidentes y el aumento del 76% en ataques recientes.",
-      "imagen": "http://www.bing.com/th?id=ONUT.DdyCpJ4jhNQdWwbBe7xOtQ&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [
