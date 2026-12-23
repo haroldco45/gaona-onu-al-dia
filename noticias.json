@@ -1,13 +1,53 @@
 {
-  "actualizado": "2026-12-23T11:18:39.960Z",
+  "actualizado": "2026-12-23T18:06:52.827Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "La aspiración de María Ángela Holguín a la ONU se queda sin respaldo",
+      "url": "https://www.minuto30.com/holguin-onu-sin-respaldo-colombia-estados-unidos/2466125/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-23T09:12:00.000Z",
+      "resumen": "El Gobierno respaldaría a Rebeca Grynspan y Washington advirtió que no apoyaría a Holguín para la Secretaría General de la ONU.",
+      "imagen": "http://www.bing.com/th?id=ONUT.LR0kxFLhtF7vu4MSWAiUPQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "José Obdulio Gaviria respaldó negativa de Gobierno De la Espriella a candidatura de María Ángela Holguín como secretaria general de la ONU: “No es patriotismo, sino ...",
+      "url": "https://www.infobae.com/colombia/2026/12/23/jose-obdulio-gaviria-respaldo-negativa-de-gobierno-de-la-espriella-a-candidatura-de-maria-angela-holguin-como-secretaria-general-de-la-onu-no-es-patriotismo-sino-coherencia/",
+      "medio": "Infobae",
+      "fecha": "2026-12-23T08:13:00.000Z",
+      "resumen": "Sus declaraciones se conocieron después de que el Ejecutivo confirmó que no respaldará la aspiración de Holguín, una postura que, según la propia exfuncionaria, dificulta sus posibilidades de suceder ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.na1CO65Qbe7t8IGCGGLV4A&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Gobierno de Colombia frustra interés de excanciller de liderar la ONU",
+      "url": "https://www.prensa-latina.cu/2026/12/23/gobierno-de-colombia-frustra-interes-de-excanciller-de-liderar-la-onu/",
+      "medio": "Prensa Latina",
+      "fecha": "2026-12-23T03:53:00.000Z",
+      "resumen": "Bogotá, 23 dic (Prensa Latina) La falta de apoyo del Gobierno de Colombia frustra hoy las intenciones de la excanciller María Ángela Holguín de integrar la lista de candidatos que aspiran a ocupar el ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.O9bzzbbWlxEDIxguJAryGA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "“En este momento Colombia no está respaldando a nadie de Colombia”: Gaona sobre Holguín a la ONU",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzRNUUp2Q2pfV1c4U3JiTnZNNnNZSEF1ZG9CbjNmLW9sUTFma1Z3RmZrakF5dzR5clFFekZTY3l6czdDVUZ4NVVHM21ELTFHa2xLd1o0Q1pTYnBlUlBwdUd5V29fQ21aR0YwWktOdGNmMV8yQlJVTUxZT2ZrOE9YZHhQZHpneXJodGxsVTAwczVzbmdDUzhDQlU2RXo1U0hPMDFZTkxTdFEwS0R6U0JRWHZwV2NLR3hlcUdoSEtwT0gyR1RMRlh30gHbAUFVX3lxTE9ZbVppb09CbmR5R1k1cXRBNi1LNWhtcG10Mlczai1haU5PZklKdWNkTzlLSU1hbi1raGFlYWZ4Q3RrVTNkOUlHNmdXMTh1dnVXeGVGQUhVeTF5MDJ1WTJDS0JRcERaUE9IVXd6ckpLUFI5WUtSclVmWFJOR0FsY1dCS0lxaTh5LWpjclgyV2gzRjRnc0k0M2pjVXJBZW50VG5fOGI5UGZIRzlrUDlBS0VpS3JYc1dkaU5nMHpQaFROZkIxMThZQnJFOHhDMnZBMDhVYWJkMVp2cjRTaw?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-23T00:08:00.000Z",
+      "resumen": "6AM W reveló que el nombre de María Ángela Holguín suena para ser la secretaria general de las Naciones Unidas.",
+      "imagen": "http://www.bing.com/th?id=ONUT.H2QPpF8t9GZ2x8B0ooas-g&pid=News&w=640&h=360&c=7"
+    },
     {
       "titulo": "Gobierno de De La Espriella descarta respaldar a María Ángela Holguín para la Secretaría General de la ONU",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUVTlVR1RrSm85UlpPN2t3NHBLUmdjb1VjUnBwUEhVeGE3LUlTUVNSWXg2a0NLV1NEN3Rr?oc=5",
       "medio": "Howl.link",
       "fecha": "2026-12-22T23:36:21.000Z",
       "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Desde octubre EE.UU., China, Rusia, Francia e Inglaterra hablan de Holguín como posible líder de ONU",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2E0MjJNTnVhTEg5RkVWMUQ1ZDN6ZmZKUEJzb1lKZUlZVTFOV3dqTDVyWnQxWnlMWjh1dmFOZ09jWUhndUtPMXJZMUZmWXF3cVZBd2F1NXU5NWd5Q1BZNXQ5ek0zdmxlUUZ2cmdVRkliVzB2R2dEMzNjN1FoOWU5WmtlQWNBaW1ZWUxMLV9aUlBGUEpPVmxOSGEyOU5iZlV0Ym1YVVpCeVdwU1htWGpvdV9LV0xUQUdCOUc4NlVIbnNwZng1TWlEVlNB0gHeAUFVX3lxTE5iOFozcmlEQUFPMXBUblRDa0xQS2lMejJGX0RuZTN1Z1F1dkt5aUlBejFuSXB3RTlURnlOSVA4bGMzWkZ0Y0FQSjJKY29ibGlWY2M4WFJRWUFSOWVVYl80c3RSRnVIby1QOUlvTWJzX2EtLWlweHJZM2RWVW9FLU5LYVMzTDU4bDJUNVJtOTBFa1RMalVYMTJPREJKUVpNaFhZeDl4SmRibTVLM1RZVlc3dll4RGhQNFFXVnhsU3pCOWFTMkdMQUp0ZzkwazQ4TE1Ya2puVjNZQnZyZVFZQQ?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-22T23:14:00.000Z",
+      "resumen": "Los cinco miembros permanentes del consejo de seguridad hablaron de María Ángela Holguín como posible candidata para asumir la Secretaría General de ONU.",
       "imagen": ""
     },
     {
@@ -155,8 +195,8 @@
       "imagen": ""
     },
     {
-      "titulo": "Lo que hay detrás de la postura de Colombia frente a la sucesión de António Guterres en la ONU",
-      "url": "https://www.eltiempo.com/politica/gobierno/lo-que-hay-detras-de-la-postura-de-colombia-frente-a-la-sucesion-de-antonio-guterres-en-la-onu-y-la-postulacion-interina-de-catherine-pollard-3611232",
+      "titulo": "Lo que hay detrás de la postura de Colombia frente a la sucesión de António Guterres en la ONU y la postulación de Catherine Pollard como interina",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNR0p5WFVMbEtIMW1oRTVNT3JBa2hURG4tZW1VcHQtMjJrZ0QtRDlRUUVLUUVZWnlqeVhnd19zcXNLR21KcTVOMXZ5V2x1eXJkb2dCMEZuVWpJOHg4RXNBS1B1M3otbnQ0ZHg0cFB1ejF2ZVJRclZwSWx0Nkx4ZU1YczNXUTJsWXFoZjA3WjlqeXJhSGlRNU5wdEtPcVhwLUZLUGxGZncxWTh0SkRzSnpFREQ1VlByN0FwQXBXV1FaY1lUejl2b3RXVU5HbmpScjhtQkR0TTFaYmgwQmNEMzlYVTZrUU9fbk9hMjJRLWM4Wlk0d0s5M2laTXg0STY3aTVCcXBMZW5kYmp5WlVTQzJUdkpMQnc4UkpmdW1QUtIBogJBVV95cUxOVnFyQlNLbFdFSm9pVUQtSnZNMHNhQ2JZY0FNTzliZ2MtaVFMb21aQThvaHpuMUJkeUl6QW10Rlc4UnNCMEl5dFJ2cllLY29xN0Jlc0Q0bFpNRTUzNjNpVHdzcFViQjFZUHlGR1g2U1NhT21KODNVZnZZdzRRbFoyWlg1eEFaOGZnTnctZ25sMllicm5vV2piLTNBdHNYbFk0UTNyM0VLZTZvQUxyeHpSU2R6MWRCR05TWXNWMWFaUVdvOW1tT1VHNXRBNk95YjZRVjlYRnhoQWMySTBONEo1MEFqb1doVTF1WVFDNmRzRE1DZ1BOQm4yM2dmSjNyTUNINU4teEwtMGN3TWtkbENhSmZlTVc5T2V3NHVnN0JmN3V5QQ?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-12-22T04:38:00.000Z",
       "resumen": "La falta de consenso postergó la elección y, mientras tanto, se recomendó por aclamación a la guyanesa como interina. Embajador Gaona habló.",
@@ -172,8 +212,8 @@
     },
     {
       "titulo": "¿Por qué el Gobierno no quiere que María Ángela Holguín llegue a la ONU? Esto se sabe",
-      "url": "https://www.minuto60.com/politica/maria-angela-holguin-podria-quedarse-sin-opciones-para-llegar-onu/21458",
-      "medio": "minuto60",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0xuWVhhVU5ha2hnN0dHQzMzbXNUbGNTSmR3WEtrVnRmdFVXUVNMc3hMYUNoVHhZdkRjQ01aakxUWW41aHF1MjNsbmoyRC1oYjJiRWxabXl4S0ZlR3VWQVYtQ1pZOHZRWExPQjZZRTJiV0ZwUmVMRTNLUHpzQ2Y1UGdjejdMek9jRUVqc3JRUUhhUUJHZDkyMjRTVzF6cWdtWlFHRkhFbzM?oc=5",
+      "medio": "Minuto60",
       "fecha": "2026-12-22T00:47:00.000Z",
       "resumen": "El Gobierno de Abelardo de la Espriella confirmó que no respaldará a la excanciller. Aunque otro país podría postularla, sus opciones se reducen.",
       "imagen": "http://www.bing.com/th?id=ONUT.55O8RjCgcCUDu0svJl1NlA&pid=News&w=640&h=360&c=7"
@@ -335,8 +375,8 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMi1FLThvM0IyUHFsLXRpZklHRkZaSGhBTGc4anQ3aHEtbkVOSEJSQWV0azZnMjc0SDBTcTlwYlgtR1l3MGxWbkY3bC1kZUlJZFVpZ29vRXAzYzRsb0hxeklfa2xYdkswa1M0bU5vTmxWNFRaQU0zMWhWc3RFVWdUSk5BYW12Z3pZVXNTZGEtWXctTjUyNllLUmVkdEwwNHhsdTVIZWFiMUZXaVhKc1Z4NGNSNnNKbnoxZjhmTDlIYjJQMkU?oc=5",
       "medio": "La Opinión",
       "fecha": "2026-12-21T10:24:00.000Z",
-      "resumen": "La decisión llega ante el estancamiento en la elección del sucesor permanente de António Guterres, cuyo segundo mandato concluye el próximo 31 de diciembre ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.IVDAmo8UfNnDtgDNnwaymA&pid=News&w=640&h=360&c=7"
+      "resumen": "El Consejo de Seguridad de la ONU acordó este lunes proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el bloqueo en la elección del sucesor de António ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.TVVYG5E-V_g2mRK_RjMWnA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El Consejo de Seguridad propone como jefa interina de la ONU a Catherine Pollard, la primera mujer al mando, pero solo por dos meses",
@@ -599,46 +639,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZEpWdTl2TWdCd19wQW5HQkFRSzJiOEtKUUtoclBwenFxSEZaNklPLVFjVGdMdlJydEZjbE9FVGF3NENuckhnWFJaeXEzVTdMRTRMamJzb1N5RHpkNUNvRDF1UUY0aC1DX1hsY1lOdkQyUlJrVm0tV2pYNTFjLTlmUEU0N3BCM0dLdEcyNFR1WUVNY2JBY1BtYXFGUXljVDhaWG0tWGVLekNGckdlX1JLeXNUVUxmOXU4ZEpiT2NWTEtMaFcwNTFnOUYxal9fNFdyaENfd1dha2lLcDlKNGVuV1k1d2FaQXo3UFhhY0E3UEZJZkgyT0dodTFqUXRZZVBHclZzNtIBnwJBVV95cUxNQzJ3NHpIMm9OYlUzWnN5RGVzMXVuTUZLeW1uQXdRLV84QXZKMmE0VkJpYUhpaW90WXFyV2VuRVFKQl96UjgzRjhsYmRnbkN4LWZlaEgxQnBMTHVSWGR3dF9IUXpKOTBpUXI1b0dma1BBX3Y2X21scTFOQmZVdW5zM25zTWN6ZkppR1E1YVNaZVdIV3ZiNGhqYnNIVjZ6dWt3SGNXU2l2eW9RZVBUM2UxclllZlNMYk9fa2RTX1RrSEk2eXdHN1M5NXo4MHB3Q1dOZ3FjUzZ6RTFxRmNJRGJnUmdEb1B5eFhkbVNWbV9XREFGbG55S2oyNDlRS25ocENvYUFzMElLdnY3eGZJR0JVSENDU2lMLU5mSDVuYzJCMA?oc=5",
       "medio": "Infobae",
       "fecha": "2026-12-17T06:41:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "La ONU se asoma a 2027 sin secretario general por bloqueo de las potencias",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE5ka3ZMYkhYUVdzX28tRkNkWFRsbmh3bU9nTi1rUWVpMDZsUTdpVlRkbTN2R2lyQ0hHaDkzdXczUDhSRk1ucUlzWVZUdUVfSjNJQ3p1ZlBTWnhmZThkLVhaNXZPZi1jVDk2dHBNZ0pxM1dhVTJEWTY1OFk2eHp3Z3V2M0hlZVhaa3lGSUxBMW1VVzhnVFA3ZjRlUzk0a2RydFVCTU9NQQ?oc=5",
-      "medio": "Corrillos",
-      "fecha": "2026-12-17T05:30:41.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "El bloqueo en el Consejo de Seguridad deja a la ONU al borde de iniciar el año sin secretario general",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQjdHV19CMk1KVEQ2aHUwWU8yV1A2QUFET3hmWWM3S1RIclhaUl96UUZlT1ZkLWVKU0dfeVlMalk0LXhQWG9wM2JwQ3JTX1lDXzd0aDc1RzNxeDk1c2dKdHUydW1nUmRhZXFiRGtmREtZY0RSYVNvazM2a0stYjloVnU4d1ctSlgzbm4xckV0RGFOSldqa3J1cGt5ZmRvaG15Uk5kaGhRWHUxZ3ZPSTlEMFNoVERKNmk4Y1pkNXlPM003XzVlMTh5bUJRblZNNE9Zc0JjY1h3LUNLQW1GSWhfQi01RG5uZ3YzTjhtMW9zMnBoakV5NEk3WmFTQzdTblAzbGxjTg?oc=5",
-      "medio": "Tenemos Noticias",
-      "fecha": "2026-12-17T00:08:12.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Tras once votaciones, el Consejo de Seguridad fracasó en su intento de designar al nuevo secretario general de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVGtNMjg5eU9qQmpzVFREeWhtS3N2cGVLQjVkTHdMYWJvSFBKbG5BaktoRzItWkZRQTR0SmZMZnFsbThfRjg3VG11S1Bjbjc2Y3o0N1VSLWRhTUdRQkh3QjNYZEZJUVNjc1Z5XzVHSWRUdV9oS1NURERLclFoMnFBMWZVSzhITWFSUm56TldXbW4wMkNVR1oyUHJwLW1tZmJDN3BpYkE1ek9tN1lYcUFudVVwdzloa0VoU25Dd3AyVG9VZWVxb3I1N1hLRHR0RlVPRE9JVndfNmNNNE1vMFEtVzVuQlJseFczV1U3dERaQS1FX2RnNFhBaW5sblp4MzNhSTdN0gGeAkFVX3lxTE5jM1c3YThQeUVnVHlsLWt4WUd5cG81aWdrMzRPcUlLQVV6eWEyOTJMZGZqUVNxaFl0RDlSeTJFejE5dEkzbFRaX242c1puSjhTamNSSzlRbHpHT0xJVHN0dUg5dlJXQVhPeHBHQjZFZkhHWjQxN3p4OTZUSDNrem5iVXZaT0NxcFJvekJyOEdSTWViWGU1dVhtb3dzSXhQcW9CRjFHc0FWaUhrcFF1ZnNVa3RUbG5vaEVTbmNaNFdXWWxXNURWSWthTC1PWmhTXzlaenlpWFFrQ3JUdWVCR1RRWVVlOVpaRk16cDBFSF9KVVR3cFR1LTRGUmhrOWdvUXljcXJCZ2hZMjl2cXJjcVFhYllQb2hwaWM5V2FTVnc?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-16T23:25:04.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU aún no define el sucesor de Antonio Guterres",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEVtYVFybjRDSmRpZ05vYTFjd1RjLWZNVXhoUlBITDlVWFhueEFvMktBcF9RdzZJOUdHZWhLaWNqMWtNYjBTaWlHTFhQeDJtb3pLek9TTkE4RG9pcVVXbFZUOW9KR1Vuejc5eWE4SG5MQmhLVy1OODVlUG8tSkU2WlpIZ1lCRmpiRVdMclJwQ2VmbkJzbWc5OVhuclFEaG1HZ1YtZ2ZBbTExZw?oc=5",
-      "medio": "Escambray",
-      "fecha": "2026-12-16T23:19:00.000Z",
-      "resumen": "Este miércoles volvió a fracasar una nueva votación, en la que la costarricense Rebeca Grynspan recibió un buen respaldo pero también, el veto de Estados Unidos y Rusia ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.LPR1YvbtB7y2T9v5Lca7nA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad fracasa en la undécima votación para sustituir a Guterres al frente de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORHVJZVVIX01xRU1oei1jZFNHcllKUFd4MVRLeF9qUEh1V1pTeUVJV1kxTzdmNnlwZko4N2FzRFF3a0FTNTQtNmd0ZlZBZlBlU2YzN202LXZHTF9wNmk3X1UwYXpYNmVtYzV0Z0tRdENsLWliWnVBRnFrcUVHSDY2QWExbXJiaHZ6SXh4YVNsOHJRVlV3RkVDTEo4bTcxTG1jUl9obkkyTjd6a1NIT3VaZVAwQlNTYmN2a3pSa19MdDZuWkVwd3Z5ak1wOXRJTXc0OWVGZGtpT3ZyVEI1RUlIWDlFUVJFeFpxYWfSAYQCQVVfeXFMTjQ2UFNDNWhYRjdiNU41MmJEdlgycmFYTV94MnlGUXhhV3c3T0ZGeFBnSkFxVHozZ2JwampES2tENVZLYk1DaXEzVUh6cEVadGUzTkVfdDFxbjh5OGRGWEpvNjBQLVA2UzdrN09pOHRWcTQ5UDd2OVRKcm41Tm11Z3l4WHhibDRVRHlVV0p1a0lDMFJja1VzWjJra1dBb0tiVGh3ald0UmJyNU9MUzg3VlFSQWNrWUtfMmNZQjFNQ3ZXSGk1Q0VSSnA2cFpnREJhampDX2NlU0JrV2NuN2VrWnRPS09RaHRkYllyM0RPME8xdkZZSExkUTZpb1RxYnctMnhlREU?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-16T23:01:04.000Z",
       "resumen": "",
       "imagen": ""
     }
