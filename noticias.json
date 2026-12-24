@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-24T11:18:02.973Z",
+  "actualizado": "2026-12-24T17:53:55.874Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Catherine Pollard dirigirá la ONU de forma interina y Colombia pide respetar el turno regional",
+      "url": "https://www.minuto30.com/catherine-pollard-dirigira-la-onu-de-forma-interina-y-colombia-pide-respetar-el-turno-regional/2466323/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-24T09:01:00.000Z",
+      "resumen": "Catherine Pollard fue designada secretaria general interina de la ONU por dos meses desde el 1 de enero; Colombia pidió respetar el turno de América Latina.",
+      "imagen": "http://www.bing.com/th?id=ONUT.pHsjxXwQ1c6HECTE4W9vlA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "José Fernando Flórez Ruiz fue nombrado embajador alterno de Colombia ante la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkM4dmhmMU1qeWp6Rm5GQTFoWGJSdHktdXZHRERZVGlUOVRDd1pZTlN6UTl5bWN4c0J3dWF0TDVuaGQtY0swcmpOZldVUVVfQ0JfNmRpNi1CT25oZE5MN216TGdINWhUbEhwenJ5SDhKOG1qMFBaeS1DSFptTXVmbU9LN0ZkUFdaZEZYMHB6SlRHVnB0WXQ1UEV4NjU1aldaWllNdXMwMlIyOEpnUjhLNUF4bW9GZkZfR0lRVUktMGYzUdIBwgFBVV95cUxPX1dkRWxNYkUxRk9ITmk5NTdHRU9tdU1yNzlOemZsUE9pcXNjVnJUUVg3aGZzZEFqRENuNjFhcm1wamtiVHA1T1RXc2M1T3dTV2phNW8wWTZ4ZHlULUxTamw5SGUzMzJieEpfYzdlTHNVWEdnUURVQk9OSUNZOC04SWNKZjJpY1N4bUwwTlZuSkZuUHFfaTd6OGR4dlpFUlRGWG1xSXpUQTRiNVUyMUlWSm5hTVluQnlGLWpqZEZtLVZ5QQ?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-12-24T06:49:50.000Z",
+      "resumen": "Entre sus funciones estará acompañar y reemplazar al jefe de la misión en la Asamblea General, el Consejo de Seguridad y otros órganos de la organización ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.dbnpStkyLLkrScrK-z8ngg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Gobierno de Abelardo De la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN2dJVmdyWjVZcDFHajRaVGRlby1mMndQUFhIVnhfcXFPTlhlMVA3UTRKVXJIemdpckd0ZG1uT3FmOWZJVTQybExwdzNJd0hGVk51ZTc1cEE0aXhLeFhhYXdVNTViNXA4MHNmSGR1Z0JZbWlZakZaVHJ6QUJVQ2ZtWVJCQWNDWFBDckRFNWd1WTE1YWNScHp4N1lFX1U1NW9OcnFhX3p2SzhadmtDMWJNUTdRaFBSdEtxcTdPWnNsNUdFU1RqcTdxR0Z6MWZHTEdFazhPZHNsblJ3V2tOMXJfSy0xelpFZElpemwtcWNQYXV4RVkwZnRfSm5PNXRmWWvSAZoCQVVfeXFMTWRMSWpaTkUybnE2SlVpaFA2eENqNE5pUnJBX2lJRVM2RldGUllyNEdQdENQOElJai00QXpPSW5OM3RjbjBwcWx5R0Ezbmd5bHBDd0VlQ2h3ekdQbDkyVnFqRzVVNmpJVjdnTnZkZjNkNFAwTk5kdDVWWHJObWV1RjhLYkxodkVlQXhrWkVmRFpVYUNYODdQbU5uSHB0VmhnWTJpUUVYbnpXbVc4SXRrX0hKMzVTSjRRaG8zdFlwTVAtQnA3ekpobEstYkd2Y0Z2cm5CUkJvVDE2VzJSaGZFZTJaRXJQRmJSTmp1RG9MQzNuQ3R1Ny1mcW9ucWphbXJJelRjbTBSbkZ3dUxKaVFNQm0tRVBCY0J6S0VR?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-24T00:56:08.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
     {
       "titulo": "La ONU nombra a su primera secretaria general, interina, sin resolver el bloqueo sucesorio",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlFrUHhMc3VkRWVCVjlEdUlhRUY4di1Ec25lYThXRGFwNk02VzFvOVNoZmpZVkFGWDVTOHB1a1hTLV9qR1hjenJ1ZlBtUUw3RGVGZFZNd2swM05oRGFTdTZXLXVjcUxPNF9wTE1obU9ZRjAxVEdjc3lwZkZVaGJyQzB4NlJVdV9GS1l0S2RBMWFGVDBBRXpHQ2V1UGw0ZGFxc0RFUTk0TlZGR1FZekV4X24tR2ZXcmVVQ29aVmo0Qm5kaGZ0WThCOUd5WG9VVUhrbzRJc1hIRDHSAfMBQVVfeXFMTW5GSFlzMzQ0T3c0SWNLUmZPMzZwYXpYdDJXZ283WDlHV1Jta0h4TTVncldZbm1ROTRLMFpkSDRxbEdUMnFJTG9Cc05qVzVfc2J6MTROd2p6dXV0TWtEbHVJN21oeGxMSkJJZnVDd1Y0T2RYMjhsOHY4YTRpcnc1WjVsRTdNT2trRmcwemdqcV90U3VkVUJsYzlYSWViU2JabWpnRXhhck5vX2JJUEh5RVdPQ191Q21WQnJHeE9wMFBLSUpNX2Ixa2VMaW9wcFVPWUZackR5VE9JMXFmdFBnejkxeHFXQnVhdHNudzZWYlUtVldR?oc=5",
@@ -12,11 +36,19 @@
     },
     {
       "titulo": "Colombia pidió respetar el turno de Latinoamérica y el Caribe para dirigir la ONU: este fue el mensaje de Mauricio Gaona",
-      "url": "https://www.semana.com/mundo/articulo/colombia-pidio-respetar-el-turno-de-latinoamerica-y-el-caribe-para-dirigir-la-onu-este-fue-el-mensaje-de-mauricio-gaona/202601/",
-      "medio": "Semana",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSXZRck11eWJCc3JtYnU4MW9GQjhKbDl3VU1EMnZpT2FKbTMtbWlHZmw0YW81TjZ3UVBieTVHMS1iYmpBbGJpcU1sUUVsaWxsYThuT2xSYVVLb0lCYVpnbVJPZnJwVGZHa3I2aGo0OGFxSlplYTl3SWk3RVg2SGtvYy04cXRSMEtiWDRyR2JfWS0wVGdCd0kzSEdSRDI2WDk3N19jU0Q5enVqS2VXTE5mWW9sMlRvclNobEYydW1sX0E4dUNCTmwtU3pBTnVIVVQtNHRkRFBUWFNZcnA1X2ZQUW9fa3FiQ3lXU1o0ZmtUWm9WT3lWWVV0aNIB_gFBVV95cUxNa1Q5TkhfN1dEUDdxVzcxd2J2LWpHMEwzVmZBQ05LNDlFbThnVlNhdnFpU0ZaWmR6RjMxVlNscnRwVmhWV1NEZm1KWDdBZ0txcWVfYkZIMkdzNENsZDdGMVVLZ0xoMUxkZ1lMR1N6bmRIaG1JRXhJZ0Z6R1Y4dUJJeXhBeEp4OGdHYzBieTlGUE9XTGJKTnM5UnJyTUU1XzNYbjRRMnFicFR3MVRqVnA5eEhNWVdUazcyNkVkSlNsbTFQaTJsMjF4TlAtMEd2YWp3OFc0aHRfRldTNVUwQnViNDRMV1JTV01uLXdiOUZ2SDBVV1N0YkhUU3ZLT2p5UQ?oc=5",
+      "medio": "Revista Semana",
       "fecha": "2026-12-23T15:42:01.000Z",
       "resumen": "Durante su intervención ante la Asamblea General, el diplomático defendió el principio de rotación geográfica y pidió a los países con poder de veto actuar con responsabilidad en la elección del próxi ...",
       "imagen": "http://www.bing.com/th?id=ONUT.rT3wEOy953CJthAekc6dfQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "María Ángela Holguín no recibió aval del Gobierno para llegar a la Secretaría General de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUZSalpIM1J0RGd6LUk2TFl6RHo0cXdwV3duRzlUWVZ0cVFqMDh1MTl3X3dPMFY1eDFrWXp3LXhwZkxkZ3EyOGFLRGVUZjU3cmhoaEJ1bFc1NFZBdnE1aW1xN2UwaGJJUVl0aXViT3V3eXBaMi1oZlU0bk40VmlHYmFrRUd2X2tPOC1XOGNvOXRzZzdfanotVGV1ckxGd25vbE0zem5YY1FXMnJ5X3hRaVRCc0x3N0ctRkZkM3Flcm9UTEJuOUdadThB0gHeAUFVX3lxTE5nV2ZUWHM1dHdTWVVRMEUwT0RfZ0lSUlREV09Uem5XckxJMllhcTF4Qy1xWC1CM2JqWjZhQVc3Q251X2tWR2JTVndpQzJXNm1yMlJKcFZad01CVF9NWUF0Si1pQkxreDlhZUtrRURCZzhiWlhXdGpEdl9RbGItSldqaFZJY0xnaldETzJ1LVhvZnVtX3BUSFpxMGduX0xKTVZmWjVxVmJTNUw4ZlNnUzBpRExGa1BCanZKQnlrTVljeGdnSmJ1Skl5SzN2MnRKTHNibXhUVXh5V2RsTHZ1Zw?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-23T11:16:46.000Z",
+      "resumen": "",
+      "imagen": ""
     },
     {
       "titulo": "La aspiración de María Ángela Holguín a la ONU se queda sin respaldo",
@@ -147,12 +179,12 @@
       "imagen": ""
     },
     {
-      "titulo": "¿Por qué el Gobierno no apoya a María Ángela Holguín, excanciller de Santos, para estar al frente de la ONU?",
-      "url": "https://www.elcolombiano.com/colombia/politica/por-que-el-gobierno-no-apoya-a-maria-angela-holguin-excanciller-de-santos-para-estar-al-frente-de-la-onu-BI45187987",
+      "titulo": "¿Por qué el Gobierno no apoya a María Ángela Holguín, excanciller de Santos, para estar al frente de la ONU? | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSzAyVlV5RVEtNWdlY0ZTbVlYXzZ5X2RPMUljY25MTUNoMUpzbzdkNzFwN0FuUFVWYnBpbkN3U2c2czhUSkxGMVhOQWo1dktzMkQ5cEw4bnBmeVM1Sm14MEYxRmlVTm5jeXBpQ0dXS2NYcTR6LVpETWNET2NWbGFzLVNUWngzbzdYNTRxcXJHTkRKR25KcGlVYzZ2NG8tVFh6U3JCbXpSUlBiODBkYWRKLWdYMFJwVEpqLWR4UmFIcGo0bE5sUVhGREhlcjJSdDBmVFVUODF5dkdpWXQ2RzdiVmhOMW13Zlh3Vk1iRzZhYV9VYnlh0gH6AUFVX3lxTE9ENk85dWhkZmdnUGJxRGZTZWpHUl9mVkU0eFFqdXFKbExXNjR6bWdyNFA2dDFySlNHaExtZHpCOXFabVZsN0ZiMmpmV2k3YzhJMTFIMEhLNlhpbEtIeFE3Skt6RDJjUWVQbDZEYUoySW1iYlZ4TnpxWUMyT2drR3pvd21CUXJMQVdWbVJ0Z2pLbEtJYWhkU19PalJsTmt4UktGalhVVDU3TVJWSnhnZmxsQkxuczUyOTJNanM1S1p0czlhc1lJMjM3ek1VbEVmZV9UWGNsdGkwSjR6YzdoT096eGMyMjVhZGd6Zkd5TFR5aE1BMzBOckU4WXc?oc=5",
       "medio": "El Colombiano",
       "fecha": "2026-12-22T11:55:00.000Z",
-      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.NoCDM5bbonm90rGH-QZCdA&pid=News&w=640&h=360&c=7"
+      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a la Secretaría General de ese organismo con el respal ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.aJBPV8aar8vVCXma61vwEg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El veto del Gobierno frena la opción colombiana de dirigir Naciones Unidas",
@@ -227,8 +259,8 @@
       "imagen": ""
     },
     {
-      "titulo": "Lo que hay detrás de la postura de Colombia frente a la sucesión de António Guterres en la ONU",
-      "url": "https://www.eltiempo.com/politica/gobierno/lo-que-hay-detras-de-la-postura-de-colombia-frente-a-la-sucesion-de-antonio-guterres-en-la-onu-y-la-postulacion-interina-de-catherine-pollard-3611232",
+      "titulo": "Lo que hay detrás de la postura de Colombia frente a la sucesión de António Guterres en la ONU y la postulación de Catherine Pollard como interina",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNR0p5WFVMbEtIMW1oRTVNT3JBa2hURG4tZW1VcHQtMjJrZ0QtRDlRUUVLUUVZWnlqeVhnd19zcXNLR21KcTVOMXZ5V2x1eXJkb2dCMEZuVWpJOHg4RXNBS1B1M3otbnQ0ZHg0cFB1ejF2ZVJRclZwSWx0Nkx4ZU1YczNXUTJsWXFoZjA3WjlqeXJhSGlRNU5wdEtPcVhwLUZLUGxGZncxWTh0SkRzSnpFREQ1VlByN0FwQXBXV1FaY1lUejl2b3RXVU5HbmpScjhtQkR0TTFaYmgwQmNEMzlYVTZrUU9fbk9hMjJRLWM4Wlk0d0s5M2laTXg0STY3aTVCcXBMZW5kYmp5WlVTQzJUdkpMQnc4UkpmdW1QUtIBogJBVV95cUxOVnFyQlNLbFdFSm9pVUQtSnZNMHNhQ2JZY0FNTzliZ2MtaVFMb21aQThvaHpuMUJkeUl6QW10Rlc4UnNCMEl5dFJ2cllLY29xN0Jlc0Q0bFpNRTUzNjNpVHdzcFViQjFZUHlGR1g2U1NhT21KODNVZnZZdzRRbFoyWlg1eEFaOGZnTnctZ25sMllicm5vV2piLTNBdHNYbFk0UTNyM0VLZTZvQUxyeHpSU2R6MWRCR05TWXNWMWFaUVdvOW1tT1VHNXRBNk95YjZRVjlYRnhoQWMySTBONEo1MEFqb1doVTF1WVFDNmRzRE1DZ1BOQm4yM2dmSjNyTUNINU4teEwtMGN3TWtkbENhSmZlTVc5T2V3NHVnN0JmN3V5QQ?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-12-22T04:38:00.000Z",
       "resumen": "La falta de consenso postergó la elección y, mientras tanto, se recomendó por aclamación a la guyanesa como interina. Embajador Gaona habló.",
@@ -404,8 +436,8 @@
     },
     {
       "titulo": "Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de ONU",
-      "url": "https://www.elheraldo.co/mundo/2026/12/21/consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general-interina-de-onu/",
-      "medio": "El Heraldo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdE5zb1h2c0QtSTJEcEE5b0JTSVQ3M0hGX0RCNXVwaEhGanJiNG84Y1h0QUhxTVItSXRYNTB3Vl9iU1hyTWlBRzB4LTVqMXB3UFVOX0xOYlpYeGN2dkZJemtBOE44d2t4ZGpjQ1dVelJiNWM4bXltOHhJQUI3NU90LXk3WC1sWG5ITXhLMlAtb1hBXzlFQ1Y2TDBKQ2FzQ05FUmVxSmJERktySFFpSUg2ak9sTEs0dkxRR1HSAb8BQVVfeXFMTTJGMlYtZjdmSmVla0ttWXBvdUxGZFEtMTRhVFNhZ0YtQnhZVFh6cXJCLUJQTUZLcHBUZVpCNmZJWnluMmY1dWVxdmF6LWY3dTY0SjRpYUxzbnM2TEM0MllrWU5zcWdGbXppNGxGUjJiTmoydnFGTVpKOE5Bb2dmc2w3NURsc0c4V2t5MVloTEJaVjI1VUVtQ0VmSjdLQnhiQUdwY2tpa3hMQ3E0TzNEclN5bV9pQS16eGU0cXNuMWs?oc=5",
+      "medio": "ABC",
       "fecha": "2026-12-21T10:24:00.000Z",
       "resumen": "El Consejo de Seguridad de la ONU acordó este lunes proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el bloqueo en la elección del sucesor de António ...",
       "imagen": "http://www.bing.com/th?id=ONUT.TVVYG5E-V_g2mRK_RjMWnA&pid=News&w=640&h=360&c=7"
@@ -452,7 +484,7 @@
     },
     {
       "titulo": "El Consejo de Seguridad busca este lunes un secretario general interino para la ONU",
-      "url": "https://www.minuto30.com/onu-consejo-seguridad-secretario-general-interino/2465646/",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1dqVUxBeGlDRkJSNm9VeXU4QTFYZjFiTGdBdlBtVGpkYzF2WXcyNlJhNHNIUjJUanpHY3ZOUnQyWEo3VEtFSmd5aVg0MFA3bFJhZl8tcE9vdHEtUHQ1WElPaVM3RnJWcDF2cnZOTWhHNlFZWl84UzRYSjR6RTBFcWlQajI2UlI3eWtn?oc=5",
       "medio": "Minuto30",
       "fecha": "2026-12-21T06:00:00.000Z",
       "resumen": "El Consejo de Seguridad de la ONU se reúne este lunes para proponer un secretario general interino con un mandato inicial de dos meses.",
@@ -484,8 +516,8 @@
     },
     {
       "titulo": "Consejo de Seguridad de la ONU propone a Catherine Pollard como secretaria general interina",
-      "url": "https://caracol.com.co/2026/12/21/consejo-de-seguridad-de-la-onu-propone-a-catherine-pollard-como-secretaria-general-interina/",
-      "medio": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlFkd3Z6NUNXbElRWVNucmNZR19rX2NlQ281eE5UZWVSWnFYTGxEblI4MXhzdmZDTlZqOThHbnM3WlRPTzlhQ3hTVmdwR2NDay1IMWJQWVBhTXljdnQtZFFJYm1hU1h2ajNaWXdhRlp1LTRNYXBSUUdMSF9BM2JnTnQyR3dQTkdFdVBnZFpPWUtQMlBjeC1RNTdla1lLVkNjLVBXUXJRajd0LXFMRUg2NUI0Y0Y0dmJrUFRKd1Z4MlI2Q3ZNRkFyS0hETFJzcm5qSEwyeERROE9aWXdZ?oc=5",
+      "medio": "MVS Noticias",
       "fecha": "2026-12-20T16:00:00.000Z",
       "resumen": "La Asamblea General debe aprobar la candidatura de Pollard, quien ejercería el cargo por dos meses mientras el Consejo de Seguridad designa un secretario general oficial.",
       "imagen": "http://www.bing.com/th?id=ONUT.IzTNj_X97JbuAZ8afMpBfQ&pid=News&w=640&h=360&c=7"
@@ -503,8 +535,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2tFWXAybXlWeWtTd1NXRkNVMC1mZDRPR2pqOTV1aE9YNUgtVzVGOGRQRUFCeXEyeUZPbTdWRHlleV9WX29xVFJ0Q0ZGbE5YSXhzSlo0aDlNMmx6VXR1SXJvZ2JsU1BnbmtVOWJKU0E5RUlfNVRTN2QwQmdPY2drZjBxdExaQ3J6am5CYmh6MzBZajJVY0Vwb3FEa1k2NE5GaEhBY3pUU1R5eVFzSTB2aWN3?oc=5",
       "medio": "PanAm Post",
       "fecha": "2026-12-19T07:01:00.000Z",
-      "resumen": "No cabe la menor duda de que se estableció una restricción al margen de la actuación del embajador Mauricio Gaona.",
-      "imagen": "http://www.bing.com/th?id=ONUT.YW3dnNO8UUKDX1gQ1f4Y0Q&pid=News&w=640&h=360&c=7"
+      "resumen": "Bernardo Henao Jaramillo analiza la Directiva Presidencial 10 y los límites que impone a la autonomía de embajadores como Mauricio Gaona.",
+      "imagen": "http://www.bing.com/th?id=ONUT.K6dpW5YQ5_dwmflnvS-GgQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Cuba denuncia ante el Consejo de Seguridad de la ONU escalada de agresiones de EEUU contra su paz y seguridad",
@@ -608,38 +640,6 @@
       "medio": "Diario Libre",
       "fecha": "2026-12-17T21:23:00.000Z",
       "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Guterres admite los «fracasos» de la ONU en su despedida del Consejo de Seguridad",
-      "url": "https://deultimominuto.com/internacionales/onu-guterres-reconoce-fracasos/",
-      "medio": "deultimominuto",
-      "fecha": "2026-12-17T16:36:00.000Z",
-      "resumen": "ONU enfrenta fin del mandato de António Guterres, quien reconoce los fracasos en la protección de civiles y la falta de consenso sobre su sucesor.",
-      "imagen": "http://www.bing.com/th?id=ONUT.h8g3eWfHPp6phuHyVMqo1Q&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Guterres reconoce fallos en la protección de civiles en su despedida del Consejo de Seguridad",
-      "url": "https://www.democrata.es/internacional/guterres-reconoce-fallos-en-la-proteccion-de-civiles-en-su-despedida-del-consejo-de-seguridad/",
-      "medio": "Demócrata",
-      "fecha": "2026-12-17T14:40:00.000Z",
-      "resumen": "El secretario general de la ONU lamenta los fallos en la protección de civiles y reclama al Consejo de Seguridad coherencia con la Carta de Naciones Unidas.",
-      "imagen": "http://www.bing.com/th?id=ONUT.T4pCBCnV9PHo9u2-TPOteA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Guterres reconoce 'fracasos' de la ONU en su despedida del Consejo de Seguridad",
-      "url": "https://www.informador.mx/internacional/guterres-reconoce-fracasos-de-la-onu-en-su-despedida-del-consejo-de-seguridad-20261217-0150.html",
-      "medio": "El Informador",
-      "fecha": "2026-12-17T14:40:00.000Z",
-      "resumen": "El organismo sigue sin alcanzar un consenso sobre quién sucederá al portugués a partir del 1 de enero, lo que aumentó la incertidumbre ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.UNYXu-BIkTvmtjX1ng-HeA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "António Guterres reconoce los fracasos de la ONU al despedirse del Consejo de Seguridad",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWlRoYklBTTZYeVg1Yk81d01ac1V3T0lCUVVVZU1fNW5NcTA5RTVTUEFqWTEtMENFc3M5c19OZ3p2cGFCNDdmUVZQeTQ2eTRhQUo3Z2FCM1hGblgzZ01MQkYxckdQVWVxbHFTbkNsZDF6R0JPc0VwSzZzbE5qcUxwSHhZSWN1eGs1MV9iR1RNWVNtQ1EwQmx5NHNOY2UtNGZWYWYtbWNPZEpReElpRGFtS25rY3FiNVMyR20yaEoydFRmbHMxVzdSd25oT2pibnQ1aXV2MElKOXl1eF9hTVQyUmtFRjRhQQ?oc=5",
-      "medio": "Notigram",
-      "fecha": "2026-12-17T14:38:00.000Z",
-      "resumen": "António Guterres reconoció los fracasos de la ONU para proteger a civiles en conflictos como Gaza, Ucrania y Sudán.",
       "imagen": ""
     }
   ],
