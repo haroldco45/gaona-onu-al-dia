@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T22:39:17.458Z",
+  "actualizado": "2026-12-25T02:56:53.967Z",
   "fuente": "robot",
   "noticias": [
     {
@@ -27,20 +27,20 @@
       "imagen": "http://www.bing.com/th?id=ONUT.dbnpStkyLLkrScrK-z8ngg&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Gobierno de Abelardo De la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN2dJVmdyWjVZcDFHajRaVGRlby1mMndQUFhIVnhfcXFPTlhlMVA3UTRKVXJIemdpckd0ZG1uT3FmOWZJVTQybExwdzNJd0hGVk51ZTc1cEE0aXhLeFhhYXdVNTViNXA4MHNmSGR1Z0JZbWlZakZaVHJ6QUJVQ2ZtWVJCQWNDWFBDckRFNWd1WTE1YWNScHp4N1lFX1U1NW9OcnFhX3p2SzhadmtDMWJNUTdRaFBSdEtxcTdPWnNsNUdFU1RqcTdxR0Z6MWZHTEdFazhPZHNsblJ3V2tOMXJfSy0xelpFZElpemwtcWNQYXV4RVkwZnRfSm5PNXRmWWvSAZoCQVVfeXFMTWRMSWpaTkUybnE2SlVpaFA2eENqNE5pUnJBX2lJRVM2RldGUllyNEdQdENQOElJai00QXpPSW5OM3RjbjBwcWx5R0Ezbmd5bHBDd0VlQ2h3ekdQbDkyVnFqRzVVNmpJVjdnTnZkZjNkNFAwTk5kdDVWWHJObWV1RjhLYkxodkVlQXhrWkVmRFpVYUNYODdQbU5uSHB0VmhnWTJpUUVYbnpXbVc4SXRrX0hKMzVTSjRRaG8zdFlwTVAtQnA3ekpobEstYkd2Y0Z2cm5CUkJvVDE2VzJSaGZFZTJaRXJQRmJSTmp1RG9MQzNuQ3R1Ny1mcW9ucWphbXJJelRjbTBSbkZ3dUxKaVFNQm0tRVBCY0J6S0VR?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-24T00:56:08.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
       "titulo": "La ONU nombra a su primera secretaria general, interina, sin resolver el bloqueo sucesorio",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlFrUHhMc3VkRWVCVjlEdUlhRUY4di1Ec25lYThXRGFwNk02VzFvOVNoZmpZVkFGWDVTOHB1a1hTLV9qR1hjenJ1ZlBtUUw3RGVGZFZNd2swM05oRGFTdTZXLXVjcUxPNF9wTE1obU9ZRjAxVEdjc3lwZkZVaGJyQzB4NlJVdV9GS1l0S2RBMWFGVDBBRXpHQ2V1UGw0ZGFxc0RFUTk0TlZGR1FZekV4X24tR2ZXcmVVQ29aVmo0Qm5kaGZ0WThCOUd5WG9VVUhrbzRJc1hIRDHSAfMBQVVfeXFMTW5GSFlzMzQ0T3c0SWNLUmZPMzZwYXpYdDJXZ283WDlHV1Jta0h4TTVncldZbm1ROTRLMFpkSDRxbEdUMnFJTG9Cc05qVzVfc2J6MTROd2p6dXV0TWtEbHVJN21oeGxMSkJJZnVDd1Y0T2RYMjhsOHY4YTRpcnc1WjVsRTdNT2trRmcwemdqcV90U3VkVUJsYzlYSWViU2JabWpnRXhhck5vX2JJUEh5RVdPQ191Q21WQnJHeE9wMFBLSUpNX2Ixa2VMaW9wcFVPWUZackR5VE9JMXFmdFBnejkxeHFXQnVhdHNudzZWYlUtVldR?oc=5",
       "medio": "Infobae",
       "fecha": "2026-12-23T22:15:00.000Z",
       "resumen": "",
       "imagen": ""
+    },
+    {
+      "titulo": "Gobierno de Abelardo De la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN2dJVmdyWjVZcDFHajRaVGRlby1mMndQUFhIVnhfcXFPTlhlMVA3UTRKVXJIemdpckd0ZG1uT3FmOWZJVTQybExwdzNJd0hGVk51ZTc1cEE0aXhLeFhhYXdVNTViNXA4MHNmSGR1Z0JZbWlZakZaVHJ6QUJVQ2ZtWVJCQWNDWFBDckRFNWd1WTE1YWNScHp4N1lFX1U1NW9OcnFhX3p2SzhadmtDMWJNUTdRaFBSdEtxcTdPWnNsNUdFU1RqcTdxR0Z6MWZHTEdFazhPZHNsblJ3V2tOMXJfSy0xelpFZElpemwtcWNQYXV4RVkwZnRfSm5PNXRmWWvSAZoCQVVfeXFMTWRMSWpaTkUybnE2SlVpaFA2eENqNE5pUnJBX2lJRVM2RldGUllyNEdQdENQOElJai00QXpPSW5OM3RjbjBwcWx5R0Ezbmd5bHBDd0VlQ2h3ekdQbDkyVnFqRzVVNmpJVjdnTnZkZjNkNFAwTk5kdDVWWHJObWV1RjhLYkxodkVlQXhrWkVmRFpVYUNYODdQbU5uSHB0VmhnWTJpUUVYbnpXbVc4SXRrX0hKMzVTSjRRaG8zdFlwTVAtQnA3ekpobEstYkd2Y0Z2cm5CUkJvVDE2VzJSaGZFZTJaRXJQRmJSTmp1RG9MQzNuQ3R1Ny1mcW9ucWphbXJJelRjbTBSbkZ3dUxKaVFNQm0tRVBCY0J6S0VR?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-23T16:00:00.000Z",
+      "resumen": "El Ejecutivo argumentó que respaldar una cuarta candidatura latinoamericana aumentaría la división en la región.",
+      "imagen": "http://www.bing.com/th?id=ONUT.HwvdRPzZqEsqNjuskJ0q5Q&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia pidió respetar el turno de Latinoamérica y el Caribe para dirigir la ONU: este fue el mensaje de Mauricio Gaona",
@@ -187,12 +187,12 @@
       "imagen": ""
     },
     {
-      "titulo": "¿Por qué el Gobierno no apoya a María Ángela Holguín, excanciller de Santos, para estar al frente de la ONU? | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSzAyVlV5RVEtNWdlY0ZTbVlYXzZ5X2RPMUljY25MTUNoMUpzbzdkNzFwN0FuUFVWYnBpbkN3U2c2czhUSkxGMVhOQWo1dktzMkQ5cEw4bnBmeVM1Sm14MEYxRmlVTm5jeXBpQ0dXS2NYcTR6LVpETWNET2NWbGFzLVNUWngzbzdYNTRxcXJHTkRKR25KcGlVYzZ2NG8tVFh6U3JCbXpSUlBiODBkYWRKLWdYMFJwVEpqLWR4UmFIcGo0bE5sUVhGREhlcjJSdDBmVFVUODF5dkdpWXQ2RzdiVmhOMW13Zlh3Vk1iRzZhYV9VYnlh0gH6AUFVX3lxTE9ENk85dWhkZmdnUGJxRGZTZWpHUl9mVkU0eFFqdXFKbExXNjR6bWdyNFA2dDFySlNHaExtZHpCOXFabVZsN0ZiMmpmV2k3YzhJMTFIMEhLNlhpbEtIeFE3Skt6RDJjUWVQbDZEYUoySW1iYlZ4TnpxWUMyT2drR3pvd21CUXJMQVdWbVJ0Z2pLbEtJYWhkU19PalJsTmt4UktGalhVVDU3TVJWSnhnZmxsQkxuczUyOTJNanM1S1p0czlhc1lJMjM3ek1VbEVmZV9UWGNsdGkwSjR6YzdoT096eGMyMjVhZGd6Zkd5TFR5aE1BMzBOckU4WXc?oc=5",
+      "titulo": "¿Por qué el Gobierno no apoya a María Ángela Holguín, excanciller de Santos, para estar al frente de la ONU?",
+      "url": "https://www.elcolombiano.com/colombia/politica/por-que-el-gobierno-no-apoya-a-maria-angela-holguin-excanciller-de-santos-para-estar-al-frente-de-la-onu-BI45187987",
       "medio": "El Colombiano",
       "fecha": "2026-12-22T11:55:00.000Z",
-      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a la Secretaría General de ese organismo con el respal ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.aJBPV8aar8vVCXma61vwEg&pid=News&w=640&h=360&c=7"
+      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.NoCDM5bbonm90rGH-QZCdA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El veto del Gobierno frena la opción colombiana de dirigir Naciones Unidas",
@@ -540,11 +540,11 @@
     },
     {
       "titulo": "Mauricio Gaona: un embajador con autonomía restringida",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2tFWXAybXlWeWtTd1NXRkNVMC1mZDRPR2pqOTV1aE9YNUgtVzVGOGRQRUFCeXEyeUZPbTdWRHlleV9WX29xVFJ0Q0ZGbE5YSXhzSlo0aDlNMmx6VXR1SXJvZ2JsU1BnbmtVOWJKU0E5RUlfNVRTN2QwQmdPY2drZjBxdExaQ3J6am5CYmh6MzBZajJVY0Vwb3FEa1k2NE5GaEhBY3pUU1R5eVFzSTB2aWN3?oc=5",
-      "medio": "PanAm Post",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUVKOHltSGRHVVVMN1lhRGdDc01IdEhrRG5ic2NLR3ljcjMtU2loWUhqSFJLejNKaUtHckNjWGtvYzNqWlZyMFY4ME9SZld5eVdUQzg5OXpiakR4SWJqdWV3RjlEMWVYR3FnTzMtRzdHcHUyY3pFY3JER1dMZE1BNjNBQmZkTW5MTW9qVg?oc=5",
+      "medio": "https://laotracara.co/",
       "fecha": "2026-12-19T07:01:00.000Z",
-      "resumen": "No cabe la menor duda de que se estableció una restricción al margen de la actuación del embajador Mauricio Gaona.",
-      "imagen": "http://www.bing.com/th?id=ONUT.YW3dnNO8UUKDX1gQ1f4Y0Q&pid=News&w=640&h=360&c=7"
+      "resumen": "Bernardo Henao Jaramillo analiza la Directiva Presidencial 10 y los límites que impone a la autonomía de embajadores como Mauricio Gaona.",
+      "imagen": "http://www.bing.com/th?id=ONUT.K6dpW5YQ5_dwmflnvS-GgQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Cuba denuncia ante el Consejo de Seguridad de la ONU escalada de agresiones de EEUU contra su paz y seguridad",
