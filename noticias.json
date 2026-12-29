@@ -1,13 +1,373 @@
 {
-  "actualizado": "2026-12-29T12:16:23.138Z",
+  "actualizado": "2026-12-29T20:21:07.489Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
+      "medio": "dw.com",
+      "fecha": "2026-12-29T20:08:39.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cuba responde a Colombia en la ONU y rechaza acusaciones de EE.UU.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzU3UUp5ZUdvSktxNUV4WDZ3MWtoQ2ItWko3QVBEdXA2a3UzQVRQaGt2SjAyXzR5ZTNteGdwZDhIOUJGM0RiZGgxbk1XU0JjOWk2OV9YN1ZJZXUtbFQyZVBVOGtIbkNOa2hHVmNvYW5PMEJVWnZ5Xzl1WDhDekZaakRsTTk?oc=5",
+      "medio": "teleSUR",
+      "fecha": "2026-12-29T19:52:33.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Consejo de Seguridad se reunió por el ataque de EE.UU. y el Secretario General de la ONU condenó el ataque",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2U3Y3ppWHA1UU9HMXVFNjRmSXlwMmZ2TlNxa19YM2l0ZFR0a28wazdra0VmS3FyVmtEQi1KZTFwTUd6S2NfZDk0Ym9EMFRXZzZWeGxndmRYSko2LTJaM0xFZmRoZkpnZFU5WjFyWGVkakpVcGRkZjg0bjJtc1d6Y2FuNk4zOWJ5VnZYTS1RUGJBbDV0V194TG5jZFEydUkwcXFQLU1oT3ZyX1FveEpXUzdmUmRwWkYwdU9tbUp2MkJscDk0ZTN2ZUw5dGFjTGxrR0p1V0pRdUU?oc=5",
+      "medio": "La Noticia Web",
+      "fecha": "2026-12-29T19:52:30.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cuba niega tener armas para atacar a EE.UU. ante la ONU en medio de condenas al ataque contra la isla",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnpyQ1JZanR1TUllZkVnVkNZN2ltbDBwbnI4ZlFhLXpqdTIyWU1OWEpXclRfYWw4MmswLU1TVzkxR3Rndk41TVAzMUd0b0xwVVBZb2I1RVFQam5GZUdfTXNtMTNabXZrNXdyVDhvZk82ZktqZ0dNek1ERmoyUDZrMWY0bXlQeWM?oc=5",
+      "medio": "EFE - Agencia de noticias",
+      "fecha": "2026-12-29T19:45:09.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU se divide ante ataque de EE.UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFNISGhILS1lcl8wbF96eFdSVGR2VmZwbS1DM3dEa3hVUThkUmd0cE5GMC1DV0Q5NEJaVTVKVzFHZ29MS1Jienh1b0hJZFZwdUhKME1wVHFBX2lna3JWbGx4UWtSNE1OVWpuejJVVjg4X0FyZ1RORjkxZ0dFTUFxc29yamFWbENiUDZUMWFVTUxOZ0hkUDV0T1JqV1E5UFBpbDVoRNIBuAFBVV95cUxOcno3TXlqMHluLXZvRXdMZll5YTlYZm9BaTBIR1UzckRmVlVzWXFHWEtjQmQ5ZWlBM2tkSm1qNmIybWxYM3NIZF9YQmRINkk5UFpaSU85Z2x6SUlTNzNwem9KV0ZSUnhNX3JVbElwTFpUQ19FNm1ESnY3Y0FQcTNvRnEtdEZpclJvaHloaldjNTAxQ3NwdWw1T1EyWFdmNW1sMnY5UkZqWHNiZ3pqS0QtOFZNaUJlaGtn?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-29T19:39:04.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "“Colombia ha sido una víctima directa del régimen cubano”: embajador Gaona",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGZhallrUU5YRTdXSzVEN0hjakw5X21RRnJyRzBWQVZpTG5SdDNhYjVPMFNzZGxNXzBNQ2JYN2VhZ2ZHdEtKZGY1eFZxTmFvbFF1eDc2TFFiOGNOOGpqc0tXZ1k3NC1aVzZfUG5FanJuWkpPc1NENDlKRFFlenhZYXNEU0dsQ3NoZWREdW02R0JwRkI1dHVxZXNMLVVrVTlsVDNPd2pNQUZuUFVVR1VReG1KRE9tN2JRVGRYMG5HUTIwajNF?oc=5",
+      "medio": "hoy diario del magdalena",
+      "fecha": "2026-12-29T19:36:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "“Nuestro lugar, señor, es la democracia, no la dictadura”: Gaona responde a delegación de Cuba ante la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nN0kxQ2Flc3hNTUJVTk5LREtxRjhldGZYTE5wX3N1UzlveVVVSXI0eWtDeGdZb3ZWQ1Vn?oc=5",
+      "medio": "Howl.Link",
+      "fecha": "2026-12-29T19:20:11.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia acusa a Cuba ante la ONU de proteger a grupos terroristas: \"Somos víctimas del régimen\"",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GQkFSYkxRd1VFOWJPZUd0a2x2WlZpRlVoaE5XNU9JTDJSbDNDaEFyVmtTUVdnWlNFYWxZ?oc=5",
+      "medio": "Howl.Link",
+      "fecha": "2026-12-29T19:17:42.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia y Cuba chocan en la ONU por el ataque de Estados Unidos: qué dijeron Gaona y Soberón",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2dZVnZ2UUFOZHM0SWgyRmhFWDd1TDdWc1hqYnV2THBlNlk4eE9KSFFnY0k2bjJ2LVl2cm1McXNGai04UlZNSzNLTWR2c0xjbGlhWWRmd214bDJZQk14cnZRS2xvVmo0MDNKaU9JM3duZ0lVSmcxSDBJN3Jpa0lrLXRQYkJOMGU0WjZhMkgwdzZ5NzJLUXZIU2ZXTWhDa3RnMTZjdWtxR2VuRFZzS1hXTlRQVkpiU2d1S1N0N3ZpSWdQQmtTNlJUb1dYQmN5bkxSb1kwRkMzRllqSnRxdUt0a0VHR1Nvanc1b0ZfUGFUTHVPYjdZMy01M0JR?oc=5",
+      "medio": "CAMBIO Colombia",
+      "fecha": "2026-12-29T19:15:39.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Lo que se habló en el Consejo extraordinario de Seguridad de la ONU tras ataque de EEUU al régimen cubano",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdDlMTzNRaGQ0T0JIUHZKRDRGSERYSnhKU2hweFFTSVRxVmZleDlQb283YlRYZndtWkZOa0ZJRUdJeHFxY1NMeTJrN3hBSUlJN2pGc2g3b0RwdVBXOFhEU2dMNVZRa20zWGN0SmhCVG56dzdhOTByOTZMX0diWTZaV2t5dDJLaEJoa3NQMHBPeXFPVHVGeVFFN0JsbFo5eFJXU2Y3ejY0SWhSYlRCN29NOXpwQUtiOHJjU2M1VFl2OHdUemsyRDdkMjJfNmZDMTdZbmNYajJvdkNZd0szaEZOMlFkekc1aGZlWlHSAeoBQVVfeXFMT0pEWmZpRUJ6X1NRd3ozdXd5SVFabnlaLWt2eGlmaHM1aUNid2xKWEpJX0dsREdGQjVNcVMwYm9NNlhmNl9NMFVIS2dSZmdTblZBdDgxSlpKYzJqcjZRRjlSQWlGNnJzMElzX0JtNHBwS0Z3RXpNcGVjV01YY09hUi1uMVlWajEzUV9WcDIxcFBOSU14MGZtVjJhNWEyamNMLV9hSzNvOXllaHJZdGNGOVQzLTR2MnFhaE41UWpWR2FiV1RaQXlyUGlpam1wU3pTUUFWSDRjYVlkTHo1ak1rdy1pTGhmZ09YVnZR?oc=5",
+      "medio": "NTN24",
+      "fecha": "2026-12-29T18:32:53.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "\"El lugar de Cuba en la historia es el de la infamia\": Colombia en respaldo a Trump ante la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1BjSkkyQUlpSVdydHVHSEhoWmpXMkRmOV9obmZ0bUFIREdCcGNscHhYa0paSk1BZmRjNWlqS3pzZ25fal9xZ1JXVV9rY1VUVFRtZmF2R2NLbVhwRXRyUlFXX0VKSzJ6akhnVTF0UVZyaWdOQWRTV2tHaFU4eGhZZlJ0dHgyNjVycVA3SDhqUVhZQkJuUllIbFlIajlIa2NBNGtFVUxCUVdwZmItU1hzWVVNSjJSR09SVnV0OWVDT3JSTGFDdU9fcNIB1gFBVV95cUxQaVBpOUhDaG43RnpvNEdsZnRLX1A5ZC1VdXBWeWdZeTZ2aEs2dFpPVDFqVXF3R0RzcDBGaEpGdjMtQnAtYXZnY0RSNll5bWg3U1hGVFJsVFQySGtSSTUyUnNaZXM5UzZOWU9JOVFBSlhOTXQ4dHA0ODV5YVFscDl3U1haREtSdzFqb0pzQmJ2YkhyMTJBMEcxcnFMYnNKTENic29mWnd2dHVWVWlQUUNCRmlZV2Z2TmVOOUtDNVJiV2JRd3diSWlpRzdQYlN4UnFNMWF2UDNn?oc=5",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-29T18:31:12.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Embajador de Colombia afirma que el país ha sido víctima de Cuba en asamblea de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnVzaFFoWWJEMmJzWWJveFpOTWc3eGhxNTIyUDJDRXpjd09UOHFxM3Ywb2UzcGNiSjRGeWE2YmFfcE1FQXBWU0J0M002OUVsNXNDS01UY1BNdWQyNGNsLWYwZUV5Wk5LY1Z1VzN6N0VmVEoxWUhFSWRaMzUzZDlnUW0zRF9tV0Y2Tm9CcW9VR3A1Y3BxUmdfWDVzVjNBdEh6QzhBQXl1eTVmaDhxdDBJUnRFWktLMjQxcDFjVTU3LWI?oc=5",
+      "medio": "Colombia.com",
+      "fecha": "2026-12-29T18:31:02.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia acusa a Cuba ante la ONU de respaldar durante décadas a grupos guerrilleros",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUduUjBLZ2d0VnFDRXNTOVBzVVZHUEg4YnR3Nk50Y2stanI5Tzl5a2Ytcnp3SV9oVi1aRmJxZG00MThMRTZmbTRoRHp3c3VSVmNpMmpVal9nbXdiZVpVaEdZN3pXQ2pQMWFuNFVYT3psMENyTmtMa0lVYzJScTNtdGNLamhCR0Z2MDZyZ1QwdzhZYkZaOFBCY2pYZHNEbzI5RzhjSTJWRDRMTDRGMUFnTEFUVDJfemYzOFFEMUxxRDdnc3M?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-29T18:29:55.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Reunión. Tensión en la ONU: EE.UU. defendió el ataque a Cuba y se produjo un cruce entre La Habana y Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnljXy1ncm9XZjAzdC16WEk0ek1xMkNEYm1xZ0R1d3R6aG5qeVVaODVCYXVyVWpTWkZCVHAxdjcxTi14WFpEMl9sMzQ0eVpiN05oR1Z0SVByVFlNT1BGOHBETHZJMVBod0V2VHpfd2Y3VUdxbS04YlAxWFJDYU95OHhPamNmY003VUR5SjdrYnFqNHp2TTFQZG5SUjhCR1YzR3hVeUxjYkpkNXRfQ0kwNHlZSm9CTFU?oc=5",
+      "medio": "La Voz del Interior",
+      "fecha": "2026-12-29T18:20:55.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "\"Nosotros somos víctimas del régimen cubano\": Colombia apoya ante la ONU los ataques estadounidenses",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3Rfb1lWYkRlUzl2VzM5RTBsNjhMQm53VUpjSnp6cFprbUVMOFFheHA0WkxBRkF5eTdPNWFCVFR6bVdhRHk2T2M2a0xhSTE5Vm10MFhldmtkTXdwS2RSMk9MUktjbkotT0Q1UHl1LUd2WWNWalRpY05jQmpiM2JxMmxlY0ZPS3diNFM2dGE2aVN1V1NqZnlBTHJVbXUwYzJ1WGN5Nk1fakxmTEFRTnB6MXZKaVhUY0ZhaFHSAboBQVVfeXFMT2VuLWs2RXV0eXpfLUYwc1V1Q0lqVmxGSnViRjdqQTJoZFBFMDA1aEU2OC1HNF9GeDRFTHBQWUdHV2ZWenJKWGRzRW15MTBiaDYyMEZLRmdQMVlYbVYxUDd1YjVuYVMyNVFnSk1nS2RJdnFpcVhSa0dpQzUzTC1zVVl6QW5LcklLY0NfYlZwNlpNbDFkOS1HcmR3aHNGY2Y5VFlteUhJNEw1VjZsY3BGaXE4VDh5R2V1aTl3?oc=5",
+      "medio": "La FM",
+      "fecha": "2026-12-29T18:05:07.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU sesiona de emergencia por ataque de EE. UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckRSZjRBVnhfMXhDTlJQN3VFQVJzUXkyWmpiV3ZQV3VQSFJVTmlDcnlGcEdJTXJUQTRZQXhVU1NlelFpcThvTWliSEFZeTh2Ulg0akZRc09CSU55TXBHenVyNHlwNElqMnM3WU9qOGl2U3NzcWRBWmhBU0c4blBrT3RkMzN4bTJ2Y3VaU2p0QkQzSE1obG9pLXFjeTE0RVo5Q1Fqak5oZG5hQQ?oc=5",
+      "medio": "El Seis - Canal 6",
+      "fecha": "2026-12-29T17:40:28.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia ante la ONU: «El sonido de la libertad se aproxima. Pronto Cuba será libre»",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vSWdXYmZtWlN5SEdSaWRXeWIxVXpyZ1BfME9aUnlaaVlhNDRCN29DMTZWaklEV3Q4LWNOSGxzYXVhQlFsOUgxbmZPc3JjQzZmRGRzYmhFYWFNLWU4T0UtX0hHam8yNXNOeGJ6NWYxZTNvUEk?oc=5",
+      "medio": "VPITV",
+      "fecha": "2026-12-29T17:38:22.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad: Cuba manda al Gobierno de Colombia “al basurero de la historia” por justificar el ataque de EE.UU.",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLXNCM1N6ci1FQ215RmNTbnRpLXI0UlhMU3VCdlBLenNoV3JnN1VkcXU5QlhjWHVEQUVra1RzcldLdHVrc3FZdDRySmVDcE4xem9fcHp3WmFmcUt4VzJNeU5fZnRZWlI4R3p6MWM4VTI3ekxJRzRQWlpFRldBaEJodXB6UnFrTm5OdHFZemdsTHdaTExGV1BWaXd0S2tXRGFZYkZvTE5NaWFPTkxuQ2k5UGJvQVFMMUpWZnAtdkxPaVExaW5lOWY0cUl4cHdhZHJZY0FPVXJ4OG5tSG9IUzY2bWdnMVNsbzdScHR0TGFabVRWLWlZLWhMZDlJZ9IBjwJBVV95cUxPcWlocEYwWFcwMzNMcWNXYjJOaXA3eUdwUnBfMUNONjNZUkRGN2ZPeHk1cjhmbUFveXlwbFI0MUpqTGtkZHpjWnhEd2RvUm41U0VTUkZIUkRqYWh4MXJuSW1acmhvME45c2Q3MkowWFNoWjNBTzNOaUpGNDBLQmg4dTRtQ3Y4cTh2RE00RFdpYTVfZjNBbDBuYU9COF95X0JwSmFyOHZMel9TV051Ujg2LVJoVnZGUGlkUGFrcDUxY2Ixb19UZnFJMzcwWlhnQW5rZDV5bjJEaVF6RVJ3TlVyVFZWbk1Qd3RXYVc4UUx2NVBpZEI1U1k3MFJXd2pfV244VGRGNUNHR3VMN05QZ29r?oc=5",
+      "medio": "El Comercio Perú",
+      "fecha": "2026-12-29T17:33:55.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia denuncia en la ONU el apoyo de Cuba a grupos terroristas: “Somos víctimas del régimen”",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYjA0U3pmUU16dUxxTU4yNWUwZnRVX1BTSW1fWUVhR0Rtb3lKYUU2TTlDY2RKOU5DWkpZdWZndmNxTUlRR1lhQzBlMVR3ZXBWMy1IZGo0Y1FVelBzckVnOXE3VDFlYWFEUHNEeUc0UHo0aXRWRVBjTmJXSFh5amZiWmpZdUtDV1BjZ0V2X3dtSjhubk1NemE0R3RRNmZWbk56TzkzRHVfOEJVWVd2ZzZIcUFtNGVFR0xwTkJFYTJfWHo5OVVTTTA0MVlteWFLdnZLRkJPYXZKRnjSAd4BQVVfeXFMTkZfWm5qS3JkUEVpSlNHOGloOXNfMjhaMEJfVTZGaWdPc2pDU2ZWcklwVGs3d3l6U19fN0NqZVByQ2VhSEVoZl9SV0xsVDM3NW5JUld1T3k5MXdWZVZfY3hSVTBseHRpWmVsSFgzdUpEWjJsTVQtUE5tdW10YzZmWGtrN0dZMVFPZFNIVzdTYl9KbTgwb1NZUzlMU2F1c3dqem90Zk1jcG9UWGtoc0RVazVfMkpXWkF0UGhjTkMzNHNxb3ZGMkFZdjVJc2xMNDctTlVqZWxvS0gydzhlLVhn?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-29T17:05:17.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "En Vivo/ Reunión del Consejo de Seguridad por ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlBPX0hDSktld2F5UkhxNmlMZEN4OEkxaVhZZU9kaXlZM1NvcnhvX015bm5CeVhBcHFxRkNoZFdHN1AyUkFuZzA4Qmt1a2wyUzlzcFpvMXoxOVI3WXFyMEwtNFVqcjcybmV1cHBZbnhIVzdXTktUbFJfRWtzaWFEMFRzUjRWYU0?oc=5",
+      "medio": "El Dia.com.do",
+      "fecha": "2026-12-29T15:46:31.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU se reúne de urgencia por el ataque de EEUU a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEQ1UUg3dVZpeW5jRkdZQXJobktwdTQzTllnSV9DU2FMVHl3c2dCWjdPWUtQSk5OWnQ3VXlvTE9Zb3Y3Z2ZxZmI5NnM2Z0xtNWRWSU1aQUdiQ19iNi1uWmFHYXktMWpsOTh6LWNKc3FVYy1SeGljcWVCNE1jbXdsdGJiczkzUmZETEdUaFpLOFBEVGFEYVY4bDRKVWxycERYRk9TdXBDUldjRm41alJpaXdYZklGdw?oc=5",
+      "medio": "El Caribe",
+      "fecha": "2026-12-29T14:31:17.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia acusa a Cuba en la ONU de respaldar a las FARC y al ELN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PbFpWY0Y3N0FIUUZrN09oaWJDemZpSW14WkJ5TW5QWG1Gd3RfeEkyM2loZmlaUzZSWDBUTEx1WDNZOUN0aDFyUlBBSWxWNGFOa2pOeVNHTkt4MHNvLWRCeHdFTTloTnl5eU0tU0syS1AyUkU0?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-29T12:08:00.000Z",
+      "resumen": "Colombia acusó a Cuba ante el Consejo de Seguridad de la ONU de respaldar a las FARC y al ELN. El embajador Mauricio Gaona dijo que el país es víctima del régimen cubano.",
+      "imagen": "http://www.bing.com/th?id=ONUT.ztP71bWh6eDKrMQh6slyXA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia lanza un duro mensaje a la dictadura cubana en la ONU: «Su tiempo está por desaparecer» (Video)",
+      "url": "https://noticias.cubitanow.com/colombia-lanza-un-duro-mensaje-a-la-dictadura-cubana-en-la-onu-su-tiempo-est-por-desaparecer-video",
+      "medio": "CubitaNOW",
+      "fecha": "2026-12-29T11:59:00.000Z",
+      "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, lanzó este martes un contundente mensaje contra el régimen cubano durante una sesión de emergencia del Consejo de Seguridad, en la que cu ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.luTElNXI6DQoWNpDncNljg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Embajador de Colombia ante la ONU lanza duro mensaje a Cuba: “El régimen está a punto de desaparecer”",
+      "url": "https://ifmnoticias.com/colombia/embajador-de-colombia-ante-la-onu-lanza-duro-mensaje-a-cuba-el-regimen-esta-a-punto-de-desaparecer/",
+      "medio": "ifmnoticias",
+      "fecha": "2026-12-29T11:58:00.000Z",
+      "resumen": "Mauricio Gaona cuestionó las violaciones de derechos humanos en la isla, aseguró que Colombia también ha sido víctima de las actuaciones del Gobierno ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.DCsRnK5aSYRVoVYkAK3L1Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Soberón enfrenta a representante de Colombia en la ONU, y lo acusa de respaldar el ataque de EEUU contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa0x1S2tSMkdUTmhvREtfVV9PWW9YZEtGOFcyWWc0MmxlODJVTkxzZ0V4WkZZcHM5Mm84NzhIQ3Rhdk9QR2tHb1hUOTNpUmwzMC1CMXVyZEI0Tm11eGpJWC1GR1hfUzBZRklRZ1pwamF2c2J3Y1d4Q2dKbGg2RDJXSkNZcUxnYzRnMklyQzZLRE15YzZhd3ZXclB1TDYxeXVGX2ZDMlR0SUxZSk04X0lfZGdBd1cxQU1TRWM0VURwY3RZTFh3aEx6RlFwcXpidklNamRablQ2VVZHa1E?oc=5",
+      "medio": "OnCubaNews",
+      "fecha": "2026-12-29T11:57:00.000Z",
+      "resumen": "\"La historia pondrá al actual Gobierno de Colombia y a su representante ante Naciones Unidas en el lugar que le corresponde: en el basurero de la historia\", afirmó el diplomático cubano.",
+      "imagen": "http://www.bing.com/th?id=ONUT.Blz82fdx3uTQKUrIoZxxog&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba manda al Gobierno colombiano «al basurero de la historia» por aplaudir ataque de EE. UU.",
+      "url": "https://mioriente.com/internacional/cuba-colombia-basurero-historia-eeuu/",
+      "medio": "Mi Oriente",
+      "fecha": "2026-12-29T11:52:00.000Z",
+      "resumen": "El ataque, celebrado ayer por el presidente De la Espriella, fue también justificado por el embajador de Colombia en Naciones Unidas, Mauricio Gaona.",
+      "imagen": "http://www.bing.com/th?id=ONUT.bB9D3EY3C5oeKX5paE3qZw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "El Consejo de Seguridad de la ONU se reunirá de urgencia tras la operación militar de Estados Unidos contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRUZhamtTWmVERU1LSG1EZDJsUS1YQjZZLU41c0FWM20yYm8tMENNUkNNWVRPb1UtZm9iamt0TThlSncwRGZXeHBqR01XRlNhaDNSUjlZOUJIdEd6OEJaeFlLV2lkZXF1d21Hd3BxbHA2dUtXT0E4dDRZQ3VIM1hFb0dic0F0RE1TTnRUazVSQm9mYjZueG1ENldyajA4N2trMFZpdTdCaWZjZGpjbkd3Q1JIejVpdjVYQjBDaEpTWGdjMUg3aUVoV21hbWJsS1NCQkFtUVpaRENEbUg4eDQ4U1M3Q0xrZG8w?oc=5",
+      "medio": "Radio Monumental",
+      "fecha": "2026-12-29T11:50:46.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cuba apuntó a Gobierno De la Espriella ante ONU por ataque de EE. UU.: \"Basurero de la historia\"",
+      "url": "https://www.pulzo.com/nacion/cuba-mando-gobierno-espriella-basurero-historia-por-ataque-eeuu-PP5390373",
+      "medio": "Pulzo",
+      "fecha": "2026-12-29T11:29:00.000Z",
+      "resumen": "El embajador de Cuba en la ONU mandó al Gobierno colombiano al basurero de la historia tras el choque con Mauricio Gaona por el ataque de EE. UU.",
+      "imagen": "http://www.bing.com/th?id=ONUT.LlEYNftlGLcOcjlP9MQO0w&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "\"El régimen cubano está a punto de desaparecer\": Cuba responde con insulto a una firme intervención de Colombia en reunión de emergencia de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPN2hZNFhyTHFQdEJiMHV0WXd3MkhSakkyZW9vU21aT3BrdDRJSVA5ZTBrd01DUDJYY1RnQ2VlT3M4TUVlZkNCS1EyUHpGY3JjNDlXSHoxYmdiTTVuUzFMSF9id2xHdkgzbTEta2xVM3B6OGlkR3k4TTJIZXM2V2U2Yy01ak1uUnRQZEd0MG85dUw3M0VCNzd2R3ZvMmxOQVBQWUZIMVBzb0stV2c3ejJXeGRpcmh6UkF0TnlpRU40UnVMQTduUW43Z194c0FGTVE2dC1aSWgzRnk4bDhfekY2aGRxcEV5dWtoTDRCeVlOYUpKRVl2ZEVfT0tRUmZNZ0VIZGFlYThzUGFNVDJLZVEwM0VCV0FnUms5NVRsZ9IBnAJBVV95cUxOVDg3UVdaWUxIR1JaRkpkNWxYZjZGenFpVzNlaHI3YWs0X1F6OG1aeXN2N0hFNmNhVm5zSXp0T2xuTjNoZUFZRWwzYS1ENmF4Zl8tT1BGTWNTdm53X3o5bGhfU2lGZTJMekYxeWUxZW4zU2ZzcEJ0NkY4Rjc2dWlXYUZpS1VqNWVnSDNTQ3lIMjNtVHY1VFE3SzNqcGlmeTl6ZndIVTduM1d4X1h2NWRsMzRlZmFYSDFmcWVyYzRleUtxZFM3S3F2eFhwSE1OOGRobmVuUU11RDIwdWFkVXA3R2g3bWFKWXBabzhyeGR1SVBkUDFBWGlaSXhoV25SZVo1VkV5ZjZxR2E1MGpvemNQVHp2Nk54VFJKa3UwNw?oc=5",
+      "medio": "NTN24",
+      "fecha": "2026-12-29T11:09:00.000Z",
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, brindó un contundente discurso contra la dictadura cubana tras los ataques de Estados Unidos el ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.CbCvn-MigouYkLfpRN7GoQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia respalda ataque de EU a Cuba ante Consejo de Seguridad de la ONU",
+      "url": "https://cincoradio.com.mx/colombia-respalda-ataque-de-eu-a-cuba-ante-consejo-de-seguridad-de-la-onu/",
+      "medio": "Cinco Radio",
+      "fecha": "2026-12-29T10:56:00.000Z",
+      "resumen": "Pekín, China.- Este martes 29 de diciembre, el Consejo de Seguridad de las Naciones Unidas se reunió de emergencia para tratar el ataque militar de Estados Unidos contra Cuba, en medio de crecientes t ...",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia acusa a Cuba ante el Consejo de Seguridad de la ONU de respaldar durante décadas a grupos guerrilleros",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSV85TmNrRHlpbXF4LUIzM1lpd0NuaC10OWdaMGNGb2d5eFRybV9yTHBWUWZZMUJDVzVRVEJGam1NOXFRaWNlY1QxVVQ3NkVFWWI2YXlHUW5feU5Ob2loRWJabnhfVjFWQnh3cGNacXFROUtlX043dUxFOVd3dXVUT1gta1UyZE1lVGRQeHk2aXIwRW9hZEx5UXJLRzI4S1NzZGF4b212MkVsUUxWaHlzXy16Rk8xalljOV95RDgtNkdzemppcHpkS0NQQ2ZMWlMzY3RSNW92TnJmNFdTbW4xX1J5Y2ZwLTdBUnZIOUZaTEp5QQ?oc=5",
+      "medio": "Atlántico en Noticias",
+      "fecha": "2026-12-29T10:42:00.000Z",
+      "resumen": "El Gobierno de Colombia volvió a cuestionar al régimen cubano ante Naciones Unidas. Durante una sesión del Consejo de Seguridad de la ONU, el embajador ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.FGFttsIqnCkZ-rX_HfMlJg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba en la ONU: dijo que el Gobierno de Colombia quedará en “el basurero de la historia”",
+      "url": "https://radiomitre.cienradios.com/internacionales/cuba-en-la-onu-dijo-que-el-gobierno-de-colombia-quedara-en-el-basurero-de-la-historia/",
+      "medio": "Radio Mitre",
+      "fecha": "2026-12-29T10:38:00.000Z",
+      "resumen": "El cruce ocurrió en el Consejo de Seguridad, reunido de urgencia en Nueva York tras el ataque de Estados Unidos contra instalaciones militares de la isla ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.Wc3YUabdAGtUNGqOqF-SAA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba manda al Gobierno colombiano “al basurero de la historia” tras justificar ataque",
+      "url": "https://elsiglo.com.pa/internacional/america/cuba-manda-al-gobierno-colombiano-al-basurero-de-la-historia-tras-justificar-ataque-PM28242278",
+      "medio": "El Siglo",
+      "fecha": "2026-12-29T10:30:00.000Z",
+      "resumen": "El representante de Cuba ante la ONU, Ernesto Soberón, envió este martes al Gobierno de Colombia “al basurero de la historia” después de que su embajador en Naciones Unidas justificara el ataque de Es ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.loPOPKaRoSj95irw3Vj74w&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "'La historia pondrá al actual Gobierno de Colombia en el basurero de la historia': representante de Cuba ante la ONU tras respaldo a ataque de EE. UU.",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUzY0RXRwRjItck5jeGpybXA3Z0hKX2pVV1dYNlJfb2kyZ2lEUGt4U1E1WFV5bDVXekFqWDRfSXdLcGQxeFgwNXE0Z1hUZWJ6UkYzNVdmRlpHSG1nM0cta0taRlhNZ0h4bTZpLW5ybUNaUlZtcEpTbmJVVE9kN2dsR2JncXpkeGlCbWdpWnFoTlhDQllkYllKSTUwa05zc2JYRS1uVlhOV2QwVHY5WGhOY1Zka19IVGVMZE51ZkttNUM4SEowVXdtNDRNZHVMWmQ0N0I1TFIzakxUY3pOYUItdHRsdDVORTJSLXNaY0lSdDRpcEVwY3dvTTFRZk81ajcwcFF5QUw0d0JLNHJTM0xiTFdhSXdRNGpHdDFhRjE5VnBRNmZP?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-29T10:11:14.000Z",
+      "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, aseguró en el Consejo de Seguridad que el país es víctima del régimen cubano.",
+      "imagen": "http://www.bing.com/th?id=ONUT.XYdpp77KS6RP-iZHaKUkyg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia dice ante el Consejo de Seguridad de la ONU que es víctima del \"régimen cubano\"",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1ZM3A2RUczVVJEcWN6S2drS01tUDNmNFRIeWZXRmhHWHpuYzBMcmg4SGFlRE9fRmFJVlpjQ1dGTzJnMVpjb0l2UE4zQnVmZXZ1MDhSZ1RlanFCMnNPZFlrUnFnLWdMVVJwelVCUGF6bXZNY2puVGZfWkZfMDBZY0lwWW5LTUtuZ1R3T0FEa3EyTWlmMnRyckQzTjJFbHBNbFVtcnEwdmtWcEhJaDlnYjZJaDZxTXc?oc=5",
+      "medio": "Zona Cero",
+      "fecha": "2026-12-29T10:03:00.000Z",
+      "resumen": "Lo acusó de acoger y apoyar durante décadas a grupos guerrilleros.",
+      "imagen": "http://www.bing.com/th?id=ONUT.EKDPRUlrzcwUvjfuobYVvw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba estalla contra Colombia en la ONU y lo manda al basurero de la historia por defender ataque de EE. UU.",
+      "url": "https://www.msn.com/es-co/noticias/mundo/cuba-estalla-contra-colombia-en-la-onu-y-lo-manda-al-basurero-de-la-historia-por-defender-ataque-de-ee-uu/ar-AA2kybvY",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-29T10:00:34.000Z",
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, cuestionó que se invoque el principio de soberanía para defender al Gobierno cubano y aseguró que también debe garantizarse el derecho a la libre ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.3Qgueknls4q7h7d_yLLuUg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "'Colombia ha sido una víctima directa del régimen de los Castro en Cuba': embajador Mauricio Gaona ante el Consejo de Seguridad de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMS1uMENIT2RobkMzLWhlbmVTT1ZCdjBGNnNVb3E3WUloQ0FMbV9yZFFVb3BhSXA1WTFGeE5HTXlrUXNmUk0xRmVObFdmSmNPRXVtZm1Rem1fUmR6bXFhNVJIRVNRWEpnTVJnLXNuc3VLZl9kQjY0OVFMTEZ3MFJjVkJGbnZJaDI3MGR0dlNGZXptdmx5OFpqYXNzcVd4X1hBMGJBYVBvSTExUnFRQnpFQjlDT29aSU5OcGdIZDNuc1VfbjdHQWhvZzl0bF9GU000cTJ2Mm8yU203cUtNdG1fV3QyQ19vdXBIUXN3RWFDM2djNmg5SmE4YzA2SFVkeE9zeGRiY0xZTEZJbWdzci16bVJPY9IBmAJBVV95cUxPTmNxV0ZZUEFnQWR5bVZsbU13R3lCVU1vRURqWHZpSnpEMmJETVdkb2JJTWd0V3NVcGcycWMwNEZaSENwaDZNVThhdEx2WjVnVjBpR0w4cXBtcU1PeVA5RUJ2V2NyaWMxdXphYllFQ2hWcWdLZ1ZLNUNWNGtubzJnWUUyUkRMcHJjWk5pRW4xX0dtdzBfcEdaLUhTNHpfbFVJR212ZTJMemRVb1JTVnNjaHdobVNGNkNyMTRISEk1LVNPZzRmcUczazN2SjA2Qkh2UF9XY1dPaVppSWFNWEpxRFhMRUdvLVp2VFVxdXBCSU5fT0NTNVhzOXhrQ056dWdQRTFPbUdpdEEzVC1pM0x3dTFaNXIzZS14?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-29T10:00:07.000Z",
+      "resumen": "El régimen ha protegido a terroristas colombianos como a los cabecillas del Eln.",
+      "imagen": "http://www.bing.com/th?id=ONUT.SlvNKdloo4L_6WycSYxlbg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia dice ante el Consejo de Seguridad de ONU que es víctima del \"régimen cubano\"",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLU1kaVo2ZTNKOFE3QWVuLTJOUkZIUVdDX015MDg2cWF6ZWhleC02NUtEZmdJSnB2SEl3MU9JMXhrbnlkaU1QUXZ0V0tuSVYySHVqcGcyM05zeDJvbWd4SXNrMnRWNkVsQmFtb2p5eXBpV0FvNzg1SkJPN280VnlaR2ZKbHFkTGhMd0RWZVJZa3k4NE1qTHRlTmIzV25qT3d4ZzFhaTcwZ9IBrAFBVV95cUxOUDJPbE45Mi1kcVdBdzBESEtzYzdSYnZ5YjMzQ2Vkd3lZSzJ1bW1OOUphRHlneHJNc1JETG9IVFBFdVYyLUNsdmpVNDk4c1ZfazhoNU1PNFV6ZTFqbzJoU1hVdU1zX1FaeXE4bnduSU85VTRIM2E1cjBqcklGaDIzX0tQMWNKZmdMNlN3RDNhN3B3T2R2ZzNUaS0xSnliMmdPcG1WQkhLVjRuYUFR?oc=5",
+      "medio": "ABC",
+      "fecha": "2026-12-29T10:00:00.000Z",
+      "resumen": "Naciones Unidas/Bogotá, 29 dic (EFE).- El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, aseguró este martes ante el Consejo de Seguridad de la ONU que su país es víctima del \"régimen cub ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.0-BzhithrkeKyzwEEzv6HA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia acusa a Cuba de respaldar a las Farc y al ELN ante la ONU",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcW5JbnBUbmxyaFJqTG1TcEZ6ZHdfVnN5V1dhZUZfZ0IxQ0lqcW0tRC1DUG1qTTc4aTlRRC1nU3lrbS1vbi10eWZ5VUVqRnMwWk9jR1lUVXUzVnJaQ185bFRyVV9COXROeVJLTmJiRFA0LXZvYUluU2ZoTllzYlhZeHIyb2FzTW5jM25KX2pBaEhLYWlpRGVZTW9PN1U5SEFKdWIxUVRkU043dEVwaTB6dm1jd3pGOTV3bnc?oc=5",
+      "medio": "Eluniversal.com.co",
+      "fecha": "2026-12-29T09:35:00.000Z",
+      "resumen": "El embajador de Colombia ante Naciones Unidas afirmó ante el Consejo de Seguridad de la ONU que Cuba ha acogido y respaldado durante décadas a grupos guerrilleros. Estos son los detalles.",
+      "imagen": ""
+    },
+    {
+      "titulo": "“Colombia ha sido una víctima directa del régimen cubano”: embajador ante la ONU",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY2xOekktbDBOZ0xSWnUwbGVUN3pjM0hpdkk1LXdWaHBJb2dJV2gtRlBTeElUVC1HVzBRd19GcFRLUF85M2IwUldiUmx0dUMzdFdmQVppSEwtRlpyOW5fRy1RTko3LXA1TDRmS0NjTG9VazFCSEVuTlFxUnZpOHNUeU1jS3dpaXRwOGtybGxhdGROdXdhM1lNXzczRmNHU3hIQXVzTWhpT2RPSTN4MXdOUWZycWQxRDdNbHBqR21fNFl3b0tyeWpib2NucXdNOThhZk00NmZqRl9OWEU2amN6TzNsY9IB_gFBVV95cUxQdmktNERLZWpjYlNCWnhZUzVOY2phUjJETGt4eWlRRXhxckFUdGRaNWV1UlFvcUgzN3NqeWhHZ25pY0J1anQySFI0aW9iWXc5YmZtdEloWC16dTBqMEk2RlhlcW5yeVJoZ1lPdGVpdzEySUkzVnNYcV90RUcwTWdMNFZidG1VcDZ4R2wyRnVIUWFWS3U3WnBLX28xUnJEWHdlQnBkanNaSWRPY2RUbHpaN01XTlkzLV9PZF8xS1lweFoxOHE4UTFsajlKbEZfb1IwdmRPbzV6XzlvMW9pMk5YM2gzU1R6Z2stRFZPTEpfV3VsSmpyNWE2VzZJVGtZdw?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-29T09:30:00.000Z",
+      "resumen": "Mauricio Gaona sostuvo que la soberanía no puede convertirse en un argumento para justificar la represión y defendió el derecho de los cubanos a decidir su propio destino. “Un poder que reprime la lib ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.FOsC2IkuFtIFTs2JOP9Vkg&pid=News&w=640&h=360&c=7"
+    },
     {
       "titulo": "Consejo de Seguridad de la ONU, reunión de emergencia por Cuba",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWlp0RF9vOTkwMnN0azhQUDhEOHhjdXJqaVYyQ01qZHVzLVFlY3lrV3RyOEFVRFV1bUREZmczejJadXdjajFjLWxTcmJIc2pRSFl6bGxyUnowRW1GZThlUnFqTUVNSHdmQXNnUllQRHFqTGFkNFNMR3ZxdlNiQUVFZ25rdGVhN21PcDl2ckFXT0h4RWMzc1o5RVAycXFQbzBpZmRrOU1WSl9SVU1tNXk4RFltSGhlN0l1V3c?oc=5",
       "medio": "Periódico 26",
       "fecha": "2026-12-29T08:25:08.000Z",
       "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YQ3k1SDFSb2pZN0ZzQTg2akRnQkJDVkpPTFB2el9iU0pJU3drcVlqNS1MaUtnNlJyLXBua0U3d2FxQml2bVRHU3JFRlZlQlI2MHRwZXpidw?oc=5",
+      "medio": "UN News",
+      "fecha": "2026-12-29T07:20:00.000Z",
+      "resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de un ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.AF1WyOf76uDtXjufF-OqmQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU concluye sesión de emergencia sobre Cuba sin votar una resolución",
+      "url": "https://www.periodicocubano.com/consejo-de-seguridad-de-la-onu-concluye-sesion-de-emergencia-sobre-cuba-sin-votar-una-resolucion/",
+      "medio": "Periódico Cubano",
+      "fecha": "2026-12-29T07:11:00.000Z",
+      "resumen": "El embajador Mike Waltz presentó fotografías de equipos militares cubanos que representaban una amenaza para la seguridad nacional de EEUU ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.lAd7xoLTff38h9WyH_ReZA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU abordó ataque de Estados Unidos a Cuba: ¡Colombia respaldó bombardeo!",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazNSRzRfeGdGTGNKWnpHeTZSVEI3OFktaFFNaWlFRHZFQklwcVQtcEl4QzNNRnlaRDU4aGU3Z3dDQmtyS0dLeEdyNzlwNDdkbjMxcy12LU1KbWo0SDdhMlpkQldmTU14RDcxLW9KRXk5VVRqRnRzaUtDNkNwbHJWVm1ZUzBRckNTSnBrUHBXWXltUTZINlJqZE9lR1Z0T0xuX3pha1VKN3NKMS1vb012dFBTNzhJdHdrdlg2SGh3?oc=5",
+      "medio": "impactonews.co",
+      "fecha": "2026-12-29T06:38:00.000Z",
+      "resumen": "Muy diferente a la postura expuesta por el embajador de Colombia ante esa entidad internacional, Mauricio Gaona, estuvieron los países de Rusia y China, que conminaron a EE. UU. a cesar toda acción mi ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.J0KSKipWg_UgtxpVGhQ1Bg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "\"La soberanía no es un cheque en blanco\": Colombia cuestiona al régimen cubano ante la ONU",
+      "url": "https://diarioversionfinal.com/mundo/la-soberania-no-es-un-cheque-en-blanco-colombia-cuestiona-al-regimen-cubano-ante-la-onu/",
+      "medio": "Diario Versión Final",
+      "fecha": "2026-12-29T05:34:00.000Z",
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, presentó la postura del Gobierno colombiano durante una sesión de emergencia del Consejo de Seguridad de ...",
+      "imagen": "http://www.bing.com/th?id=ONUT._zvz_Wwj-WWLzRFeE3fACQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia cuestiona en la ONU la soberanía que invoca el régimen cubano",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVdYc3BBZVItNkpuT2hFVVZBU1Z3SVZhRjl5ZUZIS1BNc2sxQ2FLWjJsYWZNRExBQVpnY3J0OVlHR3dEZllwSWFwWUdzWkZXZEcwdUpZSDQwb2VPVTJua0Z2VzE3aFg4OEdTcnRocjZmcHRfdllnWXJfeVNxYXlPUUFiMjhJY29kb2ViR2ozYUdaVWQ3YXh1OFQxSXhlTzBZSlFhZHAzVElGTGNuM3AyRzlR?oc=5",
+      "medio": "Agencia de Periodismo Investigativo",
+      "fecha": "2026-12-29T05:17:00.000Z",
+      "resumen": "El representante de Colombia ante las Naciones Unidas, Mauricio Gaona, objetó que se apele a la soberanía para respaldar al Gobierno de Cuba. A su juicio, ese principio no puede imponerse sobre los de ...",
       "imagen": ""
     },
     {
@@ -107,6 +467,14 @@
       "imagen": ""
     },
     {
+      "titulo": "América Latina se divide en la ONU ante ataque de EE. UU. contra Cuba",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/29/america-latina-dividido-ante-ataque-de-ee-uu-contra-cuba/3761446",
+      "medio": "Diario Libre",
+      "fecha": "2026-12-28T19:39:00.000Z",
+      "resumen": "México, Brasil y Panamá piden frenar la escalada militar y promover el diálogoArgentina y Colombia respaldan la cooperación con Washington y cuestionan al Gobierno cubano ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.4P1-_aCravrYSPrS4Fo_XA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Tras ataque a Cuba, Rusia y China piden reunión de emergencia del Consejo de Seguridad de la ONU",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZnZEZjZqNmhiOURPUVJ4dlhOd0VPY0htQURsWThyNVQyRUp3ekFGemZaOGZ4a0tCUERRVmloRFI4UmVJR0NMdnlrTXJ0MlVIZkh6bE9HZWJESlJ5bjg0cTU2QjMycDU2cDZNWll2eXlJSjJGaTBPTUdfMzVzd3RpdGNWeXdvTGhwNms2YmhGUnVFdGtaOEd4aEdJVmFvY2U3MnZnUFExQlVNR3IzLVpOWTBIbHVQWkFRZFNYb0g4T3JLaGplQWVTYkJR?oc=5",
       "medio": "Caracol Radio",
@@ -145,6 +513,14 @@
       "fecha": "2026-12-28T15:59:00.000Z",
       "resumen": "El Consejo de Seguridad de la ONU se reúne este martes de emergencia por los ataques de Estados Unidos contra Cuba, a pedido de Cuba, Rusia y China.",
       "imagen": "http://www.bing.com/th?id=ONUT.6NfGF65W-tB21IhH46U4Xw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia cuestiona ante la ONU legitimidad soberana del régimen cubano",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1poWEtxYjBONjRJd3F3aWVyQklEV2Mzd2dGNnJVNkhNZzdsVUU5QzNyOXJZT1lTai15MUVpY3BtUTJsQXI4Nnc2OG5iQ2ttbTJLWk51MW56ODE5QXRmVzFmcW9BU0U1RE9WeFdhOUNYVEVVaW1pbHFhdG9GMWd0T3hwS0RHTGlFNWFzTkJ5d2syVVlPc0w5VmlsOXhGZWRJck56SlBNTlROaFk2SVN5Qg?oc=5",
+      "medio": "El Nuevo Siglo",
+      "fecha": "2026-12-28T15:59:00.000Z",
+      "resumen": "Colombia intervino ante el Consejo de Seguridad de la ONU para señalar que la soberanía no puede encubrir violaciones de derechos humanos en Cuba, recordando el apoyo del régimen al M-19 y las Farc.",
+      "imagen": "http://www.bing.com/th?id=ONUT.k_r-EVAcYeNMXfsK3Lpv-A&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Lula consideró “inaceptables” los ataques contra Cuba y apoyó una convocatoria de emergencia al Consejo de Seguridad de la ONU",
@@ -265,382 +641,6 @@
       "fecha": "2026-12-26T10:13:08.000Z",
       "resumen": "",
       "imagen": ""
-    },
-    {
-      "titulo": "La exigencia de Colombia y la Celac ante la ONU: América Latina reclama su turno para ocupar la Secretaría General",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcEV0bEE1cWdlTlp3RXMyV2VxdER4RXdyejF6UWhEU3VqeHZZZXNjLVp0aE05VkpxYzVsbGdMbmZWMFhTQVpaZzlKZ1YtRXdrSFpleFZoMWtSQWlMV0RzNGZTOW1KVkg2cGJVQk5yc0ZkU3JoVzNkSHphM2Y0VTFiSkNuQkx3ZGVERU82M29BTDA0bWRQRzA4ZldHRTR6M1U1ZWhRUGhmUzAyMnU3UjBCek9yY2Nmak1Sc1JkOTRFN2oxZFNxeUMtZEpKMjA1Z0lJaEctbDZmeUM4MHFJa2FjLWpKWEZ6TXRHM2JNcG1OanFQQXpk0gH6AUFVX3lxTFA2MzNwaHpFWFVXSTZvSHBZZTBibUJhVE5nU3U4SlRkZERMS0kwUzBDUDJqTmQwckozRzdhdHRhVnVRWHRId0hwR0d1Q05HLXcxeHRJa05TZW5zbjNZbktneEdhNHdOSGhMOHAwVHVJdmJNaGNwMjN0V1NPR0dXbTRHUTZGZlZESnoxNGl0d1BPck50S1hQQ0xKN09aZ2JnQWtIQ3E2bWsycFVkUnJ6eTFzcDRXTEZFeVFXU3JDTVVJeW8zNUFOc3JwazVQOGx5ZHQyalZyWXB0Y3BmMndWUUhuSVNkYjFuUFctSV8yWnVpaVRLUHVOUzFrVHc?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-26T09:49:00.000Z",
-      "resumen": "La declaración presentada en nombre de la CELAC cuestiona que, después de cerca de un año de consultas, el Consejo de Seguridad no haya logrado un acuerdo sobre la designación.",
-      "imagen": "http://www.bing.com/th?id=ONUT.epoa_APwYA6QO7IEJzBtzw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Tras ataque en Cuba, el Consejo de Seguridad de la ONU tendrá reunión de emergencia",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGtGb0w5S01uYTJ0U3FzU0pyV29HcWhqQS1JS09BdEI1X2haZU9sbF84cVFqNmNMY0ZQN0lsZjFKZU1GY2s2ZGY5V2lUUzZlcEw1QVhiSlhTTTdTZ1FJczlGNFhob3BtcXRhbnpuOEhndWVhdzg3ZldIdFRpRUpRdmtuQWl0d3dzUjZfUjNpRlZMby1NOEZHZy15c1VOeVJUVGRob3lOd25IUE1iZ3FFc05ocHdzREc0X2dIWTI5Q2FQMWo5RkVyU2lrNjnSAcwBQVVfeXFMT2NKYmhVLVF6aFk5emNldDZiX0pSU1V6MzR2TGNHMG9SQmZHT1h6UnNSRnZLQWYtNHNocW5ycUM3WFRucmVQM01xdVFmVDY2ckhkVEluUUdYVVJRaGFTODFlUWNjcXpOUHAzZFZUMDNDam5nZi1HdVJiSGpFQmNlZUtGTUpKT2NybENQN2QxekR0TkIzSTJ3aVg4NkNMaUk5bVVkYm1SYVRyTWU3ZmxqVEdKaU9nbnVxTFBxVEV2UjVWbWdKTVBaZTBGTGY4?oc=5",
-      "medio": "Noticias RCN",
-      "fecha": "2026-12-26T08:00:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "El general Ramón Guardado Sánchez concluye una misión histórica de México en las operaciones de paz de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTm1YYS1JcFFLcTUzVkdSUkduTTJBWjU5b045M0dYdUg5OTdHV3JtWnFvc2VPblY5Ym9kVGZWYmtHWm9ITk54MGt2d3Z6bmFTY3Y2WnNCZERoeE9IRG4xSkdTLWJHS0djUFR1Qk9ybEZzTWJvMnlfT1Z5MWtiS2hvSWtzTkxZNFlHNUlrNnlJbWw2SVpESmtIdU1wdjVqaFRWcTRFVHV3UjFYNHVTVGNIT3g4UDBJTWRudmlrdWQ1YWozMXVHSGMxUVcxLThYbDBHTnVBYVFWRjRwd3Yy?oc=5",
-      "medio": "Mi Punto de Vista",
-      "fecha": "2026-12-26T05:03:27.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXZtdTU3aEVTM3BoTnpyNE1CZ245dk9LcHpyRFlKd2RDUzE1NzZwNUc5Y3hBRGV1WFBoSGJ4OHBCd3lMQkhGdFFvbWdUTWFPYmhRS3dfNjc2ckxNZ2d2VmkxQ1QwYjUzaTVqYXJJbkFqUWFMNVNvZnBkd0dNNWNoajczcktWblRXZ2ZkSVg4NmFtcVM3ZGZRQ1hrcUdwWVA0amt0WmxYWDRuMDgxanBYTm1XNkZUMVRMYm5HR2h2R2FfZTMydW1LdUpBU2pJS3BFVnZoeFFYYmhuT042NmNFONIB-wFBVV95cUxPTTIyWmtxQWVibjVxMjk0c05mNWpRWTMzMkJvOHVyMlhjWl81akliZGpjOXBobWcwZGpKUEJDUFlyVDc5V2RUa0dvTTk0cU5VVTR5WVFhNERqNTVRM1dES0pRblZBcWx1a1ZvR1dFV0t3Wm1jd0NNV2M5LXhFcXV0aXlxdjktTnRqQWJkZ3RJanR2RlZuc0N0VFA4WWMtSkQ5Y1VDTTJTQkVnZkh4SDF1anZJa1NKd01kOFdrR1p3TWNzV2RHSHVKZHJyVnJHY21tMGx2SEI4Y25wbEhiM1B1TzZWeTBrLTNEZjdzUmM1TVBGNEVQS2FwZG1hQQ?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-26T00:17:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "José Obdulio Gaviria arremete contra Santos por las aspiraciones de Holguín a la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGNfaFhuRi1LQm1wTFdHNE51SV81bV9URUliNVduX1MtemEzdHFEOEtST1B4eS04RFlFRGxnQ0p1b1hjVWNybXpzUTVXMlktWk9nSTZ3NGhaOXJqaTE1a0N0NHA2UVpicG50NUFFN2Z4aHpDM3BwWkVJMC1GQ2lFa1M3MHJFYy1KX3o3LV8xdWZTR0NYRU92QzU3dkxENTJyZkxrWU1IX3NQY19MVWh0QThwUjBsTW1mbDJvcW8xZ0NHQQ?oc=5",
-      "medio": "Agencia de Periodismo Investigativo",
-      "fecha": "2026-12-25T23:59:48.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ramón Guardado Sánchez concluye una misión histórica para México al frente de las operaciones de paz de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZFRZWVdTSXZ1VXhNRWc1YV8wekdHcUsyeXpiMEkybzFDYUpkNWp2eHpmdTN3U1E0NE1MSDA0eUFkYmIyWTBFa1NBd1h4VlJweEN3VUdQQks3ckRKeUIzN1ZoNUpsTW5hSVZBXzgtd29zaFJGQWtWQXRIYUlkbmpNbktUSVlmdE04SU5ZclRIMGIwN1FGcTgxZThCV1BMa3J1b2QtTFFPb21FakJWZFQycmVndUpFLUVQVVEzWkM2NzVlSGtuT1hGRXRUQWVOWkdkajVpY1hfWW1VOW94cEE?oc=5",
-      "medio": "Mi Punto de Vista",
-      "fecha": "2026-12-25T15:41:30.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Un llamado a construir un mundo mejor: el legado del general mexicano Ramón Guardado Sánchez al concluir su misión de paz | Noticias ONU",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zbXB0WmRRajdlbk9FT0RfdVQxaGtReUJCY0FiZ2Rha2NncFlYUFFBSnlSYWhvVWNna3dabm4xbE1NM1hqMFA5SktZZk4xTWxGVnBpeFZyWQ?oc=5",
-      "medio": "UN News",
-      "fecha": "2026-12-25T15:00:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "José Obdulio Gaviria cuestionó a Juan Manuel Santos por posible candidatura de María Ángela Holguín a la ONU: “codicia santista”",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcXdTZ19OVHV1Z1JIT3pQSWl3WWNIRFdzNXUyd0JJWGtYLVYzZHN5LU5COC05aUlMU1Q1d0JZZ1UyWVQ3YncwaFVqRmh0UEVCN05Bc3dGejhSNnMwRVlIcUUxa19yVzAzTXZkSW8ybGdYQXo1WEViLVkyRC1lREt3cEVsVWs0TTNqSksxVVhQb001OVdNb3NWamxfSzdtZFdoLXZrbld5TGsxeVBPamZvVS1DblhOSHhIaThRekZkUGFFWXE1S2pHeWFseFBaazdrRjNNYUg3bGo1QmRJN2U3WEdtS2xVb1V4U2JmaFBwOTVxd0YtbTZzYnBGUFp5SDjSAZoCQVVfeXFMUFpjY01BSlUwcmEwOEIxZDh1Z29Fb21fU0NFMUZpcERWRzdwc0YzMFM3RFNMdlh5M1RuMlJjZjAwTE5QQzdyZkgyTjNMREdLci13MFk1X1NkODZRN0ZIS0pWYWk1YmZvWXBROXF1VXJ1OFhpX1NWVXl2V25FbmJiQ1kzN0pOcHczRkN4bnp2OXBmZ1BpY1pjQkw5OHJrMEpFbk05RXgwT09KSDBWNk13b3JRNy0yb19MdDNTVG5RQlFKdU5HY3dwRmx3VGY0S1JxYmNsM2FyY1h2eEpaOWZhZk9JTm9SNDhwZmc5RkQ2QkU4OGhtQlZZTEYxYmF4Z2IxbzNQaVVubDJHNlV0b2lVdVFRd3lJQVRrN3JB?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-25T14:17:00.000Z",
-      "resumen": "La postura de la administración de Abelardo de la Espriella se conoce mientras el Consejo de Seguridad de Naciones Unidas intenta llegar a un consenso sobre el reemplazo de António Guterres. La falta ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.5FjULdNgoVLtpIPNAgQAhQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Sin lograr resolver el bloqueo sucesorio, la ONU nombra a su primera secretaria general, interina",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRm5GdUVhVDJJbEdJeEtfM2FZajhyS2hMVVNCeFkyVWp1SUdCaE5CSndGYmktVEl4VF83NFdRV2R5eG1ZVFY2bWZQWGstMjM1cDF3VEtBMjBFcUEtbndLaGQ0bG1RVTJodWRYMWNFR0ZQc1JqYzNFcjVnMHItZVdLX2J6THpOSmpDNjRWUDNTZEdta2UybmdkNGtLdEMyNDRaSklBNjdUX2lOOGhUWmdiWmlFY1R2bTI2QVY0ZnZFYkRKMEd4WGVMX0FLdF9wcnVqaDF4R1hDU1ctMTFQdWZsOGd5UXRoSzNLLVlR?oc=5",
-      "medio": "vanguardia.com.mx",
-      "fecha": "2026-12-24T21:04:16.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Gobierno colombiano no respaldará candidatura de María Ángela Holguín a la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQVN2VnpJbU5PcTlQLUJBcWNoWVliNWtRRmZSSndoRGZGNjBGal8zUDllM0pBWGNCRVdSNjdCQWZWVmhkeWpJcFozN1dBSlZpNEJzbGVIeUJvdU9CT3R4WlZpWWNyM25qYXlHNElLWXl6S2VIYnloWUlaZVExbHRUNXRpNjZtMHczYzJUQ0g4Mmt1eWs5a1l2ZFZLNmF6QXZ0bzIya3dUSUhnQzBmS213Z0ZGT3k3QV9pQUsyTnJQUDhXcVJTT1hoOGpaaUlNS1JyUmtoT25Fcw?oc=5",
-      "medio": "Agencia de Periodismo Investigativo",
-      "fecha": "2026-12-24T14:10:15.000Z",
-      "resumen": "El Gobierno colombiano no respaldará una eventual candidatura de la excanciller María Ángela Holguín a la Secretaría General de las Naciones Unidas (ONU), según confirmó el embajador de Colombia ante ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.TwVjin40GDU2MUMqvGLuoA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard dirigirá la ONU de forma interina y Colombia pide respetar el turno regional",
-      "url": "https://www.minuto30.com/catherine-pollard-dirigira-la-onu-de-forma-interina-y-colombia-pide-respetar-el-turno-regional/2466323/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-24T09:01:00.000Z",
-      "resumen": "Catherine Pollard fue designada secretaria general interina de la ONU por dos meses desde el 1 de enero; Colombia pidió respetar el turno de América Latina.",
-      "imagen": "http://www.bing.com/th?id=ONUT.pHsjxXwQ1c6HECTE4W9vlA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "José Fernando Flórez Ruiz fue nombrado embajador alterno de Colombia ante la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkM4dmhmMU1qeWp6Rm5GQTFoWGJSdHktdXZHRERZVGlUOVRDd1pZTlN6UTl5bWN4c0J3dWF0TDVuaGQtY0swcmpOZldVUVVfQ0JfNmRpNi1CT25oZE5MN216TGdINWhUbEhwenJ5SDhKOG1qMFBaeS1DSFptTXVmbU9LN0ZkUFdaZEZYMHB6SlRHVnB0WXQ1UEV4NjU1aldaWllNdXMwMlIyOEpnUjhLNUF4bW9GZkZfR0lRVUktMGYzUdIBwgFBVV95cUxPX1dkRWxNYkUxRk9ITmk5NTdHRU9tdU1yNzlOemZsUE9pcXNjVnJUUVg3aGZzZEFqRENuNjFhcm1wamtiVHA1T1RXc2M1T3dTV2phNW8wWTZ4ZHlULUxTamw5SGUzMzJieEpfYzdlTHNVWEdnUURVQk9OSUNZOC04SWNKZjJpY1N4bUwwTlZuSkZuUHFfaTd6OGR4dlpFUlRGWG1xSXpUQTRiNVUyMUlWSm5hTVluQnlGLWpqZEZtLVZ5QQ?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-12-24T06:49:50.000Z",
-      "resumen": "Entre sus funciones estará acompañar y reemplazar al jefe de la misión en la Asamblea General, el Consejo de Seguridad y otros órganos de la organización ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.dbnpStkyLLkrScrK-z8ngg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "La ONU nombra a su primera secretaria general, interina, sin resolver el bloqueo sucesorio",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlFrUHhMc3VkRWVCVjlEdUlhRUY4di1Ec25lYThXRGFwNk02VzFvOVNoZmpZVkFGWDVTOHB1a1hTLV9qR1hjenJ1ZlBtUUw3RGVGZFZNd2swM05oRGFTdTZXLXVjcUxPNF9wTE1obU9ZRjAxVEdjc3lwZkZVaGJyQzB4NlJVdV9GS1l0S2RBMWFGVDBBRXpHQ2V1UGw0ZGFxc0RFUTk0TlZGR1FZekV4X24tR2ZXcmVVQ29aVmo0Qm5kaGZ0WThCOUd5WG9VVUhrbzRJc1hIRDHSAfMBQVVfeXFMTW5GSFlzMzQ0T3c0SWNLUmZPMzZwYXpYdDJXZ283WDlHV1Jta0h4TTVncldZbm1ROTRLMFpkSDRxbEdUMnFJTG9Cc05qVzVfc2J6MTROd2p6dXV0TWtEbHVJN21oeGxMSkJJZnVDd1Y0T2RYMjhsOHY4YTRpcnc1WjVsRTdNT2trRmcwemdqcV90U3VkVUJsYzlYSWViU2JabWpnRXhhck5vX2JJUEh5RVdPQ191Q21WQnJHeE9wMFBLSUpNX2Ixa2VMaW9wcFVPWUZackR5VE9JMXFmdFBnejkxeHFXQnVhdHNudzZWYlUtVldR?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-23T22:15:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Gobierno de Abelardo De la Espriella le cerró la puerta a María Ángela Holguín para llegar a la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN2dJVmdyWjVZcDFHajRaVGRlby1mMndQUFhIVnhfcXFPTlhlMVA3UTRKVXJIemdpckd0ZG1uT3FmOWZJVTQybExwdzNJd0hGVk51ZTc1cEE0aXhLeFhhYXdVNTViNXA4MHNmSGR1Z0JZbWlZakZaVHJ6QUJVQ2ZtWVJCQWNDWFBDckRFNWd1WTE1YWNScHp4N1lFX1U1NW9OcnFhX3p2SzhadmtDMWJNUTdRaFBSdEtxcTdPWnNsNUdFU1RqcTdxR0Z6MWZHTEdFazhPZHNsblJ3V2tOMXJfSy0xelpFZElpemwtcWNQYXV4RVkwZnRfSm5PNXRmWWvSAZoCQVVfeXFMTWRMSWpaTkUybnE2SlVpaFA2eENqNE5pUnJBX2lJRVM2RldGUllyNEdQdENQOElJai00QXpPSW5OM3RjbjBwcWx5R0Ezbmd5bHBDd0VlQ2h3ekdQbDkyVnFqRzVVNmpJVjdnTnZkZjNkNFAwTk5kdDVWWHJObWV1RjhLYkxodkVlQXhrWkVmRFpVYUNYODdQbU5uSHB0VmhnWTJpUUVYbnpXbVc4SXRrX0hKMzVTSjRRaG8zdFlwTVAtQnA3ekpobEstYkd2Y0Z2cm5CUkJvVDE2VzJSaGZFZTJaRXJQRmJSTmp1RG9MQzNuQ3R1Ny1mcW9ucWphbXJJelRjbTBSbkZ3dUxKaVFNQm0tRVBCY0J6S0VR?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-23T16:00:00.000Z",
-      "resumen": "El Ejecutivo argumentó que respaldar una cuarta candidatura latinoamericana aumentaría la división en la región.",
-      "imagen": "http://www.bing.com/th?id=ONUT.HwvdRPzZqEsqNjuskJ0q5Q&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Colombia pidió respetar el turno de Latinoamérica y el Caribe para dirigir la ONU: este fue el mensaje de Mauricio Gaona",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSXZRck11eWJCc3JtYnU4MW9GQjhKbDl3VU1EMnZpT2FKbTMtbWlHZmw0YW81TjZ3UVBieTVHMS1iYmpBbGJpcU1sUUVsaWxsYThuT2xSYVVLb0lCYVpnbVJPZnJwVGZHa3I2aGo0OGFxSlplYTl3SWk3RVg2SGtvYy04cXRSMEtiWDRyR2JfWS0wVGdCd0kzSEdSRDI2WDk3N19jU0Q5enVqS2VXTE5mWW9sMlRvclNobEYydW1sX0E4dUNCTmwtU3pBTnVIVVQtNHRkRFBUWFNZcnA1X2ZQUW9fa3FiQ3lXU1o0ZmtUWm9WT3lWWVV0aNIB_gFBVV95cUxNa1Q5TkhfN1dEUDdxVzcxd2J2LWpHMEwzVmZBQ05LNDlFbThnVlNhdnFpU0ZaWmR6RjMxVlNscnRwVmhWV1NEZm1KWDdBZ0txcWVfYkZIMkdzNENsZDdGMVVLZ0xoMUxkZ1lMR1N6bmRIaG1JRXhJZ0Z6R1Y4dUJJeXhBeEp4OGdHYzBieTlGUE9XTGJKTnM5UnJyTUU1XzNYbjRRMnFicFR3MVRqVnA5eEhNWVdUazcyNkVkSlNsbTFQaTJsMjF4TlAtMEd2YWp3OFc0aHRfRldTNVUwQnViNDRMV1JTV01uLXdiOUZ2SDBVV1N0YkhUU3ZLT2p5UQ?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-23T15:42:01.000Z",
-      "resumen": "Durante su intervención ante la Asamblea General, el diplomático defendió el principio de rotación geográfica y pidió a los países con poder de veto actuar con responsabilidad en la elección del próxi ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.rT3wEOy953CJthAekc6dfQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "De la Espriella no quiere a una mujer colombiana al frente de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzMyNnJXN0JlTFFYWXc5b3VXVUFtN1JzSkJfeU1WVlYzcE4wcDlZRW5VRW5QX2FaMU94YWROQnk5aXJjLTVyLVpnM01wY1lHUHIzTHdFN1U2bWhHVjluNVd3WHJQRXhQV2pFOGF3NVc5OTRMUnM0M04xN2RLVENvcHNMZFdLYUgyT3lNek5UUlJ0SXpSRDVZb0h2YV9TMGt3VVZB?oc=5",
-      "medio": "El Irreverente",
-      "fecha": "2026-12-23T12:51:02.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "María Ángela Holguín no recibió aval del Gobierno para llegar a la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUZSalpIM1J0RGd6LUk2TFl6RHo0cXdwV3duRzlUWVZ0cVFqMDh1MTl3X3dPMFY1eDFrWXp3LXhwZkxkZ3EyOGFLRGVUZjU3cmhoaEJ1bFc1NFZBdnE1aW1xN2UwaGJJUVl0aXViT3V3eXBaMi1oZlU0bk40VmlHYmFrRUd2X2tPOC1XOGNvOXRzZzdfanotVGV1ckxGd25vbE0zem5YY1FXMnJ5X3hRaVRCc0x3N0ctRkZkM3Flcm9UTEJuOUdadThB0gHeAUFVX3lxTE5nV2ZUWHM1dHdTWVVRMEUwT0RfZ0lSUlREV09Uem5XckxJMllhcTF4Qy1xWC1CM2JqWjZhQVc3Q251X2tWR2JTVndpQzJXNm1yMlJKcFZad01CVF9NWUF0Si1pQkxreDlhZUtrRURCZzhiWlhXdGpEdl9RbGItSldqaFZJY0xnaldETzJ1LVhvZnVtX3BUSFpxMGduX0xKTVZmWjVxVmJTNUw4ZlNnUzBpRExGa1BCanZKQnlrTVljeGdnSmJ1Skl5SzN2MnRKTHNibXhUVXh5V2RsTHZ1Zw?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-23T11:16:46.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "La aspiración de María Ángela Holguín a la ONU se queda sin respaldo",
-      "url": "https://www.minuto30.com/holguin-onu-sin-respaldo-colombia-estados-unidos/2466125/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-23T09:12:00.000Z",
-      "resumen": "El Gobierno respaldaría a Rebeca Grynspan y Washington advirtió que no apoyaría a Holguín para la Secretaría General de la ONU.",
-      "imagen": "http://www.bing.com/th?id=ONUT.LR0kxFLhtF7vu4MSWAiUPQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "José Obdulio Gaviria respaldó negativa de Gobierno De la Espriella a candidatura de María Ángela Holguín como secretaria general de la ONU: “No es patriotismo, sino ...",
-      "url": "https://www.infobae.com/colombia/2026/12/23/jose-obdulio-gaviria-respaldo-negativa-de-gobierno-de-la-espriella-a-candidatura-de-maria-angela-holguin-como-secretaria-general-de-la-onu-no-es-patriotismo-sino-coherencia/",
-      "medio": "Infobae",
-      "fecha": "2026-12-23T08:13:00.000Z",
-      "resumen": "Sus declaraciones se conocieron después de que el Ejecutivo confirmó que no respaldará la aspiración de Holguín, una postura que, según la propia exfuncionaria, dificulta sus posibilidades de suceder ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.na1CO65Qbe7t8IGCGGLV4A&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard será titular interina de la ONU por dos meses (10:00 h)",
-      "url": "https://www.adnsureste.info/catherine-pollard-sera-titular-interina-de-la-onu-por-dos-meses-1000-h/",
-      "medio": "ADN Sureste",
-      "fecha": "2026-12-23T08:13:00.000Z",
-      "resumen": "Oaxaca de Juárez, 23 de diciembre. El Consejo de Seguridad de la ONU acordó proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el bloqueo en la elección ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.M6sIp2SWgTh0LrSM2pm78w&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Antes de veto del gobierno, 5 potencias respaldaron a Holguín para la ONU",
-      "url": "https://www.lasillavacia.com/en-vivo/antes-de-veto-del-gobierno-cinco-potencias-respalron-a-holguin-para-onu/",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-12-23T07:51:00.000Z",
-      "resumen": "Estados Unidos, Francia, Reino Unido, China y Rusia apoyaron la candidatura de la excanciller, según SC Procedure.",
-      "imagen": "http://www.bing.com/th?id=ONUT.4VLxVbFKywLdRD0iwILhHw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Gobierno de Colombia frustra interés de excanciller de liderar la ONU",
-      "url": "https://www.prensa-latina.cu/2026/12/23/gobierno-de-colombia-frustra-interes-de-excanciller-de-liderar-la-onu/",
-      "medio": "Prensa Latina",
-      "fecha": "2026-12-23T03:53:00.000Z",
-      "resumen": "Bogotá, 23 dic (Prensa Latina) La falta de apoyo del Gobierno de Colombia frustra hoy las intenciones de la excanciller María Ángela Holguín de integrar la lista de candidatos que aspiran a ocupar el ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.O9bzzbbWlxEDIxguJAryGA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "“En este momento Colombia no está respaldando a nadie de Colombia”: Gaona sobre Holguín a la ONU",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzRNUUp2Q2pfV1c4U3JiTnZNNnNZSEF1ZG9CbjNmLW9sUTFma1Z3RmZrakF5dzR5clFFekZTY3l6czdDVUZ4NVVHM21ELTFHa2xLd1o0Q1pTYnBlUlBwdUd5V29fQ21aR0YwWktOdGNmMV8yQlJVTUxZT2ZrOE9YZHhQZHpneXJodGxsVTAwczVzbmdDUzhDQlU2RXo1U0hPMDFZTkxTdFEwS0R6U0JRWHZwV2NLR3hlcUdoSEtwT0gyR1RMRlh30gHbAUFVX3lxTE9ZbVppb09CbmR5R1k1cXRBNi1LNWhtcG10Mlczai1haU5PZklKdWNkTzlLSU1hbi1raGFlYWZ4Q3RrVTNkOUlHNmdXMTh1dnVXeGVGQUhVeTF5MDJ1WTJDS0JRcERaUE9IVXd6ckpLUFI5WUtSclVmWFJOR0FsY1dCS0lxaTh5LWpjclgyV2gzRjRnc0k0M2pjVXJBZW50VG5fOGI5UGZIRzlrUDlBS0VpS3JYc1dkaU5nMHpQaFROZkIxMThZQnJFOHhDMnZBMDhVYWJkMVp2cjRTaw?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-23T00:08:00.000Z",
-      "resumen": "6AM W reveló que el nombre de María Ángela Holguín suena para ser la secretaria general de las Naciones Unidas.",
-      "imagen": "http://www.bing.com/th?id=ONUT.H2QPpF8t9GZ2x8B0ooas-g&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Gobierno de De La Espriella descarta respaldar a María Ángela Holguín para la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUVTlVR1RrSm85UlpPN2t3NHBLUmdjb1VjUnBwUEhVeGE3LUlTUVNSWXg2a0NLV1NEN3Rr?oc=5",
-      "medio": "Howl.link",
-      "fecha": "2026-12-22T23:36:21.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Desde octubre EE.UU., China, Rusia, Francia e Inglaterra hablan de Holguín como posible líder de ONU",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2E0MjJNTnVhTEg5RkVWMUQ1ZDN6ZmZKUEJzb1lKZUlZVTFOV3dqTDVyWnQxWnlMWjh1dmFOZ09jWUhndUtPMXJZMUZmWXF3cVZBd2F1NXU5NWd5Q1BZNXQ5ek0zdmxlUUZ2cmdVRkliVzB2R2dEMzNjN1FoOWU5WmtlQWNBaW1ZWUxMLV9aUlBGUEpPVmxOSGEyOU5iZlV0Ym1YVVpCeVdwU1htWGpvdV9LV0xUQUdCOUc4NlVIbnNwZng1TWlEVlNB0gHeAUFVX3lxTE5iOFozcmlEQUFPMXBUblRDa0xQS2lMejJGX0RuZTN1Z1F1dkt5aUlBejFuSXB3RTlURnlOSVA4bGMzWkZ0Y0FQSjJKY29ibGlWY2M4WFJRWUFSOWVVYl80c3RSRnVIby1QOUlvTWJzX2EtLWlweHJZM2RWVW9FLU5LYVMzTDU4bDJUNVJtOTBFa1RMalVYMTJPREJKUVpNaFhZeDl4SmRibTVLM1RZVlc3dll4RGhQNFFXVnhsU3pCOWFTMkdMQUp0ZzkwazQ4TE1Ya2puVjNZQnZyZVFZQQ?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-22T23:14:00.000Z",
-      "resumen": "Los cinco miembros permanentes del consejo de seguridad hablaron de María Ángela Holguín como posible candidata para asumir la Secretaría General de ONU.",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU respalda nombramiento de Catherine Pollard como máxima responsable interina",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZkJUQ2NlVFBTWHBqb0hmZ2liaWR0ZWRRZHVuY3hHZ25McklMVVJqUnVRWXVKaWJlZi0wNXlSUjEzcTg1WDhGUm00azVLR3JZQWQxS0doSVFoRWRta3NnYW5jc0gxXy01UmtLMGlBX2RvanhPTmphR1ZlY3ZwdWZoQi1zWWdxMjBFMWNKMnlqSGhJbkZ5bTFfTGY5aHZzUFBxcHB6X1NNcWpPY09NaDFnelhsdk1YV1FMUkxBTjAzUW9ydw?oc=5",
-      "medio": "tvperu.gob.pe",
-      "fecha": "2026-12-22T18:42:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "“Dificulta en la práctica que yo acceda”: Holguín suena para la ONU sin el apoyo de De la Espriella",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWdNM3c5aDZWZ1VfMGVKU1cwbF9jbGlYU3NJdlY1aFJ1dDVTaHJYNHFvQlZFbkNRSlhkcVJNam5vRlExVE1oWkUtU3NjQzM5LS14R3dyOEdySGE2Q1p3MEFqdWVVRC00QTN0MGNIRkx1LUxsTXFQREVPa1NqNm9EeTBiZ0tJVDV0ZURoM3ItT0dhbWtPWW1SRU9MSkRNbWY1VFo1R25qMXlLclBvdU0zcXd4Tm1CWnNIMUdIdmpUNno1cEpMOVFibVUySi1scHVPQl9VeXJ0UmVvOXJkM2lNalJHY2dQTEV1aXc?oc=5",
-      "medio": "CAMBIO Colombia",
-      "fecha": "2026-12-22T17:54:09.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "María Ángela Holguín y Naciones Unidas: se abre debate por posición del Gobierno",
-      "url": "https://www.msn.com/es-co/noticias/other/mar%C3%ADa-%C3%A1ngela-holgu%C3%ADn-y-naciones-unidas-se-abre-debate-por-posici%C3%B3n-del-gobierno/ar-AA2k9VdS",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-22T17:03:20.000Z",
-      "resumen": "La discusión se abrió porque el gobierno De la Espriella no apoya la aspiración de la excanciller a la Secretaría General de la ONU.",
-      "imagen": "http://www.bing.com/th?id=ONUT.GAfzLaPCGOV54CZFQ9G8Uw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "¿Qué opciones tiene María Ángela Holguín para competir sin el respaldo de Colombia?",
-      "url": "https://www.minuto60.com/politica/puede-maria-angela-holguin-llegar-onu-sin-apoyo-colombia/21497",
-      "medio": "minuto60",
-      "fecha": "2026-12-22T16:01:00.000Z",
-      "resumen": "La excanciller todavía tiene alternativas para aspirar a la Secretaría General de la ONU, pese a la negativa del Gobierno colombiano.",
-      "imagen": "http://www.bing.com/th?id=ONUT.Pv9P3Ua3mNMLKTZyrRdTlA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "María Ángela Holguín suena para dirigir la ONU, pero el Gobierno colombiano descartó respaldar su candidatura",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYmp6TFBqT0pmTkpEbHhTOWRrNW5TUmp0SFI3bFg3X09YWVllTG42LWp6UklLMEprc2Z1MlVVdmZWczNpbGREVU8wemtERHhqT2Z4eFN3RDZTN0VzMlcwVjQ0aldPTGVNb2FjOUplY3VGck9Bb1MtbXNvQmVXM2JfVnFDaVJPZ2NZeFpURlB5cEhoTWs2WFRidEU1RUNPZ3Mwa1FIUUNOakV1LUdUcXR2emhOSUF1MWl4QTZlT3BIYjE5MXBPYnZwdG5kb0ltM0J0VjhjRGdnamRuanhoemlhWTZ0OA?oc=5",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-22T15:59:00.000Z",
-      "resumen": "La excanciller colombiana María Ángela Holguín apareció en las conversaciones diplomáticas sobre quién podría asumir la Secretaría General de la Organización ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.TZBLxEax2t3btFRYxZ3zdg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard dirigirá la ONU de forma interina entre enero y febrero de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnp5RE00OXY2cldDOHNLN3Rhb1Y2YjVIUzdNaE1PQ1BJeVZTUXZxSXk3MXdMVUpLaE44ZVJtX1dBNGVjTWZoRDhGNm1JRDlDdXpRclg0RmFNOVBCeE9DaWxqZW53V0wydUdsR3lOLUJSRk1WZmgxeTlpQU9WQllkRG1XZVJjaTVqaWFZ?oc=5",
-      "medio": "Minuto30",
-      "fecha": "2026-12-22T15:54:58.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Holguín merece el respaldo de Colombia en la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3otcXk3QnB0TnZLcXlyRjJnalBoQzZTVG0zcy1PLVJDU0l1anVjanRPNTJyb1JmMzNxQTlIdDJsa3FfSGdHZEFLRTNqanY1T085bWVQQnZ3QWFYa1puTVVIU0VlT3VsUmlkLTJrWmFrUEVrNkJWRk5HNVJXOEZGQV9BRFlkNW5fa21tLTRPVnJ3cXJoZDFZWlVaVHZBQVNJSWd0MlJ5SVE?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-12-22T13:05:00.000Z",
-      "resumen": "El gobierno descartó a María Ángela Holguín para la Secretaría General de la ONU y antepuso sus diferencias políticas a una oportunidad diplomática para Colombia.",
-      "imagen": "http://www.bing.com/th?id=ONUT.hLnArLv79ep4Gb6hT2MvCQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU propone a la guyanesa Catherine Pollard como secretaria general interina",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEZlZ1ZDNlJsYURRUTN0NUdmVldLb2hlMUpScHJJT0R4MmZOc1BDNDRfOWhGTXduSDgzMzBnVVphOEtlemV5X1JwQkV1eUIzbXloSkRXYVFIUFNOaHRBenhHcnZJOGNITGxlUTN6YW9CUU1iTzRIZ1VLemllLVE4Y05WcHBkYzFvcEp1dEwxTjc4ZGVZV3M5WVNRRE5mUW5nQmVoT3JzUFA1a0pBTl9naUM2Y3ZDWkRfLU1zQllLVFB0YVlSOWZLcHZjbFpfNThxSWZiM3J0UGVxQQ?oc=5",
-      "medio": "Soy Nueva Prensa Digital",
-      "fecha": "2026-12-22T12:20:05.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "¿Por qué el Gobierno no apoya a María Ángela Holguín, excanciller de Santos, para estar al frente de la ONU? | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSzAyVlV5RVEtNWdlY0ZTbVlYXzZ5X2RPMUljY25MTUNoMUpzbzdkNzFwN0FuUFVWYnBpbkN3U2c2czhUSkxGMVhOQWo1dktzMkQ5cEw4bnBmeVM1Sm14MEYxRmlVTm5jeXBpQ0dXS2NYcTR6LVpETWNET2NWbGFzLVNUWngzbzdYNTRxcXJHTkRKR25KcGlVYzZ2NG8tVFh6U3JCbXpSUlBiODBkYWRKLWdYMFJwVEpqLWR4UmFIcGo0bE5sUVhGREhlcjJSdDBmVFVUODF5dkdpWXQ2RzdiVmhOMW13Zlh3Vk1iRzZhYV9VYnlh0gH6AUFVX3lxTE9ENk85dWhkZmdnUGJxRGZTZWpHUl9mVkU0eFFqdXFKbExXNjR6bWdyNFA2dDFySlNHaExtZHpCOXFabVZsN0ZiMmpmV2k3YzhJMTFIMEhLNlhpbEtIeFE3Skt6RDJjUWVQbDZEYUoySW1iYlZ4TnpxWUMyT2drR3pvd21CUXJMQVdWbVJ0Z2pLbEtJYWhkU19PalJsTmt4UktGalhVVDU3TVJWSnhnZmxsQkxuczUyOTJNanM1S1p0czlhc1lJMjM3ek1VbEVmZV9UWGNsdGkwSjR6YzdoT096eGMyMjVhZGd6Zkd5TFR5aE1BMzBOckU4WXc?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-22T11:55:00.000Z",
-      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.NoCDM5bbonm90rGH-QZCdA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El veto del Gobierno frena la opción colombiana de dirigir Naciones Unidas",
-      "url": "https://www.corrillos.com.co/el-veto-del-gobierno-frena-la-opcion-colombiana-de-dirigir-naciones-unidas/",
-      "medio": "Corrillos",
-      "fecha": "2026-12-22T10:00:00.000Z",
-      "resumen": "La posibilidad de que Colombia llegue a ocupar la Secretaría General de Naciones Unidas quedó debilitada por una decisión política del Gobierno de Abelardo de la Espriella. La negativa a respaldar a M ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.cXSGssOipRq7DPVdjS_J7A&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "La excanciller María Ángela Holguín queda sin respaldo del Gobierno para aspirar a la Secretaría General de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUl90UTVOQ3I5TTNZc3VjcFBzRjVabTl1bXA2dS1fTWRtRmlSLWY5R0JoZHk3TWVWcUlxa1hlN2RON1ZxV2d0bHJTUm5RZXEzUVkwN0RfMURRd3FFY3gyeE9PSGxwWWpfeVNNcE02M29EcUg2Z21CdGZNLU1JYWx4VmRrbkRFcWhmXzdhTGdpM0RBeTVBZkUtTDFOT2Fha0NhbWNxcW9wLUlyRWQ1ZzFXeFNXWHBKd0NldlA3T2VpWDloWW1BaXJSaEgwNU01TGlUdkpFYXV3TUnSAd4BQVVfeXFMTUdFdWF3b0NEdGNVdy1lTXFvZWtkLU5wc05scXNxZFJPN1RCb1FsRldib0ZjQXg5Xy1EQXVfSHZ2MkJIX25veEdUNXpLSUNtbjQtendHUk05V1dIejlIRFc4YzJlU1AzWTRKVWh4bXpSWm9Za0M5N3FjeFl0ZjdOQjRzNUE2UTJSWGFCRWtfOXNVLU1RU1VlbzdrdzNJSU9yaHZqU3IwUzd4VFV5R2FNRTZjcGJxU3U3clFnYjdENWFQR0liaXBBNDJzWDlhQ0ZORkxMY09qZHpnZjZCY3V3?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-22T09:27:54.000Z",
-      "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, anunció que no respaldará una eventual candidatura de la excanciller.",
-      "imagen": "http://www.bing.com/th?id=ONUT.LiqdmWjHB3vtfBk6KqttOw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "María Ángela Holguín queda sin el respaldo del Gobierno para aspirar a la Secretaría General de la ONU",
-      "url": "https://www.msn.com/es-co/noticias/other/mar%C3%ADa-%C3%A1ngela-holgu%C3%ADn-queda-sin-el-respaldo-del-gobierno-para-aspirar-a-la-secretar%C3%ADa-general-de-la-onu/ar-AA2k8LQC",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-22T09:27:54.000Z",
-      "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, anunció que no respaldará una eventual candidatura de la excanciller.",
-      "imagen": "http://www.bing.com/th?id=ONUT.LiqdmWjHB3vtfBk6KqttOw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "ONU: El Consejo de Seguridad recomienda a Catherine Pollard como secretaria general interina",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmpkLWJPdjJFcGQwZ3NCVnltNVNqYV92TUE2RnlnN2Zub3ZIOVRKSlJJeFhFREJIazdjSVdwdDd2eENzbjBNZzFEaHFFX3JTUGNaZkFxdVdqbjhqRDJXSDNIZDI3TDRXS3VMa3dJelV3VVd4YjB2bDJ3ZkpxcGRxZUxvUXZFdmxybXpkaUx5OHdZb0QwdkRZY3hmeC1XUF9YdlBENDJzOGdTV2RsaVY5NW1MT3FTZlZleW5DOHVYZ2dOd3ZaN296RFZuXzdLeWljWnc?oc=5",
-      "medio": "RFI",
-      "fecha": "2026-12-22T08:54:44.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Excanciller María Ángela Holguín, candidata para la secretaría general de la ONU, reconoció que no cuenta con el respaldo del Gobierno De la Espriella: “Dificulta que acceda al puesto”",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOa1VjXzU1VEVMZXJuYWhad3lVYnZ4dVIyWE1wU3QzeXI5Nm85R3NTWFhPc1BPU3NrN19iaThyRHNYdUVkb3VvLWd0dHhhc2VWdENaaHlLcVZ0LXB2aVRValMtTVJ4eDBuMFFWbkp6anUyTzdwckoxZUM0cXd2OW10Q0VJV3Z4VjVBRUxuT2tpOUpWX1VoVWxIYng4aEUzTnlDbXFIaFpPcHZoSE95dG5HaktnVk91ZjVNRFlnaW4tSXd2YjVwbHV6SDVGem5RMjdBalM2SWNoY0w3eXVUX3lkN2lUb09ZSGJfMHZjLTBObUV1RjViUkZ6MzByaW4wNVo1TXpBVzd3NUlEeW42UUNPZnBlQkV6YmdIWUtZSFRSb2NQbUF4Slg1SW5saWJtRHNLUWtjOHozOEhVTk9hZVBQcHgtZXNETEnSAeICQVVfeXFMTmFsM1VnNFZfblI5ZzBUNzNIcnRlOHpoTlh2akdwNjZNcmtKSDAyR3ZUSkVFNUt5VEZ0N0NmNktSUXF2ZGFwcmNBLUtwYWRmd0xicVhFV0xVTmhmOEJxT3dOb09HSGVGTURsZDdHV1VwZHYwM0E1S3lfc0pQdzR3QjItODYxSDFKSkN4enVtVENLTlZhdTBlaUNISkFRLVdQbzlZZVE1N2l2RWVxOW5lREVuVUtKQXB2T3NNenNCczQwNHhlR0pDZFl6R19wZk8yYm1sTFEybktKUV9kd2NmS3lGN01wRDA1MDhaVTNLcG1VWExOMzZkMVdlQmFCS0ZFTHNOT0xHX2FTRFJGdkg5Wks3SG5UZlB0Uk9sbDBFb21IamhaR2ZyaGZ3OFlESXRxU0J2R1l2OW9JY2Z1UHMtbEFDQmJLSWN4UkoxZGI4UU5xWldmRVdRZFFBN3lacGZwNEZR?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-22T08:19:00.000Z",
-      "resumen": "Aunque el aval del país de origen no constituye un requisito formal y otro Estado miembro podría presentar su candidatura, la falta de apoyo de Colombia redujo sus opciones de llegar al máximo cargo d ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "Gobierno no apoyará candidatura de excanciller Holguín a la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHlJb2RZZ3dhY0RrYk5kRGJNVXlrOE1FNm1ZOU5QR19oWjJtM3ZXY251QnJsTXF5Z3lLMXF1N0haQVRoSnhqUTh0bWxYbUhNM2hsbGMyN29oOXZBakdNOEpEMmZsbXFPcHhtOG1YRk9zQlUyS0M1VEh1N1l5TnV0YzVKRWl4QkgxdXcwV1N5VVJzaHEzSXFFRVdJa3NOVHpnZk93?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-12-22T08:12:00.000Z",
-      "resumen": "El embajador Mauricio Gaona justificó la decisión argumentando que ya hay muchas candidaturas latinas para el cargo de la Secretaría General.",
-      "imagen": "http://www.bing.com/th?id=ONUT.4VLxVbFKywLdRD0iwILhHw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "María Ángela Holguín suena en la secretaria general de la ONU: su nombre estaría en conversaciones de las principales potencias",
-      "url": "https://www.msn.com/es-co/noticias/otras/mar%C3%ADa-%C3%A1ngela-holgu%C3%ADn-suena-en-la-secretar%C3%ADa-general-de-la-onu-su-nombre-estar%C3%ADa-en-conversaciones-de-las-principales-potencias/ar-AA2k8BEd",
-      "medio": "Publimetro on MSN",
-      "fecha": "2026-12-22T08:11:00.000Z",
-      "resumen": "El Gobierno colombiano manifestó que no respaldará una eventual candidatura de María Ángela Holguín.",
-      "imagen": "http://www.bing.com/th?id=ORMS.5d2f78e89e766fb92e47117357233af0&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "¿Vacío de poder en la ONU?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnUtQXQwOUw5RWM2T0tlVGFuWk5JSUJxUTRHY1BCNi1VYy1UampSa1lSQVNhaGdleFRWWFZEUFhVLWRRREtrNzRFT2ZfaXRmQnVvSWgwci1ZNnJIN3pqVE9DY3N3NkFpTlE5a0dQYURmZXRQMU92VlVOR29Mbk1QWEZ0UDVxT1VxZkQtTnVLVnJyMFE?oc=5",
-      "medio": "El Nuevo Siglo",
-      "fecha": "2026-12-22T06:50:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Colombia cierra el paso a una posible candidatura de la excanciller Holguín para liderar la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbG5mQlRnMFl6U1dVMW1WVWhraENfY0V0bXZLaDNncHBfSnM1a2sza2JYX0JwaXo0SG0xM3N2cWJMQ0JYRmR1amppMml1UWZ2NGk4WnR0Zi1nWmVWazhsNWF4eXRRa0ctUnVvUFYtU0psTkY5YzRrSVFKeHdxenhJNG9CWFBjcVFvU3RRZTlUNW5aNE1TeURMbkpsUG9URERpZ3NTY0UxMnh0ZlBzV2dSeF8xSFZfTkVrWVprUmZzOGdhMHJrZllxQmwzdVB5ejFESGZMOVZydGNtbW5TYWNTRdIB9AFBVV95cUxNYnZmMURPWG8zWm1oRWczS0swS09jU2pXM3F6X01zeWV6QzNYT2UtRE5xMDc3MUVrT3had2dHajZCcTFnWVJPVkFBU2ZjWmxrY3hGN3hfWUd0S1Y4MWJRdmpPbVdHWHc4X1dzcFh0VGZkOWszcHFGWlNGbUt6Vmgxd3d0NDJLdEFYUFVFS1YxSXhnYnFRT2NEeFFmcExTVE1qTENPQW5aclg4bG1vOUlCTVYyaHBBN21SWWxtZHYxY0NPSjRzODhLc0tGa3ptMlAwM192Q2dTX1JoTUdYdFdXdWNtS1NSV19XaXlMMkc2S3FkbG9z?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-12-22T06:28:00.000Z",
-      "resumen": "“El Gobierno de De la Espriella dificulta en la práctica que yo acceda al puesto de secretaria general, algo que debería ser una buena noticia para Colombia”, asegura quien fue exministra durante la p ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad propone a Catherine Pollard como jefa interina de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDMtejJ6aHdXaWl2MXR3RkRKbllzbXNqOTdsdDNGWk41VGRfSW5QQjlVdHliTm1DRjY5R3htVlQtcU41bkdneVBkZ2J4Z1VfRjdzYkZkYWNPS01tbUp1azQ4alVkZ2ZYRVUtc1A4MUdabUtpYnVha24wM093bHhiZXB1QjkteDc4VDU4bzNBMUIyMEFpUHpkdGRCbkd4U0d0UGJrSlZPWQ?oc=5",
-      "medio": "El Seis - Canal 6",
-      "fecha": "2026-12-22T04:39:45.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Lo que hay detrás de la postura de Colombia frente a la sucesión de António Guterres en la ONU y la postulación de Catherine Pollard como interina",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNR0p5WFVMbEtIMW1oRTVNT3JBa2hURG4tZW1VcHQtMjJrZ0QtRDlRUUVLUUVZWnlqeVhnd19zcXNLR21KcTVOMXZ5V2x1eXJkb2dCMEZuVWpJOHg4RXNBS1B1M3otbnQ0ZHg0cFB1ejF2ZVJRclZwSWx0Nkx4ZU1YczNXUTJsWXFoZjA3WjlqeXJhSGlRNU5wdEtPcVhwLUZLUGxGZncxWTh0SkRzSnpFREQ1VlByN0FwQXBXV1FaY1lUejl2b3RXVU5HbmpScjhtQkR0TTFaYmgwQmNEMzlYVTZrUU9fbk9hMjJRLWM4Wlk0d0s5M2laTXg0STY3aTVCcXBMZW5kYmp5WlVTQzJUdkpMQnc4UkpmdW1QUtIBogJBVV95cUxOVnFyQlNLbFdFSm9pVUQtSnZNMHNhQ2JZY0FNTzliZ2MtaVFMb21aQThvaHpuMUJkeUl6QW10Rlc4UnNCMEl5dFJ2cllLY29xN0Jlc0Q0bFpNRTUzNjNpVHdzcFViQjFZUHlGR1g2U1NhT21KODNVZnZZdzRRbFoyWlg1eEFaOGZnTnctZ25sMllicm5vV2piLTNBdHNYbFk0UTNyM0VLZTZvQUxyeHpSU2R6MWRCR05TWXNWMWFaUVdvOW1tT1VHNXRBNk95YjZRVjlYRnhoQWMySTBONEo1MEFqb1doVTF1WVFDNmRzRE1DZ1BOQm4yM2dmSjNyTUNINU4teEwtMGN3TWtkbENhSmZlTVc5T2V3NHVnN0JmN3V5QQ?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-22T04:38:00.000Z",
-      "resumen": "La falta de consenso postergó la elección y, mientras tanto, se recomendó por aclamación a la guyanesa como interina. Embajador Gaona habló.",
-      "imagen": "http://www.bing.com/th?id=ONUT.SsN21RrO-d7HEuLOR2eSCA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard, una jefa de paso para una ONU sin rumbo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EN3hLdnJuOGFjV3lYU29NZHljRjBXWFhSZ2kzcmlkS1owNHhRZktaclBhV2JLeUktSUFyQllRazNfZE1teHVzcUMxM1dLS01jcTh3eFJ0SVI2UkdOOC1KNVFGWUxSVFVUM2d4V0wwaFJjaFVRWUluV0owTXI0QdIBkgFBVV95cUxNcmtia2Z3R3JiV1Y3TmUtNWI4X1Jxek81dlRhT3lZU1VDUGUza0YxaEQzUGlqSFlZenFUbGFNN1pmeTRXbDRZeVZ0a1NON2xzTzBOSW90S214eGJaaU9XNEdTYlV6UTllU3ZSV1dzSThWaXlNWHlRbmJtd3RVZjVQUW41eWdfX0lFZldMelJrVHpxUQ?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-12-22T03:00:00.000Z",
-      "resumen": "El Consejo de Seguridad propuso a Catherine Pollard para dirigir la ONU. Sería la primera mujer al frente, pero el pulso por el cargo sigue.",
-      "imagen": "http://www.bing.com/th?id=ONUT._wZvleGAb7JOGvf6TU_qIA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU",
-      "url": "https://confirmado.com.ve/el-consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general-interina-de-la-onu/",
-      "medio": "confirmado",
-      "fecha": "2026-12-22T01:42:00.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU acordó este lunes proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.Qy99vPigsoeUxCFzn0Kxhw&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [
