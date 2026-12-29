@@ -1,7 +1,63 @@
 {
-  "actualizado": "2026-12-28T21:02:09.035Z",
+  "actualizado": "2026-12-29T03:55:56.110Z",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Consejo de Seguridad de la ONU celebrará este martes una sesión sobre ataques de EE. UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMnFic0o5Qll1bnkxLXljVVBYa05iSm02c25uRDVIMkNMcDlpaWNmNi1qWEtVR3A3TEZxWDRjbU5qZzlHVC1uM2h6Vk8zSFpaTlkzUUk1blpZenZYZkc5UHMxRkhJMXdpaDJ0VlpTZGpmeDJpQ2ExczBZUkZHejJXOXpQVmdBVzNzamc0cm1ZSG0tdkNHUTUyYUFhVl8zaVl0clVmUlFBaVdGQnBFNlFFQk41TGJWRHhkX09ZSmtYZDdySmNHWkwwSlRJY01kSlFEZWfSAewBQVVfeXFMTWRqMFR5NXl4MkpGOFIxX01WOHZUVGp3RkowbUowdXJGazdHc1ZVYWFWdkhqTURmclJVV3lpOXp4SGVEZFlDOWptZzRPUTk5VjlzMjE5MjdNaE1hcmphSy1BaGRpV3VzTDM0VnYtd21IUTNlRUxKd2ltOGk3MVU1WTNqeXplWWgtYU9ZMXVyT2ZBaGIteEl2ekNBc09lMWZtdkhRM0tJdFlmLUJvajJVTDE1Q0NqU3N3Zlk0UDEwRGY1djVwZVg4VDR4RC1kZHlJZEh5aV9NSkdHclYzbE11UGk3ZzQ0U1dvX0szanc?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-28T23:14:57.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "ONU y comunidad internacional condenan agresión de Washington a La Habana",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGRqREZ6NnQza0NUNEwzUk5IVEZ5czNHTlhEYlVGMGQyT29MOHhkS3VmeHZ1dmpnTkpuZGUzZkZrOXBqcDdYOGZPcHFWYTk0WDJISERQT0tya05MTm5iVmdqZnNmNUJ1NWhOd2Z5QjU1WnpTdzFnZXV0T3VFOEF1RmVIaHpMYktkZ1FRN3FjMTdYOFlkclEyZHVJaXBaTEY5N28zMWxHeFkzZzl2RXBDVEFTTFJWMXpFMG43eHh3?oc=5",
+      "medio": "La Crónica de Hoy",
+      "fecha": "2026-12-28T22:57:13.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "China, Rusia y otras naciones solicitan reunión de emergencia al Consejo de Seguridad de la ONU por el bombard",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOWphTHdIcUhuWU52VkswLTN2empWeU5IVUxtMVJlUS04WndFNmdDR3diLUJMNGtscnBOWmozN1R6TE0zbVdTeE1XTlhFUXFRTjZuWnlnVTEwZXNsYUMwS09lbmExOUp0RVRzbGxiXzJXQk9teXRCc21EazYxMERDekF1aG9IcU1PdGQyX3d2QnYtUk0tR0RrOHZQMUdtc0FWRmNnZUtURlFhZ1ROU1RDckNza0FTX1d2eWRJQmk0TmtTcDFuRU9CV1lJQklTRWtnMkZJSl9YamdYTzNZUUlkeDhTaWczYXktcHREak9jYjNmcnVY0gHuAUFVX3lxTFBydmU5QUVpOFg2bU1WOWo4V2g4QUt2bkdiMWNYb2xLS2I5RXFfTm5SUGdGS3NFZ3J3YjFkTlY1c29GYjFkc2d3MmpXMnNCbENSTldqV3VETWdTSnJoVmZUSHNEZ09wYUI1TDlpZFZGUDFVd1FHZm8zSE9XX3YtTUNoZE9ZWGU4NVhfVkpHcVhIa0tqeEZfN0xqYTVnM25qRFZJSW96Y0VsMUNad0RnVVVteFJaYTJLdzlja2NrRkdsdzdLdUwyLUNZUUllR0JmU0tzNXVBanc5N3NieG1rRmsxNjN6MTFnbGtmZzN5QlE?oc=5",
+      "medio": "Diario Crónica, Comodoro",
+      "fecha": "2026-12-28T22:25:27.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Rusia y China piden una reunión de emergencia del Consejo de Seguridad por el ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekU0dW4zRWozS2FWczI5N25MOTVSYUdOV0JGNFh3RFU1OGozR3B5TUp5Y29ZQjVWc3Fpb1hOdzdPdk95R21sVGVEQlpzaDNYWGt6UjdkaXdIbEZCNGlwQmRMWXJNV0JPekJfaGVyYzV1ZDZ0UmkzNEJwUnc3WlNzWF9VcHRYUjJXY1lxYUZEYVNwSGh3WTgtZ3RlZHJYRnFSdC03VHpQc2hWQmJnc2NPa2NheEs5N2ZKcVoyZDBfRklLcG8?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-28T22:06:37.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Por pedido de China, Rusia y más países habrá reunión de emergencia del Consejo de Seguridad de la ONU por el",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGFoay13aDgyU1FKVGI4cVE3RGQzeDRoT1pOMm1qSlBsRzJqSlF2Yll2SlZzbnk5OHF2RHFSWndNcEFJVXN4YXhlRm9GRGtaem14NXZFX08xQUxCT0JnTkg3VjVEZkppM1dxTVMzR1FxM05SSmw0YlRmVUR5Nl9IY05QRXRXU0xSV2NFdHhFa1MyNE1RVWJ0Z1Jnb0pnNFNnTkZyc0xmVHZhcXplM0RGTldJTVNoTkYzeTRPamNwWnRrZW9FZlpsS1ROSWZHS2lLY0dXT0ZVNmRMNkpjMmtLTXVRVmtwT1R4QUswatIB8gFBVV95cUxNamlmOXd4bm10SlYwZkFHOHpzSXRSclB3Uk9DV3pRRG5CWVZyUVhjMWt5aEh5dWdQYUtkRFRkcklaQlF3ZzdxUlhlc2VnYnlZUE1PeDNlcFY2RkFYSEJkUWl6c3ZsVWxBaElDdXVWOTVMUWJXRGtUcUtVX2llVG1ISkE3WGM5UWg0QUFmUTZTdjF4WFBmMkRaZTM2M01hYmZOOTJ4RXBNcC1WeWRObVlXUEt4SmpSOWhHN200WFlhTVhJQTdEMW52VzNzRnpCYm8tUkxoYTY3NlE4allFamVDRmVBYjZ0NDl5U016Tk8yYm13dw?oc=5",
+      "medio": "Crónica",
+      "fecha": "2026-12-28T21:39:07.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Rusia y China piden reunión urgente del Consejo de Seguridad de la ONU tras bombardeo de EE. UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnbW5rdjdxWHdLNDVyVVBjOXNEWS05M0dQVVNrSERqdW5LOXpZUWlzWVUzZmJneWtVVmtn?oc=5",
+      "medio": "Howl.Link",
+      "fecha": "2026-12-28T21:15:47.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "China, Rusia y más países piden reunión de emergencia del Consejo de Seguridad de la ONU por el ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXVVTjZGTkxLZTB0bUxhbVdXYUtvSmJob3p4NV8zOHNVeDRDN0lUaGU1WjAxcjg3NEc1RXQtSHZEQTNWVm1QalhIN0FJdzlOYkR5LUJaMldhNU1nSmlpOUtXejFIRFRfY094bnJpZDN5MUZFN1hFWWF1dkREbnREQ253Sm9ib1JINVJrSjJ0ZG42R0kzdXVkcGlBTlJ0MS1SaHdBTWw3d1pnUXVmT0tWaFpUV18wTmM1a2d2T25aRDRnLUZvMC1WbFBWUV9rV1ZuRm91OG9OR1ViZ9IB3wFBVV95cUxQVTNTUjJQY3o3bXd2cW1sTG1BQUxBcm11LTd6WWx3NDN5SzlVRUxrWmV4VDdIVWhVbjJrR0dBWG9ZTlpsdTNwVFEyU2traW1tT01SNlBCOTcxUDNWUEFlWEJseTB1UUtncHlRSE1pMHk4a0xyR0p5eGQxM19Eb2hRVF9GUWdNWDd6TEdKVWl1dkhoY2VhX2ZoS2V6Z2xFMGhpaU9KYXNWaGhpSWtfQ2pJMUhNRGpMWVFCVjJPb2xDRTVuOEJUWG5LMkdPTDVsVU5Ta3hRU2pkb3BXd2R5d1Zj?oc=5",
+      "medio": "Crónica",
+      "fecha": "2026-12-28T20:13:51.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
     {
       "titulo": "Tras ataque a Cuba, Rusia y China piden reunión de emergencia del Consejo de Seguridad de la ONU",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZnZEZjZqNmhiOURPUVJ4dlhOd0VPY0htQURsWThyNVQyRUp3ekFGemZaOGZ4a0tCUERRVmloRFI4UmVJR0NMdnlrTXJ0MlVIZkh6bE9HZWJESlJ5bjg0cTU2QjMycDU2cDZNWll2eXlJSjJGaTBPTUdfMzVzd3RpdGNWeXdvTGhwNms2YmhGUnVFdGtaOEd4aEdJVmFvY2U3MnZnUFExQlVNR3IzLVpOWTBIbHVQWkFRZFNYb0g4T3JLaGplQWVTYkJR?oc=5",
@@ -19,12 +75,68 @@
       "imagen": ""
     },
     {
+      "titulo": "Consejo de Seguridad de la ONU se reunirá de emergencia este martes por el ataque de Estados Unidos a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUJ1c3FvSDJZZHBkbWg0bzBMZzcyYTZLRmlFSUJEYk9sZ1ItdnNCd3pXRUwxU3hoeThLVUVheGoweHdVam1MYTZDLVVRQlFPSXBDclloMzI5YVlaalM3WlpGZnpDSEtDVkJ1UlR5T2tOUDN6azJJV002X2hGVjZKeldXa1JxcHo3U29mY0I4a1QydzBkNTVpZHdYbVVQbWF0TlRfZVJrZW5FOVU3UFowdF96YlNrT2JnaTA1dE1KV2lJMnFR?oc=5",
+      "medio": "LA RAZÓN.CO",
+      "fecha": "2026-12-28T16:17:00.000Z",
+      "resumen": "Ernesto Soberón, embajador cubano ante Naciones Unidas, informó que su país pidió esa cita y otra de la Asamblea General.",
+      "imagen": "http://www.bing.com/th?id=ONUT.WKhRDRbQQfRfZ4jNLRkywQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "El Consejo de Seguridad de la ONU se reúne este martes de urgencia por Cuba",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGhOMjZBNTJ0WU1qYUhtUmd2YVRwNkczSVB2TFRyUnptNFEwUXRibk1xX1Z5aTV6RE1uc01Eek5TM2dsb2NiOVY4V1QtMTB1RnMxbDRtTjFpTDBYeDNRZEU3eExKeUdjRzM4V2Y2X1ZuRjNUeHFfbnRRbGlYUFduazI1OVhjaExxQjNOeGZVbGJVS255aWJHMmg4NTlaYUZNWDZ5amQ4ekRvaVprNmc?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-28T15:59:00.000Z",
+      "resumen": "El Consejo de Seguridad de la ONU se reúne este martes de emergencia por los ataques de Estados Unidos contra Cuba, a pedido de Cuba, Rusia y China.",
+      "imagen": "http://www.bing.com/th?id=ONUT.6NfGF65W-tB21IhH46U4Xw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Lula consideró “inaceptables” los ataques contra Cuba y apoyó una convocatoria de emergencia al Consejo de Seguridad de la ONU",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/lula-considero-inaceptables-los-ataques-contra-cuba-y-apoyo-una-convocatoria-de-emergencia-al-consejo-de-seguridad-de-la-onu/",
+      "medio": "la diaria",
+      "fecha": "2026-12-28T14:21:00.000Z",
+      "resumen": "El presidente de Brasil consideró que “la verdadera amenaza para la paz y la seguridad” internacional es el unilateralismo y repudió la ofensiva de Estados Unidos, que recibió amplio rechazo internaci ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.T0e4DdMj7ZafRQn7YDmA9w&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EEUU a Cuba",
+      "url": "https://www.msn.com/es-mx/noticias/other/consejo-de-seguridad-de-onu-celebrar%C3%A1-este-martes-una-sesi%C3%B3n-sobre-ataques-de-eeuu-a-cuba/ar-AA2kuFPp",
+      "medio": "Aristegui Noticias on MSN",
+      "fecha": "2026-12-28T14:02:26.000Z",
+      "resumen": "China y Rusia, miembros permanentes del Consejo de Seguridad, solicitaron también la reunión en relación \"con el uso ilegal de la fuerza por parte de EE.UU. contra Cuba\", indicó la Misión de Rusia ant ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.Nyx2DtQ6rKgCexby76qLbA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de seguridad se reune este martes tras bombardeo de EE.UU sobre Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9RaFV2aWN0RkVYQ0F0MVFqNU5oRUVCWGRiZ3pVOUR2WWh2R003VGlFOW1DQkJ0U1hVSTBFejdJSVJqbjYxc190bGpSanl2X2JndXNaenNyWVIwd01keFlCY0Rzc2FDMklLMEYwQmtEM1NMTU5vOFlDVkRpOGlpcEZtdXRlamxaeWFjbU16bXcyZWRRbGdBQm1mUFlHZm9KZTdTelFBcU52U19nYzNpcGxBYkN6YzFSbWJ3bnJZQTVsNmRkOXlROEl3?oc=5",
+      "medio": "hoy diario del magdalena",
+      "fecha": "2026-12-28T12:51:00.000Z",
+      "resumen": "El Consejo de Seguridad de la ONU se reunirá este martes a las 10.00 horas (10:00 a. m. hora de Colombia) para tratar en sesión de emergencia el bombardeo de la pasada noche de aviones de combate esta ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.Y6Fi2ScgeCJEH1HBBOjTNw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU se reúnirá de emergencia tras ataque de Estados Unidos a Cuba",
+      "url": "https://emisorasunidas.com/internacionales/2026/12/28/consejo-de-seguridad-de-la-onu-se-reune-de-emergencia-por-ataque-de-estados-unidos-a-cuba/",
+      "medio": "Emisoras Unidas",
+      "fecha": "2026-12-28T11:57:00.000Z",
+      "resumen": "El último mes de 2026 albergará una reunión de emergencia del Consejo de Seguridad de la ONU tras la agresión contra Cuba.",
+      "imagen": ""
+    },
+    {
       "titulo": "Latinoamérica condena ataque de Estados Unidos a Cuba: México ofrece diálogo y Brasil cuestiona a la ONU",
       "url": "https://www.cnnchile.com/mundo/latinoamerica-condena-ataque-de-estados-unidos-a-cuba-mexico-ofrece-dialogo-y-brasil-cuestiona-a-la-onu/",
       "medio": "CNN Chile",
       "fecha": "2026-12-28T11:48:00.000Z",
       "resumen": "Los gobiernos de la región manifestaron distintas posturas frente a la ofensiva estadounidense. Mientras México se ofreció como mediador y Brasil anunció una carta al Consejo de Seguridad, Argentina y ...",
       "imagen": "http://www.bing.com/th?id=ONUT.CIRCFnuxWfEdNsB5KWUU8w&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba solicita reunión de emergencia del Consejo de Seguridad de la ONU tras ataques",
+      "url": "https://www.msn.com/es-co/noticias/otras/cuba-solicita-reuni%C3%B3n-de-emergencia-del-consejo-de-seguridad-de-la-onu-tras-ataques/ar-AA2kugub",
+      "medio": "Diario La República on MSN",
+      "fecha": "2026-12-28T11:17:39.000Z",
+      "resumen": "Guzmán, que condenó el ataque y afirmó que Cuba no tenía planes de atacar a Estados Unidos, hizo estas declaraciones en la sede de la ONU ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.dIm-plNbVeptqAheHq50PQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Lula da Silva prepara carta al Consejo de Seguridad de la ONU tras ataque de EU contra Cuba",
@@ -35,6 +147,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT.CEa9woFfAUX6xLxdIbV5qw&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "El Consejo de Seguridad de ONU se reunirá este martes para abordar el ataque de EE. UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUtxMDRXeFFqQ2pBR1NjekprV3FQR2lwbUsyV3dDTklJaXNTTXlfTm5SOFFwcFFiakVGN04zcUNfWEpHQ3FVOFBibTFISE1xUnc5Xy04aWVPOWE3eTZCMXM1NWFqNF9CNDhzZG9yR1UzbTIwbVdXUi1uT29ZbFhqLTVVWW5zVkFtWlZWYVRJZmktWEZSWDBzRGZWZkFyQW56OVlhdWdSQ0dNOGNzUlhWdjFLdUxQUVhKNF9r?oc=5",
+      "medio": "France 24",
+      "fecha": "2026-12-28T08:25:55.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "‘El reto es regular uso de drones y garantizar protección de civiles’: Mauricio Gaona, embajador de Colombia ante la ONU",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORjRQRnN0WXlMYVNaanZTUnBGc0YzandQQUYxN0hpaXdSWFBuYThYTU5Zbmk0djFyMWxiZDhVTXVZZmowUXNQRFFUcEt2US02dEZqT2RFVEw3TVlKWlRKR3BJbE94TzVLa0ZSTFdIY04zUWk0SVJLWUc3VnpBR2FXdHp2LXdVRGRlQmhDaTc5b1I2LVNxakVzU1hiNFVYSHVzVDZTeUVBQzZuamtxZ05JamlkVlFuMnRqQlR2UFZoQUt1X1pSMEtQQU5KTWRlZG55WnN3cklpUHp5WGhZc0h6RXpoZEgxYjJwcFItZzZiTUhwY3RFUEpHUzVpSdIBgAJBVV95cUxNU3Q4ZzRJLWlCRTk3QzRuaVd1N2ZvLW00Q2R0R1VtR3FUeWJZUVRheko0WWtXeUJJOHdoSVg3VWREZ1prbmE1LTVtdXZ5cTE5R2l3MXNEd1hXTlNOcDBqQklhMERDU0F0dUtXenJ4M1dUQU55UWcyS011WXE2eVlhUmkyVHhGRmZMazRDTmxkZnhNSkdRMWZGTk5ZX1NUcG5tR096aXBhekZEcDlhTUs4WVhPMjRCZE9CV05GajEwd2hrRFQwS3k5RzNsT1RjRU9DbGd4Vm9WbldJWUdPaTdOaE05NVFYa2tqY0c3TXBkV2JVTXNHNlJFbl9NdFlkV2s0?oc=5",
       "medio": "El Tiempo",
@@ -43,12 +163,36 @@
       "imagen": ""
     },
     {
+      "titulo": "‘Pensar que se necesita otro candidato latinoamericano no corresponde al consenso alcanzado por Celac’: Mauricio Gaona sobre María Ángela Holguín",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORjRQRnN0WXlMYVNaanZTUnBGc0YzandQQUYxN0hpaXdSWFBuYThYTU5Zbmk0djFyMWxiZDhVTXVZZmowUXNQRFFUcEt2US02dEZqT2RFVEw3TVlKWlRKR3BJbE94TzVLa0ZSTFdIY04zUWk0SVJLWUc3VnpBR2FXdHp2LXdVRGRlQmhDaTc5b1I2LVNxakVzU1hiNFVYSHVzVDZTeUVBQzZuamtxZ05JamlkVlFuMnRqQlR2UFZoQUt1X1pSMEtQQU5KTWRlZG55WnN3cklpUHp5WGhZc0h6RXpoZEgxYjJwcFItZzZiTUhwY3RFUEpHUzVpSdIBgAJBVV95cUxNU3Q4ZzRJLWlCRTk3QzRuaVd1N2ZvLW00Q2R0R1VtR3FUeWJZUVRheko0WWtXeUJJOHdoSVg3VWREZ1prbmE1LTVtdXZ5cTE5R2l3MXNEd1hXTlNOcDBqQklhMERDU0F0dUtXenJ4M1dUQU55UWcyS011WXE2eVlhUmkyVHhGRmZMazRDTmxkZnhNSkdRMWZGTk5ZX1NUcG5tR096aXBhekZEcDlhTUs4WVhPMjRCZE9CV05GajEwd2hrRFQwS3k5RzNsT1RjRU9DbGd4Vm9WbldJWUdPaTdOaE05NVFYa2tqY0c3TXBkV2JVTXNHNlJFbl9NdFlkV2s0?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-28T03:01:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Rusia y China piden reunión de la ONU para este martes por ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRW4wc0d6VzhnTGZDVW42SjZ3U281NG04UV9LV05SdFNGZzZ0Snp3U0RJWlJ4NFNXczN1TmN5d2lvMWFuQ29fNVJ4TVJMWGxRRi1CQTl3emF2TVJTakZaY3MxYjRwNURIS0w2dmFaZjhfTW8wS3o0akZDN2dSZzU0VDF1V0VVZF9scXc1cXFqeXRRdEhoaUdRNTJGVFB5ZnJLN0NKRkFjMXFmZEpqQ0kzWDMwYUhfNVVz?oc=5",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-27T23:22:00.000Z",
+      "resumen": "La sesión tendrá lugar este martes en medio de los reclamos de Cuba contra Washington por la operación militar en una instalación del puerto de La Habana.",
+      "imagen": "http://www.bing.com/th?id=ONUT.JFRt9MF86Tmlje6fhDGasA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Regulación de drones y civiles en la ONU: Mauricio Gaona",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0Y1RSdEFDYkhTV2d0aWNMclNIYzlxdTdYa05VN1ZPU29pd1UwRkJlWFc2eTh3ZlZSUG82dmZJWFFkTjFtSGh1bHRiQWJ4aE10NmU5blYyVGdXZkRtTmtTLWFUbWRkVmphY1E1azIwTHM4WmdH?oc=5",
       "medio": "Estrella Digital Colombia",
       "fecha": "2026-12-27T19:01:00.000Z",
       "resumen": "El escenario global actual enfrenta desafíos sin precedentes donde la innovación armamentística supera con creces la velocidad de los tratados in ...",
       "imagen": "http://www.bing.com/th?id=ONUT.f3uQFScn_ayHoyDifKb4Vg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Latinoamérica condena el ataque de EE.UU. a Cuba y cuestiona la inacción de la ONU",
+      "url": "https://www.lavozdemichoacan.com.mx/mundo/latinoamerica/latinoamerica-condena-ataque-eeuu-cuba-cuestiona-inaccion-onu-2026/",
+      "medio": "La Voz de Michoacán",
+      "fecha": "2026-12-27T16:00:00.000Z",
+      "resumen": "Gobiernos latinoamericanos condenaron el ataque de EE. UU. a Cuba y cuestionaron a la ONU, mientras Argentina y Colombia respaldaron la ofensiva.",
+      "imagen": "http://www.bing.com/th?id=ONUT.z56YN899jd7mS9QrXrmV5g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "ONU: vetar o liderar",
@@ -75,6 +219,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT.epoa_APwYA6QO7IEJzBtzw&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Tras ataque en Cuba, el Consejo de Seguridad de la ONU tendrá reunión de emergencia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGtGb0w5S01uYTJ0U3FzU0pyV29HcWhqQS1JS09BdEI1X2haZU9sbF84cVFqNmNMY0ZQN0lsZjFKZU1GY2s2ZGY5V2lUUzZlcEw1QVhiSlhTTTdTZ1FJczlGNFhob3BtcXRhbnpuOEhndWVhdzg3ZldIdFRpRUpRdmtuQWl0d3dzUjZfUjNpRlZMby1NOEZHZy15c1VOeVJUVGRob3lOd25IUE1iZ3FFc05ocHdzREc0X2dIWTI5Q2FQMWo5RkVyU2lrNjnSAcwBQVVfeXFMT2NKYmhVLVF6aFk5emNldDZiX0pSU1V6MzR2TGNHMG9SQmZHT1h6UnNSRnZLQWYtNHNocW5ycUM3WFRucmVQM01xdVFmVDY2ckhkVEluUUdYVVJRaGFTODFlUWNjcXpOUHAzZFZUMDNDam5nZi1HdVJiSGpFQmNlZUtGTUpKT2NybENQN2QxekR0TkIzSTJ3aVg4NkNMaUk5bVVkYm1SYVRyTWU3ZmxqVEdKaU9nbnVxTFBxVEV2UjVWbWdKTVBaZTBGTGY4?oc=5",
+      "medio": "Noticias RCN",
+      "fecha": "2026-12-26T08:00:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "El general Ramón Guardado Sánchez concluye una misión histórica de México en las operaciones de paz de la ONU",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTm1YYS1JcFFLcTUzVkdSUkduTTJBWjU5b045M0dYdUg5OTdHV3JtWnFvc2VPblY5Ym9kVGZWYmtHWm9ITk54MGt2d3Z6bmFTY3Y2WnNCZERoeE9IRG4xSkdTLWJHS0djUFR1Qk9ybEZzTWJvMnlfT1Z5MWtiS2hvSWtzTkxZNFlHNUlrNnlJbWw2SVpESmtIdU1wdjVqaFRWcTRFVHV3UjFYNHVTVGNIT3g4UDBJTWRudmlrdWQ1YWozMXVHSGMxUVcxLThYbDBHTnVBYVFWRjRwd3Yy?oc=5",
       "medio": "Mi Punto de Vista",
@@ -95,6 +247,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGNfaFhuRi1LQm1wTFdHNE51SV81bV9URUliNVduX1MtemEzdHFEOEtST1B4eS04RFlFRGxnQ0p1b1hjVWNybXpzUTVXMlktWk9nSTZ3NGhaOXJqaTE1a0N0NHA2UVpicG50NUFFN2Z4aHpDM3BwWkVJMC1GQ2lFa1M3MHJFYy1KX3o3LV8xdWZTR0NYRU92QzU3dkxENTJyZkxrWU1IX3NQY19MVWh0QThwUjBsTW1mbDJvcW8xZ0NHQQ?oc=5",
       "medio": "Agencia de Periodismo Investigativo",
       "fecha": "2026-12-25T23:59:48.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ramón Guardado Sánchez concluye una misión histórica para México al frente de las operaciones de paz de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZFRZWVdTSXZ1VXhNRWc1YV8wekdHcUsyeXpiMEkybzFDYUpkNWp2eHpmdTN3U1E0NE1MSDA0eUFkYmIyWTBFa1NBd1h4VlJweEN3VUdQQks3ckRKeUIzN1ZoNUpsTW5hSVZBXzgtd29zaFJGQWtWQXRIYUlkbmpNbktUSVlmdE04SU5ZclRIMGIwN1FGcTgxZThCV1BMa3J1b2QtTFFPb21FakJWZFQycmVndUpFLUVQVVEzWkM2NzVlSGtuT1hGRXRUQWVOWkdkajVpY1hfWW1VOW94cEE?oc=5",
+      "medio": "Mi Punto de Vista",
+      "fecha": "2026-12-25T15:41:30.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -319,8 +479,8 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSzAyVlV5RVEtNWdlY0ZTbVlYXzZ5X2RPMUljY25MTUNoMUpzbzdkNzFwN0FuUFVWYnBpbkN3U2c2czhUSkxGMVhOQWo1dktzMkQ5cEw4bnBmeVM1Sm14MEYxRmlVTm5jeXBpQ0dXS2NYcTR6LVpETWNET2NWbGFzLVNUWngzbzdYNTRxcXJHTkRKR25KcGlVYzZ2NG8tVFh6U3JCbXpSUlBiODBkYWRKLWdYMFJwVEpqLWR4UmFIcGo0bE5sUVhGREhlcjJSdDBmVFVUODF5dkdpWXQ2RzdiVmhOMW13Zlh3Vk1iRzZhYV9VYnlh0gH6AUFVX3lxTE9ENk85dWhkZmdnUGJxRGZTZWpHUl9mVkU0eFFqdXFKbExXNjR6bWdyNFA2dDFySlNHaExtZHpCOXFabVZsN0ZiMmpmV2k3YzhJMTFIMEhLNlhpbEtIeFE3Skt6RDJjUWVQbDZEYUoySW1iYlZ4TnpxWUMyT2drR3pvd21CUXJMQVdWbVJ0Z2pLbEtJYWhkU19PalJsTmt4UktGalhVVDU3TVJWSnhnZmxsQkxuczUyOTJNanM1S1p0czlhc1lJMjM3ek1VbEVmZV9UWGNsdGkwSjR6YzdoT096eGMyMjVhZGd6Zkd5TFR5aE1BMzBOckU4WXc?oc=5",
       "medio": "El Colombiano",
       "fecha": "2026-12-22T11:55:00.000Z",
-      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a la Secretaría General de ese organismo con el respal ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.aJBPV8aar8vVCXma61vwEg&pid=News&w=640&h=360&c=7"
+      "resumen": "El embajador de Colombia ante las Naciones Unidas, Mauricio Gaona, le cerró la puerta a que la excanciller colombiana María Ángela Holguín llegue a ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.NoCDM5bbonm90rGH-QZCdA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El veto del Gobierno frena la opción colombiana de dirigir Naciones Unidas",
@@ -435,6 +595,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT.55O8RjCgcCUDu0svJl1NlA&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Crisis inédita en la ONU: ante la ausencia de un acuerdo político, el Consejo de Seguridad nombró a una Secretaria General interina",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOY1lHb3QyMmktZHY2b1ZWd3hZbF9tUHNMcEJrVlJlRFl6MG1NV2U3dm1ncS11S3dRWlY0OFlqMnVXLWJzelltb2hlR2VabVVnQy1YZWYzUUQxdWNqclVIYWw5NDFBa01xWUpqU0VuVTJPNEtyQVJMejNkUzlnUzNqNVhhblNKekpfM2FQMDRHMHJMU1hybmVSQlgyRFdDZTZaV2ZaNThXYnE4UjF3cUZSai1tTDQwNnlTLVBNM0lWaEhoa213b0xJNExuNDZGZWJjRGpjblduYlVjcU15TlJnSHNjUTVpOERUODZEZmM3dk1nZTNTTHoyT1NrbUZxWlF4MHc00gGeAkFVX3lxTE94enBGZ18zcFFFT3lMOXJMWEFqcTU3WnlCWTI3LTI3eWZNTXA0ZV9zVnlHTzFFWVRNTEFoOHpZZXNTeHkzbVFrd0s2S3JEczZ3ZUhxb1Y4RHhPRUo5b2dtSmRQQUlNdkZ0Tjd4MVFGMDRvSnhLUjdiVENEMTFhYzE5UWFjTVc2cGZRNWJyNjZqdVMteEEwN3lnSl9QYktSNHBpVnVDLUlQQlluWm1xMUh6WUU1WENlOGx6Q1pDcWNQR09SN2tZUFZQUnZrdU1lRzlaLUE0U0d4UDJtMF9NaEpQY0Z2YXFxbUMzWmJiVkFPZDdncUFHRF9MNnBhMHpKdUF2Sk4yS2lvQXhuYkNIM3VJWnRCdFBremFzTFNqNlE?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-22T00:04:58.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "Proponen a Catherine Pollard como secretaria general interina de ONU",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0lBRmhHeFowczdGVGZyTTBmMjIxRGZ1MjU2UUVKNjlhblBLNGUyVnJFMk5maGprbE4xQmsza3ZZRHBReC03UG5QeEpXUnM1NEZHWUZSSDFheTJqYkxFWGUwMTBZenloYlAxXzN6VWVlVHNjOTlsbS1PbFJLVGY1bkllLUtTMkNoMUtKSUE5ZWR5bUQzVWN2WmZGUm1yOGNfdWZ1MkxTa2ZVUGlTLVE?oc=5",
       "medio": "XEVA",
@@ -471,174 +639,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOejRIbnpRRzhFVVpTblUtYVNLR3A1MmpqVG1Xd0N0MG1Hd2tRczMwVm1Bb2ZvNG5mc1c5dnA4cXI0aTJCU1dkUXJiQjlTdEVKVzBlcUN6N0hsVjMxN2JrWTNFbVBMWlVMMWpoZktEeVNybTBJd1d5OS1Za1h5aWtOVUlBLWpUVy0wcGZIc1JPMG84YU14UlVkWWJPQndicldyQmd0Z0M2dTF6eGdZZmdmMHlzSlZfUjE1aU5fZzc4aEpPU3d3UnhVaWlRVnpGY2lwUDM0LXk2aUlwT2VQRmRQdjgzbzFFZ9IB6wFBVV95cUxOZFJnakpUZVItZlgyV0h3WFNUWUppLWFpSGF2ZjVJaG1QMTZLZEUtMEgtMUswNkJLM1ZJb2VWc1Y3YS1qRE0yeGREaFR0a3NUWHJaaG93ajhkR1VQNDI0bVZodG9PNHhnRUZ1TUpTUTFuaU9US0o2cGZIOXByVzBUWm9Wa0puRy1ZRjYtaHFUaG9OOGhhalJSR2YxLXBQS3pLRF9teXVaZXNIRUdXLTFJVWstelhRV3hJY0w0dnRPT3NyWWo3MlBzWGJuc3ZCTEhyZGhaS0c4aV9mN1IzeDlpWHNGNEhSam1IVDM0?oc=5",
       "medio": "Teleprensa",
       "fecha": "2026-12-21T21:47:20.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "ONU enfrenta bloqueo para elegir al sucesor de Guterres",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaVI1aFdzckF2WU1GbjRWYmhfNzZFZWJrTkcwMU5fN3ZXLU1ERXg3d2gxLTZ2T3NnYXh5eFllWWRzUzlZa1B2VGxlb0ZCOTlBY3NYQ3huZDZEUFJSOUJjdnZYaXVIS3hRbnRQYlVzcmppS1Jva3h1SDFxd0t4N1FkbmlsNGVPQk0xLWxvdS1xOFdlRElHU0FUSndtbHpLTTZMZ3BXbmpNVVNqQlRjNzl4djZsM3BzcGNRY3M4ZHhId0NpNDFWeFNTTWV2bkJpYXZFTXhRRVJtV3E1Zk0yN0xDcFdiZmNTd9IB-gFBVV95cUxQcFZ1aks1NGZOc3JmTG92UlpXdzRQbzVjaC1GblRXU2F2RHJjSlB6dlI3QXUyblN1Rm1GVloyY2NJTU9fQWVzM0NqNFEta0NkTllqV0o4dHUtVjc3Y0ZfM0h5QXp6QUxlYzIxT25wamI1WjJvVGVEZDRnd3FoVFdlZnZtT1QtQXFZa01rVl9YY3BON01GMlNnbDdvSDZJQndVRDhudVJybFJ2LTkzVDVINV9pYVpVSE1ndW1aOF9yR0twZV9QSDdDWDMzRkFFa3d2cXlFWVQ2dmtxZjNoN09INk5McW00dXd5RURKVENpQnpwUm9LUThxcmZ3?oc=5",
-      "medio": "El Universal",
-      "fecha": "2026-12-21T21:22:15.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Panamá cierra su periodo como miembro no permanente del Consejo de Seguridad",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUFPVDRUcktVcnFYLUgtZVRiWkt5R2MwcmwxMVpjc3E5YUpWMGNyOXpIWUo5UWNmR1FyQVpNTHhwNUJhUFVRUmZxby1mbVB6czVyVzk0UzdYNTkyMTZ2SGxNZmgxWUNQa1gxWDNNNGNHNGRfaDIxaWU3bzZsdk90U2dVbWdsX0FLVnBpWEFucDVCeE85dHNyTTBNQkZQaEV4TXJNZk92UXNYM1RJQmc2ZjlVaGNvYjlZOEs00gHWAUFVX3lxTE1zQVh2VU9ZRXQtQnhZNHhqalpxSjRCWU1xcU5FckV1T0xPUWJSMzF5NTZrMEFRN3hOcXlES2dYOFVRcnMtODJjSEp3SW9rUlpENkdlbV9DMDBoMXJCeWFRX2dNaURTbUtLMHRtYXFpWmExYWxGQ1dabW9kM3J6VnFaeUltdGlNMVFpUnlMMW5EaVpjaFV5WGRFYXB1c1NDZ2t4M0dpcTRJRmVLQXo4VDJOM3Brcl9oQlptbTBESjl1bW1MWVVUdFNIaWxrdGxmb1FhSnRybXc?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-21T19:39:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU busca hoy secretario general interino global",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDJOUTNZLXZ4cWpub2s2S09VdjlCdVVfNzBKaWhUWHpMQmZsdUkxamRNa3ZPcnNlb2R0NmVoRG1VS1l4amtvMldFaTcyRDh3TENBZUgzRm05NWdpM0VxbjIxRENQbFdVcEZlTDhIOS1WejdVdHY3YzMzYjE4Tm5COUhQSHlaODdXTVNlOTdISlEzbjB0WFdQZERLdHJJcS0tb0k4dXpFWG1NWnNjOUp0SDV6U2NmS1RuU2c?oc=5",
-      "medio": "Diario del Cauca",
-      "fecha": "2026-12-21T18:21:31.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Quién es la diplomática propuesta para asumir interinamente la Secretaría General de la ONU",
-      "url": "https://www.pauta.cl/actualidad/2026/12/21/quien-es-la-diplomatica-propuesta-para-asumir-interinamente-la-secretaria-general-de-la-onu.html",
-      "medio": "Pauta",
-      "fecha": "2026-12-21T18:16:00.000Z",
-      "resumen": "La guyanesa Catherine Pollard recibió el respaldo del Consejo de Seguridad ante la falta de consenso para elegir al sucesor de António Guterres.",
-      "imagen": "http://www.bing.com/th?id=ONUT.ekBtN5KJMco7PMRR91Bt8A&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "¿Qué ha impedido alcanzar un consenso en la ONU para elegir al sucesor de António Guterres?",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY1BtczZJN1N5T2JocGpIZk1oN0dDQ1J6WWFxYkZHSTViMGp4Y2xMM0VVQXBkV29YRnk0WGVSSWl4X3VCd0FjZVBFOG43MnFMYlZYeTcwRVVJczlvVlJpcmtRVjY3TGp5TzkybF9VMWc5LS1OOWRnZVZzZmJXRHB6eEZ5ZXVOUWxySlRFNHZXeDN6aVJNcms0d1RRNGdrRlBUaERWNTdTaXNhMGNVbHRWLU43Vm45aDZtZ1dUemYxZDdpM3RVa3UydWVjeUN0VHVxZWdjZ05MVXpKZw?oc=5",
-      "medio": "France 24",
-      "fecha": "2026-12-21T16:58:52.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU recomendó a la guyanesa Catherine Pollard como secretaria general interina, ante la falta de consenso para elegir al sucesor de António Guterres. Su nombramiento, pen ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.QZHuAbSATBSyxFHupMLRSw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard será titular interina de la ONU por dos meses",
-      "url": "https://www.msn.com/es-mx/noticias/mundo/catherine-pollard-ser%C3%A1-titular-interina-de-la-onu-por-dos-meses/ar-AA2k6UOU",
-      "medio": "Milenio on MSN",
-      "fecha": "2026-12-21T16:20:00.000Z",
-      "resumen": "Relevo provisional. El Consejo de Seguridad impulsa a la guyanesa a asumir el cargo del 1 de enero al 28 de febrero ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.WtnowOhgDSsVz1VevN24Bg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Mensaje de fin de año del jefe de la Misión de Verificación de la ONU en Colombia, Miroslav Jenča",
-      "url": "https://colombia.unmissions.org/es/news/mensaje-de-fin-de-ano-del-jefe-de-la-mision-de-verificacion-de-la-onu-en-colombia-miroslav-jenca",
-      "medio": "Misión de Verificación de la ONU en Colombia",
-      "fecha": "2026-12-21T16:00:00.000Z",
-      "resumen": "En esta época de Navidad y fin de año, quiero aprovechar esta oportunidad para reconocer los esfuerzos de miles de colombianos y colombianas que, desde los territorios y en todo el país, trabaja ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "La ONU tendrá una secretaria general interina por falta de consenso para la sucesión: qué pasó con el argentino en carrera",
-      "url": "https://www.rosario3.com/informaciongeneral/la-onu-tendra-una-secretaria-general-interina-por-falta-de-consenso-para-la-sucesion-que-paso-con-el-argentino-en-carrera-20261221-0065.html",
-      "medio": "Rosario3",
-      "fecha": "2026-12-21T14:35:00.000Z",
-      "resumen": "El Consejo de Seguridad propuso a la diplomática guyanesa Catherine Pollard para ocupar el cargo de manera provisoria durante dos meses, mientras continúan las negociaciones para elegir al sucesor de ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.TeAZNol0IZZokmICplnrrw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU recomienda a Secretaria General interina",
-      "url": "https://www.tcsahora.com/consejo-de-seguridad-de-la-onu-recomienda-a-secretaria-general-interina/",
-      "medio": "tcsahora",
-      "fecha": "2026-12-21T14:29:00.000Z",
-      "resumen": "La decisión de la ONU responde a la falta de consenso para elegir al sucesor de António Guterres, cuyo mandato concluye el 31 de diciembre.",
-      "imagen": "http://www.bing.com/th?id=ONUT.VNkcW_ycdub6KwoROul0iQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard, secretaria general interina de la ONU mientras buscan sucesor de Guterres",
-      "url": "https://www.msn.com/es-co/noticias/mundo/catherine-pollard-secretaria-general-interina-de-la-onu-mientras-buscan-sucesor-de-guterres/ar-AA2k4xWf",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-21T14:29:00.000Z",
-      "resumen": "La ONU se prepara para una transición provisional en su Secretaría General: Catherine Pollard fue propuesta por el Consejo de Seguridad para asumir el cargo el 1 de enero.",
-      "imagen": "http://www.bing.com/th?id=ONUT.njgJSwR2VQm_K5OrVkZ4JQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad de la ONU propone a Catherine Pollard como secretaria general interina ante la falta de consenso",
-      "url": "https://www.elconfidencial.com/mundo/2026-12-21/el-consejo-de-seguridad-de-la-onu-propone_4489776/",
-      "medio": "El Confidencial",
-      "fecha": "2026-12-21T14:20:00.000Z",
-      "resumen": "La decisión, que aún debe ser confirmada por la Asamblea General, hará que la candidata ejerza de enero y febrero después de semanas de vetos y falta de consenso entre las naciones para elegir un suce ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.n7YWMGCFQpUUqeEs4bYeDQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "ONU: el Consejo de Seguridad propuso a Catherine Pollard como secretaria general interina",
-      "url": "https://www.eldestapeweb.com/internacionales/onu-consejo-seguridad-propuso-catherine-pollard-secretaria-general-interina-20261221185812",
-      "medio": "El Destape",
-      "fecha": "2026-12-21T13:58:00.000Z",
-      "resumen": "Histórico en la ONU: Catherine Pollard será la primera mujer al frente del organismo, aunque de forma interina ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.9e2a2Zlf8i2jHlrxGChSXg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad propuso a guyanesa como secretaria general interina de la ONU",
-      "url": "https://www.cooperativa.cl/noticias/mundo/organismos-internacionales/onu/consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general/2026-12-21/183325.html",
-      "medio": "Cooperativa.cl",
-      "fecha": "2026-12-21T13:56:00.000Z",
-      "resumen": "Consejo de Seguridad propuso a guyanesa como secretaria general interina de la ONU El nombre de Catherine Pollard deberá ser ratificado por la Asamblea General y su mandato se extenderá por dos meses, ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.fBZ_vGGLpZuKe059Hp1nBg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "ONU propone a Catherine Pollard como secretaria general interina tras la salida de António Guterres",
-      "url": "https://larepublica.pe/mundo/2026/12/21/onu-propone-a-catherine-pollard-como-secretaria-general-interina-tras-la-salida-de-antonio-guterres-780696",
-      "medio": "La República",
-      "fecha": "2026-12-21T13:45:00.000Z",
-      "resumen": "La diplomática de Guyana, con 37 años de trayectoria en Naciones Unidas, asumiría el cargo tras la salida de António Guterres. De ratificarse, sería la primera mujer en dirigir la organización en sus ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.ZQSBI-XuScva9Aul4v1LjQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
-      "url": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
-      "medio": "EL PAÍS",
-      "fecha": "2026-12-21T13:12:00.000Z",
-      "resumen": "La guyanesa, que trabaja en Naciones Unidas desde hace 37 años, llega a la cumbre del organismo sin perfil político y con el visto bueno de Trump ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de ONU",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdE5zb1h2c0QtSTJEcEE5b0JTSVQ3M0hGX0RCNXVwaEhGanJiNG84Y1h0QUhxTVItSXRYNTB3Vl9iU1hyTWlBRzB4LTVqMXB3UFVOX0xOYlpYeGN2dkZJemtBOE44d2t4ZGpjQ1dVelJiNWM4bXltOHhJQUI3NU90LXk3WC1sWG5ITXhLMlAtb1hBXzlFQ1Y2TDBKQ2FzQ05FUmVxSmJERktySFFpSUg2ak9sTEs0dkxRR1HSAb8BQVVfeXFMTTJGMlYtZjdmSmVla0ttWXBvdUxGZFEtMTRhVFNhZ0YtQnhZVFh6cXJCLUJQTUZLcHBUZVpCNmZJWnluMmY1dWVxdmF6LWY3dTY0SjRpYUxzbnM2TEM0MllrWU5zcWdGbXppNGxGUjJiTmoydnFGTVpKOE5Bb2dmc2w3NURsc0c4V2t5MVloTEJaVjI1VUVtQ0VmSjdLQnhiQUdwY2tpa3hMQ3E0TzNEclN5bV9pQS16eGU0cXNuMWs?oc=5",
-      "medio": "ABC",
-      "fecha": "2026-12-21T10:24:00.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU acordó este lunes proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el bloqueo en la elección del sucesor de António ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.TVVYG5E-V_g2mRK_RjMWnA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad propone como jefa interina de la ONU a Catherine Pollard, la primera mujer al mando, pero solo por dos meses",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcVp4blJZOFlEanNZb1pZd09pVjl4ZmdFY094aVl3LUc3dHJyUE5NbzlfcUJlMFZpbnJwX2FfYTVMNjNQZ1F6LUlsTXlLV3dGRzBYN1Rydm1uU2drVVRCb25VUTJBQmN1ZUpEbVBpdmpWQ2VGNXZCTXpkN0FqY2xfOU1ZalZtN1I0TGo0M2x4ZUJzR1c4XzZQQ29JVExWRE81TDZ6WjhMaDVhN3ExQ0t5dkdkdlpMNGdfdTd5Zmo2N19qaHhiNnQ5bmtQX05zTFd2ZjZYRi1mVFFXclpDQzd4WFlwVy1RbjZpd2lXOXpzeVrSAfABQVVfeXFMTlZqX2RtX0E0TTE1TUYxeXc1cFJfRmJTNU10ZEtaSms3XzVPdmNseTVxRGFkb2g4VFB1X3VHaW44VVpUaFRpX1dKU1MxVHY1blV1X3o5cU9BdmhLNmYxTXB5QTZJOUZKNS00WkIyVnVnMWhTUkc1VlRnYmdSQS1MVU9PUUUybEJBMW13Znh5UUxNWkRmZ25VcmNUMHNYck9SNzdfcGg4VU5XaTdKeXpES1V3bVNpX1c2U2FHSTFCZFpmVkQwRmRPZHVkZVJ6QUNPSjZKUS00VWtDd1lUMzB1SV9zV2VWb3hPZTYyRktqYlUt?oc=5",
-      "medio": "El Periódico",
-      "fecha": "2026-12-21T09:40:31.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Consejo de Seguridad de Naciones Unidas busca una jefa interina como salida de emergencia para relevar a Guterres",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcVp4blJZOFlEanNZb1pZd09pVjl4ZmdFY094aVl3LUc3dHJyUE5NbzlfcUJlMFZpbnJwX2FfYTVMNjNQZ1F6LUlsTXlLV3dGRzBYN1Rydm1uU2drVVRCb25VUTJBQmN1ZUpEbVBpdmpWQ2VGNXZCTXpkN0FqY2xfOU1ZalZtN1I0TGo0M2x4ZUJzR1c4XzZQQ29JVExWRE81TDZ6WjhMaDVhN3ExQ0t5dkdkdlpMNGdfdTd5Zmo2N19qaHhiNnQ5bmtQX05zTFd2ZjZYRi1mVFFXclpDQzd4WFlwVy1RbjZpd2lXOXpzeVrSAfABQVVfeXFMTlZqX2RtX0E0TTE1TUYxeXc1cFJfRmJTNU10ZEtaSms3XzVPdmNseTVxRGFkb2g4VFB1X3VHaW44VVpUaFRpX1dKU1MxVHY1blV1X3o5cU9BdmhLNmYxTXB5QTZJOUZKNS00WkIyVnVnMWhTUkc1VlRnYmdSQS1MVU9PUUUybEJBMW13Znh5UUxNWkRmZ25VcmNUMHNYck9SNzdfcGg4VU5XaTdKeXpES1V3bVNpX1c2U2FHSTFCZFpmVkQwRmRPZHVkZVJ6QUNPSjZKUS00VWtDd1lUMzB1SV9zV2VWb3hPZTYyRktqYlUt?oc=5",
-      "medio": "El Periódico",
-      "fecha": "2026-12-21T09:40:31.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "La ONU, sin sucesor de Guterres tras once votaciones en el Consejo de Seguridad",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaVFWVkl1Vk01UmVyYUpFS2ZfWUxVY0tXWWdmU2ZXTllEekxtRElfd0lXM0hVRGZUcmlXU2Q1RDQwLU1mTzVwYVotQ0Fnblk5VXhVbGpmRHhlbmRaTFJndC1KUmpzc1o1cXdyaXgtaTJCSTJzN2tvQ1dSNkd2NU1XWVhTbTJuTVBjVW92XzZSU0JHa3dvLTl5X0lXNzNlUVRzT28yWHo4V1ZaOTRtRy1OM0FlOXV6TzVpVmxwX3hTZ24zaFpVR1VR0gHMAUFVX3lxTFByeHJrQUNTOE5oUXVhR0tDXzJ0V3QwVTNsZlhFM0ktcXpkeXhjNklBX2VVallNTGdrRjJMRS01QzNKTWxwMkNMM19FUC0zR2R0TFFRU0didzdieFI0UFgwU1VwN3FfZHQ5T1czMF9XcDEyUWFOUTRQeG1JUnZjdEE0MFhCbzduOU1DZEZjUXNVS1BwMEl1M0wyRVdMTkkyM2FpM1VoMHJRUWpVRl9IUU1Ed2tRYkktX2xYaDZwNWlwbHp1Zm5xTGlTU3Y1LQ?oc=5",
-      "medio": "Estrella Digital",
-      "fecha": "2026-12-21T07:45:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU recomienda a Catherine Pollard como secretaria general interina",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG94UURRUWUxNDgwU3NZZS1uaVBETzZMVFpoYXlkOHZ1d3JDSUtKaHY3cjRwM3NQdVJhSGpQb0Q2dmhuQ3ZSZEdPTkhRNDNqYW1Td0RYdU9UMnF3b3ZPNGRUeU9VeUpOMkhsaHV1MXRyWkVJVUZ0czQ5dFpFdFVFNVRTVkNxUnNfazBGYjV4LWZORmxaQXh1enNUOGE4c2Q0M1ZvQkNLLUJMX1hFZVdObEVQamFuZVYxNXowZjZleTM5N1RlS0RhVkRCTlVKSEZQM2c?oc=5",
-      "medio": "Aristegui Noticias",
-      "fecha": "2026-12-21T07:25:00.000Z",
-      "resumen": "Catherine Pollard, cuyo mandato al frente de Naciones Unidas se extenderá del 1 de enero al 28 de febrero, debe ser ratificada por la Asamblea General antes de poder suceder a António Guterres.",
-      "imagen": "http://www.bing.com/th?id=ONUT.4fEmBKM_nmoyLWxw07XgnA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad de la ONU analizará una candidatura provisional para sustituir a Guterres ante la falta de consenso en la elección del nuevo secretario general",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVlVneUc4Ui01UnpKMkRyMWR6cnZqZDNIU2xzemhZd2Q5YWE1a1BiU2hvaW80RzU1SXJ0WUE0UGFsUDNyQ3dhMDdYd21Ma3JtRDJxcXFTX3dnbFFOcGExWVVvRkJrdjk5Y05JNDktc0VIWnlfX2lLYldxbFg2WW9mOXM0T2Y5LXZNdG1iRF9vR0hVd2dUYzNxT29BMjhvZlRsUTh3NHhYQzRrem1TQ00tZE03VmNnTEFWaldwV2oyVDNYclZfaDZ5YUNZbDNEMGgyalVONFB5Tm9EVEc5UUhwS1FJZEZyRk1LNExhendOTVJWQUNkZG1SOWM3QnpKaHBodEcyWnJtZk9OMUE1dnZGMExVRmZOamVOemRabmMwVUljdw?oc=5",
-      "medio": "Uruguay Al Día",
-      "fecha": "2026-12-21T06:44:21.000Z",
       "resumen": "",
       "imagen": ""
     }
