@@ -1,11 +1,115 @@
 {
-  "actualizado": "2026-12-29T20:21:07.489Z",
+  "actualizado": "2026-12-30T01:29:26.599Z",
   "fuente": "robot",
   "noticias": [
     {
+      "titulo": "Tensión diplomática entre Colombia y Cuba en el Consejo de Seguridad de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1Y2TGhmOE95S292UU1yT1NRc1FEQzB5d2VleXMtLU82T1Y3Vkg0Q0pOZ3RycG1sS2NhN2pKZEktTkc0WDZ0WDNvbGVpX09xT2xpbjVRZUhmcmtBZ0tZZlRKOHBjXzZqdDhPZ1B6UnY1ZzctNFNiZ0dEWnI3ZlByQ0RWN1NZWnJiOGxFbFdpY1l3LWNZTFZWMmVmRjRkQ3B5TUhlaVltNjRnUUcySlE?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-30T00:15:58.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia defendió ante la ONU el ataque de Estados Unidos a Cuba y protagonizó un fuerte cruce diplomático",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWXZydmp3VVlvQlFqR0FvaXd4WHNxaWlkU2kybWJvbmc0bnAwTC1zeXVsVkVqdW0tMHFDVWxpMlQtTjZyVS1kcjJhcC1kcUg2OEtSbHFIRUxJUC1ObGM2T29WaE1GMDlnWVRaSWJabTdvZ0RXWXdyT2JsOUktams1MFVIQXBZc0xVN1kzQzEybjYwbnNoWEpLOHd1NzRBdVhUQzNhQzU5WkVsdnB0TmRYVmZ0eVdtWGc5TjdlcGVyVmxEZUhsOXN5aHdmaTBEcjhnQ0F4YTgxalV5TVRFRzMwcQ?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-30T00:06:07.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "La mayoría del Consejo de Seguridad de la ONU reprueba agresiones de Estados Unidos a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcl9CZ3I5OGgyY25yWGUxSzVvVEJFZ0dPU2g3bVVxaWdkSzJ5amVRV251YThwS21JbkZWLTJ3Z2tXTEdKQTJfUWRBOU5qcWdRcUd0aFJONDk3QlhUa0J0VzZfUnJ6bWE0b3hMS3pQX2lsZEdHa3h2TklDalVkc1d5VzBidmZ2R3BoRTBIb3h4TTB6NEttNThPTEJta2VWU05YXzAwUmJTR3d6X3Vtd0NDRmRLY21vaWhrZE1ZdW9VcmZXUlZHOU9J?oc=5",
+      "medio": "Revista Espejo",
+      "fecha": "2026-12-29T23:19:48.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia le dice a la ONU que es “víctima directa” del régimen cubano",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZMG1fbVJvZEktcU9VTjZjX1lGZUZQd0xZZXZvS3c3RzkySHRSTzJCMmZjQ19jRndvX2tQcXlmVmx6eDRLcVV5clN6X3VjOXY4QkFwYkRqYm5uRkxSVE9ZS282T1lxX2xTdWRqTlJrM3RtY0U?oc=5",
+      "medio": "CW+ Noticias",
+      "fecha": "2026-12-29T23:00:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "«El tiempo de la infamia está por desaparecer»: Colombia encara al régimen cubano en la ONU y denuncia 70 años de abusos",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzRQQzhDNDM5MXQtSkNzUFNsUUpBSC0zZHpXV1Ytcld2bU1kTFpWOWJjbXdHT0dmeXdwVDNIUDVNb295ZThJRGRsQ25SY0NMeFRQbFZEdHNfWFpSclJLV3EtZ21taEZlLUl2NW5sVXNWUTVub1k4QWp4NmhINkROX1Vna1E1SU5aZ2xXS2FlVzAzcTBDd0xvTWVVMUJkWGNUaW9ObTdRSS15VWxxZ29EaUM0SzVRWGN4SkJj?oc=5",
+      "medio": "El Informador Venezuela",
+      "fecha": "2026-12-29T22:59:28.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "ONU termina sin resoluciones el debate por el ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREN3aC1qOEpYaENBUEx5aDhpMUF5M0JQZDY0MTRwRUJMYkx6ZXp0bFhFZTk1SDhrV1dLTG9ic1lwcE1uZ0hFV09kZGgxZEMweFg5S29BQUpJbWNRRWNIRjBMeXFBdjdSMWJGN2pWZXlBMkVMVEh3clc1eEVzWElERU9JSTUtRnpvZjZaOVZ6OVlTUVVQa0lETUF3?oc=5",
+      "medio": "La Patria Bolivia",
+      "fecha": "2026-12-29T22:13:36.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "EEUU se queda prácticamente solo en el Consejo de Seguridad de la ONU tras el ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnVCdlRobHFiYVNqU0JCRnJqaHRaLUN6OGF1LWhQdE0zSklIWTlYbWtlSl9XSTZKNmpOb1VlNnY1UkM3SnFjWWE0RjJ4czdCU24ydktfY3RUNjUyeWc0SjM2ZVZ6LW4xT1J4UWpSdmFiTlR1dlc4ckdtYlhuMmhEdUcyRVdKVWM0enVheTVEYmdVNlhsejVhemhuUGpSOXdJUUNkUVVEbFZDMDU2c0RScFptUVJkdVJFdXfSAb8BQVVfeXFMT2lCLW8zNjdJTHBoSHk5MVdJN3NMMnZXa2dvRkxmWlpRa3dCSTUxdmhONHMtUnYzd00teUdCY2VEMVFVYlN4bkdNMkFyYWFYYTljWVdhMElYc21qNlZSVHpmVlZqRlY1TV9KMm12ZFdQLW8xWEkxLXNzLWx4Tlp2QUNKaXdFV0VnaFJ2Zy1KdUVLbXZpT3p6ajQ3Rl9jeGRTRzdFR2dhUUlUdGF3MGxycnN6VFVQa1FBU3VSWHhKY1k?oc=5",
+      "medio": "El Boletín",
+      "fecha": "2026-12-29T22:03:13.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "EE. UU. defiende ante la ONU ofensiva contra Cuba, mientras Rusia y China encabezan las condenas: así fue el tenso debate en el Consejo de Seguridad",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSEhLZ3ZWVjI0N2VjSzE2UVBkMWVKNFVITDFBWTVfOWFzQUxmUVBaV2lpelNIU2pHQkp5Q240Nmk2WG51dDFURV9yYkRxV1FfaEczTERDelVLMXRNSFFhcUFNdEowM1p1a2p4QVhUTHBuenZqeDdjVUFTQ1FlTnB6SGlueTR5WHUzR2U2VFo1RTYwcFhQOUxKaVpzTDdhRGdIdlhEOXA5S2hFYnlPMlpPbEs2YndJU3lOX0ZudnNfN09LWXhNRmFyQlY4TmQ3dlNKNmI1aHg3SXcwb2tEOFVucTZvX0pXZVF2VVVSM2NtT281eVFMWmZhTGNMYVdwRVhwQzE0UG44TEVMdVloQTlSZkptQl90T3oyaGVIWG9NMHN5QUXSAagCQVVfeXFMT01IZVZUWHhManZmeUM2TmlmQ0hKOFFrQ2xLWDVDQTFiWFZjNF9aUmFJb1I5WHNCeEdyZ013X09zbXdoZmd1UDhBRlNlNlN4TUNwMnppckc4V2RCX29IZGRaTDhDckI1c2w4YnBaX3RPRWoxT3F0QVJlWkVLeUdpc1RHaDJONTlPTjdDcnNIX1R4ak9QcHFNTEJLNG5wSFROSk40SERfOVl3MEgyVDJydTV3ZlN4OUFoaWNDUFRFejFlM1otcXprazJnQVVJZUhiXzR1a1hXS2lEQ0NGbmFXZEZVV2tJSnBvVWwwYmh4Qk12OXdhajVaR3U1T2Nxbm1iTVZ4S2lvd2JkVVMzMXVybHI4SEFmNmlpZGJ4TVFlR0JWcVRWMDUwdFo?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-29T21:54:12.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "«Un poder que reprime la libertad de millones es sencillamente una tiranía»: Colombia a Cuba en la ONU",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZ1ZzeEdzOGRMbzFPbFYza1VVLUJCMGhTWXZuN2dtMFdUWFYwQy1ZYlJnUzFYT0hhdjV6X1ZGaGM5T1dzZS1CMTF6ZDRVZlloZkVuZWp1SC0wRWtGeF8xalIydWJHMXJ4U3FfNktIV2Y?oc=5",
+      "medio": "Cubanos por el Mundo",
+      "fecha": "2026-12-29T21:13:01.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "DIARIO DE CUBA. . En la sesión de emergencia del Consejo de Seguridad de la ONU celebrada este martes 29 de diciembre de 2026 tras los ataques de Estados Unidos contra Cuba, el embajador colombiano Mauricio Gaona justificó la ofensiva militar y calificó a Colombia de \"víctima directa del régimen cubano\", lo que desató un duro cruce con el representante cubano Ernesto Soberón. \"Su tiempo en la Historia y la infamia al pueblo cubano está por desaparecer\": así responde Colombia al régimen cubano. LEE MÁS en #DiarioDeCuba LINK en el primer comentario 👇",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMkF2aWZpMGFJYVhZLVFOUDR6VngxRm82czk0UldfVWFmRVdLSEJvLWZqQ19WRlhBdGEtME9YYnZPTzYxbDl3eVVycmhxazI3ejZXUHNmOGJjajBVYnBJeVhVd01MYlJEb01OcjZkUllxYldZaHpycFpBSHhsZ1lCZWJFNFRLT0VUbk8wODJqYUtnVWRUaFNReFIwYms2T1ZxbWZfNXFfM2pVZEV3YXVVUHZxTmpqRXZydlVTVjhKWUZSeGdydTdSSEZtMzc5eVZSNHFuMHdHN1gxWTl5UFZqM1ln?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-29T21:04:17.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Claves del debate en el Consejo de Seguridad de la ONU e implicaciones para Cuba en las próximas horas.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UX3N5VDNUOUdobmpESmVjX1VLREJ3VWpDZDM5NG9PM0NVbE0zY1MxMVM2LVhIcWZRcjdhQlUtVERyWkRsTkVER0NRN056Z0Y3TzdqOE9B?oc=5",
+      "medio": "La Joven Cuba",
+      "fecha": "2026-12-29T20:45:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU sobre Cuba: Guterres, Waltz y ninguna votación",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbEp0NjFFdi0tanFINF9haTE4RS0tbGpRZXU5Q1hESWJjUG1oSklMdFNKVVJWZWIyNWp6aG02Q0ZOaF93eFNRRDB3YmQtZFh2dno1bEdqOXRDLUFMSzR0Zmhkak1nUC0yX1c3dkhPUENteU1tVExpUkhmS3FmS0ZWM29jODZ1cjlWMGNiZ3ZSSms5Rkp4ZWFzVEpRc0Nkc0diU1d4MzFDR0dkcUJGZHJ2czI2QVBibXNNTXdHdDB6X082Q1B2b3hNVUlIZVJuVDFza3ZqMFhn0gHbAUFVX3lxTE1WcWdXc05ESDJhTTl3X0VpaWhCcW8yX0JwbGQ5NW9CWjY0OGZ5UFNrU0h5UE1IY3lsV1JWbmR3WUFkSlRnYXdqSTIxVHVrUjIzblMzWVFzN3dzcjhobU8teTRwYlRBREJycDhsZkFsUEFwS0ZaMkpVUkhFZjlWb3FyZm9VMzNGNnBxdnNFOVpoSlI0TVFENk1iQVhsMFNVZHoyb2hzZ2l1bmFzTC1vcGFlR2xpaGZ2ZmY0dmdZcUZ3OHFfYjAxU1N3SXBXOGRhYVhMSDdnT3BPQVY3cw?oc=5",
+      "medio": "Estrella Digital",
+      "fecha": "2026-12-29T20:30:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "La ONU se reunió de emergencia por el ataque a Cuba y terminó sin votar nada",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOell3XzJvTDQ4aHFua01uWEhVWUJBMzJoeEpzZ1c1cXpTS2ZqeUZjcjFVQXg1WjJwNkk0YVZLYmZ3T0xoYzlqMnBxQ3VINHRla3J5Z1ExZ0luVzVMT0tSVW5lU2VjUXNMb3JteEY5ZF9wWHJLUFRZcE9oZlRzUkxxcElCaWVZc05mU1VndV81N2IzOGlyb3h3dUtwcUpZQllHbDZoYzg4dDZvTlFSTEQybldpcXU5aW0wOTRN0gHAAUFVX3lxTE1kNlFINU1lSGNBSi1sQWZuR0V1alA1TFRoQ28teG1QNmM4WlNadnpyNkNpWGhxZ2FYSFMwTl9SbFZfZDNtNWQ4cFQ1eWlVdUtDVWtxQXBnRG5pMUdCNTh2bnJvd0ZreWRERFZjV0hUaW5NQzluVmZucFB3bjdzRk1lOTI3cU9ZcmczdjdEZUVmN2xiMWtNUGVad1l2Q3ZFQjFTT1NZYlMwWUlQZzNYRFZyRm92MmJnUWdDTWx3enR0Rg?oc=5",
+      "medio": "Diario Red",
+      "fecha": "2026-12-29T20:18:41.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
-      "medio": "dw.com",
+      "medio": "DW.com",
       "fecha": "2026-12-29T20:08:39.000Z",
       "resumen": "",
       "imagen": ""
@@ -35,18 +139,18 @@
       "imagen": ""
     },
     {
-      "titulo": "Consejo de Seguridad de la ONU se divide ante ataque de EE.UU. a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFNISGhILS1lcl8wbF96eFdSVGR2VmZwbS1DM3dEa3hVUThkUmd0cE5GMC1DV0Q5NEJaVTVKVzFHZ29MS1Jienh1b0hJZFZwdUhKME1wVHFBX2lna3JWbGx4UWtSNE1OVWpuejJVVjg4X0FyZ1RORjkxZ0dFTUFxc29yamFWbENiUDZUMWFVTUxOZ0hkUDV0T1JqV1E5UFBpbDVoRNIBuAFBVV95cUxOcno3TXlqMHluLXZvRXdMZll5YTlYZm9BaTBIR1UzckRmVlVzWXFHWEtjQmQ5ZWlBM2tkSm1qNmIybWxYM3NIZF9YQmRINkk5UFpaSU85Z2x6SUlTNzNwem9KV0ZSUnhNX3JVbElwTFpUQ19FNm1ESnY3Y0FQcTNvRnEtdEZpclJvaHloaldjNTAxQ3NwdWw1T1EyWFdmNW1sMnY5UkZqWHNiZ3pqS0QtOFZNaUJlaGtn?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-29T19:39:04.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
       "titulo": "“Colombia ha sido una víctima directa del régimen cubano”: embajador Gaona",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGZhallrUU5YRTdXSzVEN0hjakw5X21RRnJyRzBWQVZpTG5SdDNhYjVPMFNzZGxNXzBNQ2JYN2VhZ2ZHdEtKZGY1eFZxTmFvbFF1eDc2TFFiOGNOOGpqc0tXZ1k3NC1aVzZfUG5FanJuWkpPc1NENDlKRFFlenhZYXNEU0dsQ3NoZWREdW02R0JwRkI1dHVxZXNMLVVrVTlsVDNPd2pNQUZuUFVVR1VReG1KRE9tN2JRVGRYMG5HUTIwajNF?oc=5",
       "medio": "hoy diario del magdalena",
       "fecha": "2026-12-29T19:36:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUThBM19UbUd5RlJ0eGFmMEZDcGljLU9iellibU90eE5aZGhnOFdLOUswV2ppcXhFR3A2bnJqNUk0dUoxbDB1WWdLejFhR0dKWkx0Rl85dXFmR05Ud1ZWTF9zSnkydFVlenZUU3B5OUxOZFZXSFFybEExY3pUSGNXMm11eExFeUpQSGpCWURBWkkyX3BXQlhmOGR1TE9xdEJiRjVKNzRVRXYyb1ZMS0d4V00yRHIxclFfVmfSAc4BQVVfeXFMTjJTN205OVF3ZlhXNHlqZlZuMHV5NktrYXNKMVRhVHNia042VjhqVDF6ZS1tRFM4Sk1teHc4anJOUVctMGlsand0bUZiR19LRkpiRFZkbGF0c01xM083TDhNZWQ2Vkh0bU1kcS03czc5bGdvYjRXb3d0NVBGc2ptMVM0bzR4NXppU2pma0ZHcGVmbzVUTk1seFBpcEZSdmY1TmQ0ODUzRDBTME1CRTQyd1pfTk8xa2ZkWjAxM2s1Q21NYkk5aGNjam1tUi1KdVE?oc=5",
+      "medio": "EL PAÍS",
+      "fecha": "2026-12-29T19:20:19.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -71,6 +175,14 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2dZVnZ2UUFOZHM0SWgyRmhFWDd1TDdWc1hqYnV2THBlNlk4eE9KSFFnY0k2bjJ2LVl2cm1McXNGai04UlZNSzNLTWR2c0xjbGlhWWRmd214bDJZQk14cnZRS2xvVmo0MDNKaU9JM3duZ0lVSmcxSDBJN3Jpa0lrLXRQYkJOMGU0WjZhMkgwdzZ5NzJLUXZIU2ZXTWhDa3RnMTZjdWtxR2VuRFZzS1hXTlRQVkpiU2d1S1N0N3ZpSWdQQmtTNlJUb1dYQmN5bkxSb1kwRkMzRllqSnRxdUt0a0VHR1Nvanc1b0ZfUGFUTHVPYjdZMy01M0JR?oc=5",
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-29T19:15:39.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia se declara \"víctima directa del régimen cubano\" ante asamblea de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVdNTUk4NVhBR29ST0hDYUgwTFNiSGo1R0MwQi1WeGFEX1ROSU5BNnRGTzgzaExORXFYRHhKZmd4eTVhM1dnRW8yWFUyNWk5YUg2ZldoRUlJMXk2ZUg0a203LVJHU3JxY2xVODBraGJnSmNPMmZTS0VHOEExazlpdzRLY0pITmxDejJHR2FmVk5Fa0Vna0hIUS05YVNabkdjQzduLWtxejJ6Q3JvcFNNLTQ2UHEtbkYxNDhjRWE0NNIBvwFBVV95cUxPeUw3TmlHcEZQTzh4Qy11ckdwYkdfN2JNYWdMZ1dqWVNNSFZKeExVYy12b24zeUxCR2t4c1ZqMUZmNkVhWDN1RERLdHBscmtTbmRNQXUyNUpERC1IWXdsVkRZLU4xVldJa2NuZkFWSFAwR1VhdXdyN3FQMDRZOW9hR3lIcGJucFdrTWhYcnNVaEV6RjBQWDRRVGZIVV84TUpIZXZEQmlFeXFvUklvRmJoOFNfMk9yZjVKWWNvYndIUQ?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-12-29T19:12:57.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -123,6 +235,14 @@
       "imagen": ""
     },
     {
+      "titulo": "Consejo de Seguridad de la ONU se reúne tras ataque de EEUU a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEQ1UUg3dVZpeW5jRkdZQXJobktwdTQzTllnSV9DU2FMVHl3c2dCWjdPWUtQSk5OWnQ3VXlvTE9Zb3Y3Z2ZxZmI5NnM2Z0xtNWRWSU1aQUdiQ19iNi1uWmFHYXktMWpsOTh6LWNKc3FVYy1SeGljcWVCNE1jbXdsdGJiczkzUmZETEdUaFpLOFBEVGFEYVY4bDRKVWxycERYRk9TdXBDUldjRm41alJpaXdYZklGdw?oc=5",
+      "medio": "El Caribe",
+      "fecha": "2026-12-29T17:59:00.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
       "titulo": "Consejo de Seguridad de la ONU sesiona de emergencia por ataque de EE. UU. a Cuba",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckRSZjRBVnhfMXhDTlJQN3VFQVJzUXkyWmpiV3ZQV3VQSFJVTmlDcnlGcEdJTXJUQTRZQXhVU1NlelFpcThvTWliSEFZeTh2Ulg0akZRc09CSU55TXBHenVyNHlwNElqMnM3WU9qOGl2U3NzcWRBWmhBU0c4blBrT3RkMzN4bTJ2Y3VaU2p0QkQzSE1obG9pLXFjeTE0RVo5Q1Fqak5oZG5hQQ?oc=5",
       "medio": "El Seis - Canal 6",
@@ -155,6 +275,30 @@
       "imagen": ""
     },
     {
+      "titulo": "Colombia respalda ante la ONU la intervención militar de Estados Unidos en Cuba y califica de «infamia» el papel histórico de La Habana",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeHlpeVpteE5NQUJkYUFjcWpVQVhVNGV2a1FPY0NMVTBrTF9iUlhaOU9NTlAtam5UYWFtMC1lVFg4bmhpaWxrUW1adVFSaDg2ak84aEFtemgxRm55UE9odndxWVd3VTdEeWNvRjFYZFVPeG5sRnJrekpDWWFKT3RvSlFtT1FrRFlvOHVNdXpnOVJ5Qks0Tk80ZGZIT1RVclNWSmlnUnpUTW5LV0VSZFRxeVVPYlE2bGZzOGMzQ1pIanZtejNiY0Jrc29lQjBsU2JDU2pRTElGM0l5SjN1UWd3YVg2WHNJc0hfbWF5d0pYVTZfS3N1bnVsYkNNRGhzUkJ6bXF6eg?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-29T16:25:00.000Z",
+      "resumen": "La sesión extraordinaria del Consejo de Seguridad de Naciones Unidas evidenció el distanciamiento entre Bogotá y La Habana. Colombia cuestionó los ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.suBwfn_iaQQKGfrKLHwgBQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Estados Unidos agradece respaldo de Colombia en la ONU tras operación militar contra Cuba: así fue el cruce diplomático",
+      "url": "https://www.elpais.com.co/politica/estados-unidos-agradece-respaldo-de-colombia-en-la-onu-tras-operacion-militar-contra-cuba-asi-fue-el-cruce-diplomatico-2905.html",
+      "medio": "Diario El País",
+      "fecha": "2026-12-29T16:15:00.000Z",
+      "resumen": "El embajador colombiano, Mauricio Gaona, cuestionó al Gobierno de La Habana y defendió que la soberanía no puede estar por encima de los derechos humanos.",
+      "imagen": "http://www.bing.com/th?id=ONUT.kt1_tdnDaqe0d_S2SWzCNA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia queda como el único apoyo de Estados Unidos en el Consejo de Seguridad tras el ataque a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNGF1QXZfRzNqY1h6ZFliNzc1dF81d3FBLTJndWFNakVFNWxpVllhOUNtOWwtLTE3Y3BYNEkxMEtnMDFSeE1tcHBsZEMwWFJZYjk2QWpFN0xwRzZfbVVCSmp3enVQUGJpeUVTc0kyVWU3aGVzcGs4amFFRDRDNW9fSUpkMWxRWEg1aXFvUDY5eFlVWUVWM0YyeE1Bd1Q5WVJGaGhCYi1oNHNKWkRMR29BS2JrMjl6eDByZDBLeU0yU09wZC1kbG1JQ0pOQ2NCMkttNXlGd2RoTk9zc290YlNva3hfRWREdjZo0gH8AUFVX3lxTFBOQUJtWTVWZ2RmdEs4ZXM1Sk1ncXFWNkxScF9PVTd6S0xQMkN3YUxMMnBnSm9HVnBRY2EwOHFlTzUxTG5HbVdnX1EwNVpDTmJvMlYtalh6SWtmNXZ4dWlFLUFvZ1J4aFpiaHJZb2thbHJXZTdVbFVmVnMxQ1RmV2x4dFJQWHhtRDVPby1IWHhUdXpqejFLUEVvTEhuX0FUcDZCbF9aVHI0SW80RE9JckRFVzFwREJqbVk4emR2NVg2LWZVZ3NTdVVTZFJteXN5RlJuTDZVaXNGd0xMWHlHOUxZdkRMbm9Ma3Vmc3MwcGQzVXRXYlJ5QmhIQlpXSg?oc=5",
+      "medio": "EL PAÍS",
+      "fecha": "2026-12-29T16:00:00.000Z",
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, arremete contra el gobierno cubano y defiende la intervención militar ordenada por Donald Trump ...",
+      "imagen": ""
+    },
+    {
       "titulo": "En Vivo/ Reunión del Consejo de Seguridad por ataque a Cuba",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlBPX0hDSktld2F5UkhxNmlMZEN4OEkxaVhZZU9kaXlZM1NvcnhvX015bm5CeVhBcHFxRkNoZFdHN1AyUkFuZzA4Qmt1a2wyUzlzcFpvMXoxOVI3WXFyMEwtNFVqcjcybmV1cHBZbnhIVzdXTktUbFJfRWtzaWFEMFRzUjRWYU0?oc=5",
       "medio": "El Dia.com.do",
@@ -163,10 +307,98 @@
       "imagen": ""
     },
     {
+      "titulo": "Tensión entre Colombia y Cuba durante consejo de seguridad de la ONU",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05d2lla1ZjR3g4WVZxQmJla21MTk1pYnZSVGRoX2RYRTl6Vm0xN0RpOHVXY0I5VzRqanE3eTlpekpFekFYQ0FPQnVXajk0ZGRUVnR6Q3JFdlBrUE5SQVR4bURuOFFCbnFSVkxpdmtCeEVlR0ZDcFI4?oc=5",
+      "medio": "Telemedellín",
+      "fecha": "2026-12-29T15:18:00.000Z",
+      "resumen": "Se realizó el Consejo de Seguridad de la ONU, convocado con urgencia luego de la intervención de Estados Unidos en Cuba. Colombia fue participante.",
+      "imagen": "http://www.bing.com/th?id=ONUT.kcQ1s1RMDZuwjEcnnqVNEA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Chocan Cuba, Colombia y Argentina durante sesión del Consejo de Seguridad de la ONU por respaldar a EE. UU.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGh4RkZSeF9lci1VbDBYWENBVlZGRnZDeTZQNjNhN1ZrWVVpQXg3enBTbHVNZDJKVks2UEpKcURtTFFDWGxQVzFYRk5Pa2pxbUZ6Wi0xNjdoSTBJUHN0SkxRRDl3OS12VXQ3a0dHaTRsNzRUV0RJU3hMNVNxT1YzNWtNM0IwWEllYU45YXZmNHpCdnRhUUpmM3Z2RFlPZXhoVmpHc19oVGx0MWVTYzNzVVlkRXNPV3J2Z0d6ZUNiTGFLRjJLRzRrTnJSUDk0ZGFKMFZ0bTgybFAxVVZzM1pZ?oc=5",
+      "medio": "XEVT",
+      "fecha": "2026-12-29T15:06:00.000Z",
+      "resumen": "Durante la sesión urgente del Consejo de Seguridad convocado por Cuba tras la agresión de Estados Unidos, el embajador cubano tuvo una confrontación con los representantes de Colombia y Argentina, qui ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.DgcqXBXajzt2cTGGjm3INA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Consejo de Seguridad de la ONU se reúne de urgencia por el ataque de EEUU a Cuba",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEQ1UUg3dVZpeW5jRkdZQXJobktwdTQzTllnSV9DU2FMVHl3c2dCWjdPWUtQSk5OWnQ3VXlvTE9Zb3Y3Z2ZxZmI5NnM2Z0xtNWRWSU1aQUdiQ19iNi1uWmFHYXktMWpsOTh6LWNKc3FVYy1SeGljcWVCNE1jbXdsdGJiczkzUmZETEdUaFpLOFBEVGFEYVY4bDRKVWxycERYRk9TdXBDUldjRm41alJpaXdYZklGdw?oc=5",
       "medio": "El Caribe",
       "fecha": "2026-12-29T14:31:17.000Z",
+      "resumen": "",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mauricio Gaona sobre Cuba ante la ONU: “Un poder que reprime la libertad de millones es sencillamente una tiranía” | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVhxZ0Npa1hCWUpaMlpSSFd4VjlwUkdDa0g1LUNwVzE2VUNsSmtwUnVMR2dQdFJEZVZYNnowaTBlOTF3T0FMSjRWd0Nqdlhtek81SWlnNFdSbC1JSE9aUjhveUJyZDg2N2JwQjFnWDhEUGRSeVpUemhqSC1HMGZXWm4wX0lWdlAtVXZ1azZKNk5teVHSAZgBQVVfeXFMTndQUlRKUW0tR256ZjdlMTdRZ0NVaXN0QzMtc0dRS19qa3FMeEJ5TW5vOGdqQ0p2WDVHM0NYcnp1dTVhU3NmUzRFZTgzRzZfZzhydEZ4cFV2eEVGbDl1SXZqNVFxWnNqVWwzOVhMU0YteEF0Nlo5MFZxaHppbUYtX0FmUzJnbkt4WlVBN3NGd0d0cjUzZl84eFU?oc=5",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-29T14:10:48.000Z",
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, dirigió un mensaje al representante de Cuba, quien se encontraba a su lado, al calificar al régimen castrista de “infame” y señalarlo de atentar c ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.VM5bemhltc3eGvKegY-qhw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia y Cuba chocan en el Consejo de Seguridad de la ONU tras ataque militar de Estados Unidos",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMWVGMFdjT0ZQbTNGSHBzUHIyX0VkSWNuY2x2eFdib3BEVFlHb2Y0QkpKVFZ4RFVMb1ZxaWp4dkdJazJnLXdxLVlXYjFnZXpUSngxWmc0UU0wTk1neVpkUWUzQ2pXSm9ySmlWZVFzbVZzLUhYbUJuaktCWFV4UkhTRUE5cmJ1ai1zODl6bTR2dWo3dWJoYzhIRGhRcC1ROXBYeFplZkRVNmxhRXBuZ3Q0ZWpYY1VVSkZpNG5vMXZ4S3BWSEQ3UGpESWNzMHliZVZzZjhMQlltMG5rV2tuaGVfakxCX05tRnFreGVjOFJheGRhelUzUnRUMUZaa2lCQdIBiwJBVV95cUxQWjNhMlpXTlRBalZCNksyWmFpMDFNU2oyVkJtaE1qSHYwS0hLSy1BVDZXQ3pWVEwzREFqeElhcmtJN08yREpaRlBjT3FpQXZpU0o4WHBZZUhmYTVrMVctdkZ4cnBhd09ReFF6VlI5MnRYWHc1eEh5RlFwU2Jkd1pkX0hfVlgxb0dVbER3NGNUT3VDdFprcmNsb1Q1QUhEOTlhdmlGeGVETnZGdVpKemczNVAzWkh5M2o1aDF3UDcwdkpUMVUwRXNjZGg2dUtCeTc3QmpMdWNtWTY2cXFnN1pvckZWc3NSTVdSUlFlWFprZnMzUjlkbDEwcEJRQjdNWllyWWJZQ0ZaWm9tM0U?oc=5",
+      "medio": "Noticias Caracol",
+      "fecha": "2026-12-29T14:09:00.000Z",
+      "resumen": "Durante una sesión de emergencia tras el ataque militar de Estados Unidos en la isla, Mauricio Gaona y Ernesto Soberón protagonizaron un fuerte cruce diplomático. El representante colombiano defendió ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.ew03aHzD4GNP8jErf3AEPA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "EE. UU. agradece postura de Colombia en la ONU tras intervención contra Cuba: “Gracias por recordarnos con tanta contundencia”",
+      "url": "https://www.semana.com/mundo/articulo/ee-uu-agradece-postura-de-colombia-en-la-onu-tras-intervencion-contra-cuba-gracias-por-recordarnos-con-tanta-contundencia/202643/",
+      "medio": "Semana",
+      "fecha": "2026-12-29T14:03:00.000Z",
+      "resumen": "El representante colombiano Mauricio Gaona acusó a La Habana de apoyar a grupos armados y redes de narcotráfico.",
+      "imagen": "http://www.bing.com/th?id=ONUT.i-go_3YmkCqfOo7NtMbd3Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Cuba lanza duro mensaje a Colombia tras respaldar ataque de EE. UU. a la isla",
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/29/cuba-lanza-duro-mensaje-a-colombia-tras-respaldar-ataque-de-ee-uu-a-la-isla/",
+      "medio": "El Universal",
+      "fecha": "2026-12-29T14:00:00.000Z",
+      "resumen": "El representante cubano ante la ONU cuestionó la postura del Gobierno colombiano y lanzó fuertes críticas contra el mandatario y su embajador en ese organismo.",
+      "imagen": "http://www.bing.com/th?id=ONUT.TnS08WLsgaqo3L0OhsWntQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Colombia defendió en el Consejo de Seguridad de la ONU el ataque de EE. UU. a Cuba y choca con el embajador cubano",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTDlpb2I1aEJQNWUzYV9mTVpBLUZfZ1ZMRHRNczBLV09fQk51WFZGRGM3bGdpd1RheXNVeHN3c2hJeG5JT3MwTHlMQU44c0VxRnZ0ck1oODFkMlhHZmhDakFFdGs5NUFVNERIdHI1UGFWMUtMVnVRVEU0U3huUHRfbmdDdmFjZU9MUW1oUEJaakZGZkswRFpRQTk5S3pPOHNrcXpRckpnRGZQY1ltQTFIMjZVM3k?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-29T13:57:00.000Z",
+      "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, sostuvo este martes 29 de diciembre, en una sesión de emergencia del Consejo de ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.eGLM1zr_UkkAkKqOUJhaWg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "“Al basurero de la historia”: Cuba respondió a Colombia por su postura ante el ataque",
+      "url": "https://www.vanguardia.com/mundo/2026/12/29/al-basurero-de-la-historia-cuba-respondio-a-colombia-por-su-postura-ante-el-ataque/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-29T13:35:00.000Z",
+      "resumen": "Ernesto Soberón lanzó el pronunciamiento después de que el embajador colombiano defendiera la posición de Estados Unidos y señalara al Gobierno cubano por sus presuntos vínculos con grupos guerrillero ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.kP9hIp29TctAgIHjQ9h7tg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Mauricio Gaona, embajador de Colombia ante la ONU, lanzó duras críticas contra el régimen cubano: “El lugar de Cuba en la historia es el de la infamia”",
+      "url": "https://www.infobae.com/colombia/2026/12/29/mauricio-gaona-embajador-de-colombia-ante-la-onu-lanzo-duras-criticas-contra-el-regimen-cubano-el-lugar-de-cuba-en-la-historia-es-el-de-la-infamia/",
+      "medio": "Infobae",
+      "fecha": "2026-12-29T13:24:00.000Z",
+      "resumen": "La intervención del diplomático colombiano estuvo marcada por cuestionamientos a la situación de derechos humanos en la isla, la presunta protección de jefes del ELN y el papel de La Habana en el conf ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.Q8Ilt0gHIqKPpSkiAPoV0g&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Sin acuerdo en la ONU: Consejo de Seguridad aborda ataques de EUA a Cuba",
+      "url": "https://politico.mx/2026/12/29/sin-acuerdo-en-la-onu-consejo-de-seguridad-aborda-ataques-de-eua-a-cuba/",
+      "medio": "Político MX",
+      "fecha": "2026-12-29T13:18:00.000Z",
+      "resumen": "La sesión de emergencia del Consejo de Seguridad de la ONU sobre los ataques de EUA a Cuba cerró sin acuerdo ni votación. México y otros países del mundo fijaron su posición.",
+      "imagen": "http://www.bing.com/th?id=ONUT.y3Gbs8uwec1D555EiI-S0A&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Consejo de Seguridad de la ONU convoca sesión de urgencia tras ofensiva militar de Estados Unidos en Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWRYLVE2bmFCQl81Z2xnTnZERVpuanJMSlhBVFR2NDAyNUxpQkFSOElmWnA5RlZXRWo4ZkJGUjhMdk0xMWdwdHUycnBNa3E4eWRMTlZZNHc1OE1nZG9QWkhnQ1ZIRWxyWVBYdjMzMTNBeG44czBHVndIWWhRdGwyLUVzaDNER1hPcWtTcjRqcXhKNnE5RGg4QnhIYlZKdFNEQk5LMEFZNmNaQVFfZXdkSWNTRDQ1QlpnSFFaR09CNEhKRHRnUjZhTFNRenlDY3FfOHc?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-29T12:18:59.000Z",
       "resumen": "",
       "imagen": ""
     },
@@ -252,7 +484,7 @@
     },
     {
       "titulo": "Cuba en la ONU: dijo que el Gobierno de Colombia quedará en “el basurero de la historia”",
-      "url": "https://radiomitre.cienradios.com/internacionales/cuba-en-la-onu-dijo-que-el-gobierno-de-colombia-quedara-en-el-basurero-de-la-historia/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjJMX0JSX2M4T1RhMWVHUVg4TVZXel9LVFhXVDlQbHRXdF9ncmVFNi1ZVzliM2o1Z0ZFQXVoOXZDWnM2ZlJwN3Z2RDZoc1RDY1ppRnhqS1hSVGtzVm04LWFUNDVjUzFZN3ZHTEVNdV8tN1VVMlJrN3JKZEFzVVZDdFBoVmV0VUNHZUJiVkNNdlB0My1SMHRfSEs5WTh1eEVyemktNllwaVFCeUJYR0Q1RTVxMVhDclplZmJhNlNPSVFWNXNMSzJ3WGgwdklzazNPQmc?oc=5",
       "medio": "Radio Mitre",
       "fecha": "2026-12-29T10:38:00.000Z",
       "resumen": "El cruce ocurrió en el Consejo de Seguridad, reunido de urgencia en Nueva York tras el ataque de Estados Unidos contra instalaciones militares de la isla ...",
@@ -267,28 +499,28 @@
       "imagen": "http://www.bing.com/th?id=ONUT.loPOPKaRoSj95irw3Vj74w&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Análisis: ¿qué efectos tendrá la posición del embajador Gaona en el Consejo de Seguridad de la ONU?",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUHBwSmJGS0lwdm1ua3JvT1pzYzhSRnA2dlVoYlZZVE9IZVZwTWdiQjhCM05JLVBDN1pSc0xxRjk0enhaQmc4dnBleHk3eGREei1uNmNMd25LR1Ewc3p4SW01TzJuSE9jSU5pZTExTEY1cF9FcEJsVWMtT2RBSjJ2clJBWUtkMkpDdk11UWdod0RnSEJteGx3dGNiNzFwV1o3T2syZExkSURnZ1RITDJBenZ2RlY4S0I1RmllNGt5bWlRRWswa3ZacTkxVdIB3wFBVV95cUxQZElDMlgxMmIza2g0OXNiMEJ0VkZxZVVZSjFEWGE4NmFsdjdOcGx6WWFKVF9PbHBfVzlUNmR1TnRnc2dUNGlsbzZxMmgxUGw1VHM5TFNUWnViWjhKc3k0Zk1RTUFYMUxEMU5iS1Q0Z0V0SWI3RnFodF9NNmNaU2luamhwZS0wVE1fX19BdURVd3pobEg2V3p2dnZQYl9LbTZqcEl0N2Vqb1U0cXNPTl9BYkpRbUcwbnFtVmtnTTNSaWlRbElVSFI0aTNFb1Q1TzZTa1gzY00weDlRWGplN0pF?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-29T10:25:00.000Z",
+      "resumen": "Gaona criticó al gobierno cubano durante su intervención y el embajador de ese país le dio una dura respuesta.",
+      "imagen": "http://www.bing.com/th?id=ONUT.LyVboLpr6uZZloZva0Hnwg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "'La historia pondrá al actual Gobierno de Colombia en el basurero de la historia': representante de Cuba ante la ONU tras respaldo a ataque de EE. UU.",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUzY0RXRwRjItck5jeGpybXA3Z0hKX2pVV1dYNlJfb2kyZ2lEUGt4U1E1WFV5bDVXekFqWDRfSXdLcGQxeFgwNXE0Z1hUZWJ6UkYzNVdmRlpHSG1nM0cta0taRlhNZ0h4bTZpLW5ybUNaUlZtcEpTbmJVVE9kN2dsR2JncXpkeGlCbWdpWnFoTlhDQllkYllKSTUwa05zc2JYRS1uVlhOV2QwVHY5WGhOY1Zka19IVGVMZE51ZkttNUM4SEowVXdtNDRNZHVMWmQ0N0I1TFIzakxUY3pOYUItdHRsdDVORTJSLXNaY0lSdDRpcEVwY3dvTTFRZk81ajcwcFF5QUw0d0JLNHJTM0xiTFdhSXdRNGpHdDFhRjE5VnBRNmZP?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUzY0RXRwRjItck5jeGpybXA3Z0hKX2pVV1dYNlJfb2kyZ2lEUGt4U1E1WFV5bDVXekFqWDRfSXdLcGQxeFgwNXE0Z1hUZWJ6UkYzNVdmRlpHSG1nM0cta0taRlhNZ0h4bTZpLW5ybUNaUlZtcEpTbmJVVE9kN2dsR2JncXpkeGlCbWdpWnFoTlhDQllkYllKSTUwa05zc2JYRS1uVlhOV2QwVHY5WGhOY1Zka19IVGVMZE51ZkttNUM4SEowVXdtNDRNZHVMWmQ0N0I1TFIzakxUY3pOYUItdHRsdDVORTJSLXNaY0lSdDRpcEVwY3dvTTFRZk81ajcwcFF5QUw0d0JLNHJTM0xiTFdhSXdRNGpHdDFhRjE5VnBRNmZP0gGqAkFVX3lxTE5PckhRUXJkN1BJSExOd3l6S1pjWWlYMEhmbzBCR2VQbFlsNUhOX0puZ0cyMHZ6QUh4eTRmV0s1SENOc2laVHFrcGdQdmZJQVI5WnExZW4tcE1uLXY0YlF5RWF1aVZwYWdjX2k0NFdXa1BTWFNRZWRkYTh1bHhiMEhOcVZmMXVmcWxmWk5LMXM1NDJMeWQ3YmE3dEdkRlRaUHpWN0JGUFFqUDJsSTh1UmNxczhXR29qZC1mTkNqY3VxUWtydWtuUnhvbU1LZ3ItbEdqM09JOUdHLWh2MlhMRDBJM09KNWk4VWdYMVZ5dUwwVnlwb0ZsZnpsbmMtUG5TSGtPOXhLU0FnTmx5UlQtRU5qdzFPUzBzMUF5LWZKbklZZTlZSDFrSF8tR1E?oc=5",
       "medio": "El Tiempo",
       "fecha": "2026-12-29T10:11:14.000Z",
       "resumen": "El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, aseguró en el Consejo de Seguridad que el país es víctima del régimen cubano.",
-      "imagen": "http://www.bing.com/th?id=ONUT.XYdpp77KS6RP-iZHaKUkyg&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ORMS.d5ca267c7902fffdab5f28f7276bdcce&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia dice ante el Consejo de Seguridad de la ONU que es víctima del \"régimen cubano\"",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1ZM3A2RUczVVJEcWN6S2drS01tUDNmNFRIeWZXRmhHWHpuYzBMcmg4SGFlRE9fRmFJVlpjQ1dGTzJnMVpjb0l2UE4zQnVmZXZ1MDhSZ1RlanFCMnNPZFlrUnFnLWdMVVJwelVCUGF6bXZNY2puVGZfWkZfMDBZY0lwWW5LTUtuZ1R3T0FEa3EyTWlmMnRyckQzTjJFbHBNbFVtcnEwdmtWcEhJaDlnYjZJaDZxTXc?oc=5",
       "medio": "Zona Cero",
       "fecha": "2026-12-29T10:03:00.000Z",
-      "resumen": "Lo acusó de acoger y apoyar durante décadas a grupos guerrilleros.",
-      "imagen": "http://www.bing.com/th?id=ONUT.EKDPRUlrzcwUvjfuobYVvw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Cuba estalla contra Colombia en la ONU y lo manda al basurero de la historia por defender ataque de EE. UU.",
-      "url": "https://www.msn.com/es-co/noticias/mundo/cuba-estalla-contra-colombia-en-la-onu-y-lo-manda-al-basurero-de-la-historia-por-defender-ataque-de-ee-uu/ar-AA2kybvY",
-      "medio": "Semana on MSN",
-      "fecha": "2026-12-29T10:00:34.000Z",
-      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, cuestionó que se invoque el principio de soberanía para defender al Gobierno cubano y aseguró que también debe garantizarse el derecho a la libre ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.3Qgueknls4q7h7d_yLLuUg&pid=News&w=640&h=360&c=7"
+      "resumen": "Naciones Unidas/Bogotá, 29 dic (EFE).- El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, aseguró este martes ante el Consejo de Seguridad de la ONU que su país es víctima del \"régimen cub ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.9lAFGV1lkhJ4uep5ZVeyGQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "'Colombia ha sido una víctima directa del régimen de los Castro en Cuba': embajador Mauricio Gaona ante el Consejo de Seguridad de la ONU",
@@ -299,12 +531,12 @@
       "imagen": "http://www.bing.com/th?id=ONUT.SlvNKdloo4L_6WycSYxlbg&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Colombia dice ante el Consejo de Seguridad de ONU que es víctima del \"régimen cubano\"",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLU1kaVo2ZTNKOFE3QWVuLTJOUkZIUVdDX015MDg2cWF6ZWhleC02NUtEZmdJSnB2SEl3MU9JMXhrbnlkaU1QUXZ0V0tuSVYySHVqcGcyM05zeDJvbWd4SXNrMnRWNkVsQmFtb2p5eXBpV0FvNzg1SkJPN280VnlaR2ZKbHFkTGhMd0RWZVJZa3k4NE1qTHRlTmIzV25qT3d4ZzFhaTcwZ9IBrAFBVV95cUxOUDJPbE45Mi1kcVdBdzBESEtzYzdSYnZ5YjMzQ2Vkd3lZSzJ1bW1OOUphRHlneHJNc1JETG9IVFBFdVYyLUNsdmpVNDk4c1ZfazhoNU1PNFV6ZTFqbzJoU1hVdU1zX1FaeXE4bnduSU85VTRIM2E1cjBqcklGaDIzX0tQMWNKZmdMNlN3RDNhN3B3T2R2ZzNUaS0xSnliMmdPcG1WQkhLVjRuYUFR?oc=5",
-      "medio": "ABC",
+      "titulo": "Cuba estalla contra Colombia en la ONU y lo manda al basurero de la historia por defender ataque de EE. UU.",
+      "url": "https://www.msn.com/es-co/noticias/mundo/cuba-estalla-contra-colombia-en-la-onu-y-lo-manda-al-basurero-de-la-historia-por-defender-ataque-de-ee-uu/ar-AA2kybvY",
+      "medio": "Semana on MSN",
       "fecha": "2026-12-29T10:00:00.000Z",
-      "resumen": "Naciones Unidas/Bogotá, 29 dic (EFE).- El embajador de Colombia ante Naciones Unidas, Mauricio Gaona, aseguró este martes ante el Consejo de Seguridad de la ONU que su país es víctima del \"régimen cub ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.0-BzhithrkeKyzwEEzv6HA&pid=News&w=640&h=360&c=7"
+      "resumen": "El embajador de Colombia ante la ONU, Mauricio Gaona, cuestionó que se invoque el principio de soberanía para defender al Gobierno cubano y aseguró que también debe garantizarse el derecho a la libre ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.3Qgueknls4q7h7d_yLLuUg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Colombia acusa a Cuba de respaldar a las Farc y al ELN ante la ONU",
@@ -324,11 +556,27 @@
     },
     {
       "titulo": "Consejo de Seguridad de la ONU, reunión de emergencia por Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWlp0RF9vOTkwMnN0azhQUDhEOHhjdXJqaVYyQ01qZHVzLVFlY3lrV3RyOEFVRFV1bUREZmczejJadXdjajFjLWxTcmJIc2pRSFl6bGxyUnowRW1GZThlUnFqTUVNSHdmQXNnUllQRHFqTGFkNFNMR3ZxdlNiQUVFZ25rdGVhN21PcDl2ckFXT0h4RWMzc1o5RVAycXFQbzBpZmRrOU1WSl9SVU1tNXk4RFltSGhlN0l1V3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHlEQk8zVUdFdWNWdzBKVVdDM0ZLd0hWblRUeEJTYUUyY1c2eWZHMm1rQnFNQ0VON2dyanJ4ejJqQWtNazNKV1BHdVBKWnEzYUFSOFViaXM5UFVFSDFHbVhDSk9ZLTBBeHEwejcyTE5JNXFyN1FyeHZhZzAyUHZNdWhwVjJmY2JLRUoxVFdZVmlENVp1YlVsWEFOMVpHTjctdjJwRWNnLTNmSjVtSFpIcWNvY1lYc1dVYmJ3?oc=5",
       "medio": "Periódico 26",
       "fecha": "2026-12-29T08:25:08.000Z",
       "resumen": "",
       "imagen": ""
+    },
+    {
+      "titulo": "Colombia no condenó en la ONU el ataque a Cuba: \"Pronto, Cuba será libre\"",
+      "url": "https://www.cablenoticias.com/noticias/gaona-onu-cuba-colombia-ataque-estados-unidos",
+      "medio": "cablenoticias",
+      "fecha": "2026-12-29T08:12:00.000Z",
+      "resumen": "Mauricio Gaona pidió diálogo en el Consejo de Seguridad, pero no condenó el ataque de Estados Unidos. Cuba le respondió dos veces al embajador.",
+      "imagen": "http://www.bing.com/th?id=ONUT.ecnIG7u3NoVrAs23Rsbmaw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Embajador colombiano desafió al régimen cubano en plena sesión del Consejo de Seguridad de la ONU: ...",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWV92WHc1NThVV0RkcVBTRFViQm9BNVhvSHhYREkzbldGYVY5TDFrZUdPcnpxZS01UVJScWRZbnpGOEtfWFYxVnFMQkhyTkluTzU3UGFTTzN4a01BV2RFVmVldFNxSWhKZkZZb3JGMVZ3cGtySEc2bmpEOTlfZ2x4X1BrS2lreXRiMmhDWFBSZncydlM4aWNlRUZIT2kxUFh5X1RYQkg5ZWRYQnF0cWs0dnFueHg1Y1V3VklHNG5WMWhtYXVL0gHEAUFVX3lxTFBZX3ZYdzU1OFVXRGRxUFNEVWJCb0E1WG9IeFhESTNuV0ZhVjlMMWtlR09yenFlLTVRUlJxZFluekY4S19YVjFWcUxCSHJOSW5PNTdQYVNPM3hrTUFXZEVWZWV0U3FJaEpmRllvckYxVndwa3JIRzZuakQ5OV9nbHhfUGtLaWt5dGIyaENYUFJmdzJ2UzhpY2VFRkhPaTFQWHlfVFhCSDllZFhCcXRxazR2cW54eDVjVXdWSUc0blYxaG1hdUs?oc=5",
+      "medio": "CiberCuba",
+      "fecha": "2026-12-29T07:31:00.000Z",
+      "resumen": "Mauricio Gaona acusó al régimen cubano de respaldar a guerrillas colombianas y defendió la libertad del pueblo cubano tras un tenso enfrentamiento con Ernesto Soberón ante Naciones Unidas.",
+      "imagen": "http://www.bing.com/th?id=ONUT.746MeoRmaLJxrtaY5U_y-Q&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
@@ -347,6 +595,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT.lAd7xoLTff38h9WyH_ReZA&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Consejo de Seguridad de la ONU se divide ante ataque de EE.UU. a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFNISGhILS1lcl8wbF96eFdSVGR2VmZwbS1DM3dEa3hVUThkUmd0cE5GMC1DV0Q5NEJaVTVKVzFHZ29MS1Jienh1b0hJZFZwdUhKME1wVHFBX2lna3JWbGx4UWtSNE1OVWpuejJVVjg4X0FyZ1RORjkxZ0dFTUFxc29yamFWbENiUDZUMWFVTUxOZ0hkUDV0T1JqV1E5UFBpbDVoRNIBuAFBVV95cUxOcno3TXlqMHluLXZvRXdMZll5YTlYZm9BaTBIR1UzckRmVlVzWXFHWEtjQmQ5ZWlBM2tkSm1qNmIybWxYM3NIZF9YQmRINkk5UFpaSU85Z2x6SUlTNzNwem9KV0ZSUnhNX3JVbElwTFpUQ19FNm1ESnY3Y0FQcTNvRnEtdEZpclJvaHloaldjNTAxQ3NwdWw1T1EyWFdmNW1sMnY5UkZqWHNiZ3pqS0QtOFZNaUJlaGtn?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-29T06:40:00.000Z",
+      "resumen": "Durante la sesión que se extendió por poco más de tres horas, los representantes diplomáticos no lograron un consenso sobre si el ataque fue legal o no.",
+      "imagen": "http://www.bing.com/th?id=ONUT.T2mt-fBfg9m-dwc2GJvmBA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Consejo de Seguridad de la ONU abordó ataque de Estados Unidos a Cuba: ¡Colombia respaldó bombardeo!",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazNSRzRfeGdGTGNKWnpHeTZSVEI3OFktaFFNaWlFRHZFQklwcVQtcEl4QzNNRnlaRDU4aGU3Z3dDQmtyS0dLeEdyNzlwNDdkbjMxcy12LU1KbWo0SDdhMlpkQldmTU14RDcxLW9KRXk5VVRqRnRzaUtDNkNwbHJWVm1ZUzBRckNTSnBrUHBXWXltUTZINlJqZE9lR1Z0T0xuX3pha1VKN3NKMS1vb012dFBTNzhJdHdrdlg2SGh3?oc=5",
       "medio": "impactonews.co",
@@ -363,6 +619,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT._zvz_Wwj-WWLzRFeE3fACQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Colombia dice ante el Consejo de Seguridad de ONU que es víctima del \"régimen cubano\"",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLU1kaVo2ZTNKOFE3QWVuLTJOUkZIUVdDX015MDg2cWF6ZWhleC02NUtEZmdJSnB2SEl3MU9JMXhrbnlkaU1QUXZ0V0tuSVYySHVqcGcyM05zeDJvbWd4SXNrMnRWNkVsQmFtb2p5eXBpV0FvNzg1SkJPN280VnlaR2ZKbHFkTGhMd0RWZVJZa3k4NE1qTHRlTmIzV25qT3d4ZzFhaTcwZ9IBrAFBVV95cUxOUDJPbE45Mi1kcVdBdzBESEtzYzdSYnZ5YjMzQ2Vkd3lZSzJ1bW1OOUphRHlneHJNc1JETG9IVFBFdVYyLUNsdmpVNDk4c1ZfazhoNU1PNFV6ZTFqbzJoU1hVdU1zX1FaeXE4bnduSU85VTRIM2E1cjBqcklGaDIzX0tQMWNKZmdMNlN3RDNhN3B3T2R2ZzNUaS0xSnliMmdPcG1WQkhLVjRuYUFR?oc=5",
+      "medio": "ABC",
+      "fecha": "2026-12-29T05:21:00.000Z",
+      "resumen": "Durante su intervención, el embajador de Colombia ante las Naciones Unidas afirmó que “un poder que reprime la libertad de millones es sencillamente una tiranía” ...",
+      "imagen": "http://www.bing.com/th?id=ONUT.VEm_5VDvf_5HQBWD-tB5XA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Colombia cuestiona en la ONU la soberanía que invoca el régimen cubano",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVdYc3BBZVItNkpuT2hFVVZBU1Z3SVZhRjl5ZUZIS1BNc2sxQ2FLWjJsYWZNRExBQVpnY3J0OVlHR3dEZllwSWFwWUdzWkZXZEcwdUpZSDQwb2VPVTJua0Z2VzE3aFg4OEdTcnRocjZmcHRfdllnWXJfeVNxYXlPUUFiMjhJY29kb2ViR2ozYUdaVWQ3YXh1OFQxSXhlTzBZSlFhZHAzVElGTGNuM3AyRzlR?oc=5",
       "medio": "Agencia de Periodismo Investigativo",
@@ -371,276 +635,12 @@
       "imagen": ""
     },
     {
-      "titulo": "El Consejo de Seguridad de la ONU se reúne de urgencia por el ataque a Cuba",
-      "url": "https://www.msn.com/es-es/noticias/other/el-consejo-de-seguridad-de-la-onu-se-re%C3%BAne-de-urgencia-por-el-ataque-a-cuba/ar-AA2kxhTD",
-      "medio": "MONCLOA.COM on MSN",
-      "fecha": "2026-12-29T03:00:02.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU se reunirá este martes a las 10.00 horas (16.00, hora peninsular española) para tratar en sesión de emergencia el bombardeo de la pasada noche de aviones de combate e ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.gzJc14FyCZb7zCAmKX1Mug&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU tendrá reunión de urgencia sobre contra ataque Cuba este martes",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQVdfazI1QWhTdDR1bGlKZk1lMklteldjeUEtYnl5MS13NkJUYmlEc0swQmo0dE9HVVFuQWd5c2ZxUjNSeVlNaGhuenhtNFJ4SC1lVW9ybmVaWmtBV21aMVFGUDVqWTh0WlVhSHRZZE1CWHZ2UklzMHFBWGtlYU1LWGdkbVYzSHR5anpUckNMamlBbDM4VTRuZ2dWbVhZMng2MG01bDJLT05XN0YtNE1FekJCRzhwVldHc2g4WXdCSmhRUlFndV9jYU1CRXhXcHUtLVFDREVOMUhVSWRKMjl4MkdDbzF5MndpajRId05B?oc=5",
-      "medio": "Chimbote en Línea",
-      "fecha": "2026-12-29T02:08:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "La ONU reaccionó al ataque a Cuba con una reunión del Consejo de Seguridad",
-      "url": "https://www.elsol.com.ar/el-mundo/la-onu-reacciono-al-ataque-a-cuba-con-una-reunion-del-consejo-de-seguridad/",
-      "medio": "El Sol",
-      "fecha": "2026-12-28T23:37:00.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU celebrará este martes una reunión de urgencia en Nueva York para analizar el ataque militar de Estados Unidos contra objetivos en La Habana, una respuesta ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.yMeH2F9UDMZYHKEKCytWDg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU celebrará este martes una sesión sobre ataques de EE. UU. a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMnFic0o5Qll1bnkxLXljVVBYa05iSm02c25uRDVIMkNMcDlpaWNmNi1qWEtVR3A3TEZxWDRjbU5qZzlHVC1uM2h6Vk8zSFpaTlkzUUk1blpZenZYZkc5UHMxRkhJMXdpaDJ0VlpTZGpmeDJpQ2ExczBZUkZHejJXOXpQVmdBVzNzamc0cm1ZSG0tdkNHUTUyYUFhVl8zaVl0clVmUlFBaVdGQnBFNlFFQk41TGJWRHhkX09ZSmtYZDdySmNHWkwwSlRJY01kSlFEZWfSAewBQVVfeXFMTWRqMFR5NXl4MkpGOFIxX01WOHZUVGp3RkowbUowdXJGazdHc1ZVYWFWdkhqTURmclJVV3lpOXp4SGVEZFlDOWptZzRPUTk5VjlzMjE5MjdNaE1hcmphSy1BaGRpV3VzTDM0VnYtd21IUTNlRUxKd2ltOGk3MVU1WTNqeXplWWgtYU9ZMXVyT2ZBaGIteEl2ekNBc09lMWZtdkhRM0tJdFlmLUJvajJVTDE1Q0NqU3N3Zlk0UDEwRGY1djVwZVg4VDR4RC1kZHlJZEh5aV9NSkdHclYzbE11UGk3ZzQ0U1dvX0szanc?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-28T23:14:57.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "ONU y comunidad internacional condenan agresión de Washington a La Habana",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGRqREZ6NnQza0NUNEwzUk5IVEZ5czNHTlhEYlVGMGQyT29MOHhkS3VmeHZ1dmpnTkpuZGUzZkZrOXBqcDdYOGZPcHFWYTk0WDJISERQT0tya05MTm5iVmdqZnNmNUJ1NWhOd2Z5QjU1WnpTdzFnZXV0T3VFOEF1RmVIaHpMYktkZ1FRN3FjMTdYOFlkclEyZHVJaXBaTEY5N28zMWxHeFkzZzl2RXBDVEFTTFJWMXpFMG43eHh3?oc=5",
-      "medio": "La Crónica de Hoy",
-      "fecha": "2026-12-28T22:57:13.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU se reunirá de emergencia el martes por ataques de EE. UU. a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTnFjOVgzQXV5ZFZyVVVwdkhsTVlpcjY4SnRSNHF3cDlubnh2SXdlUG9VNHp1MElTZUtNcGJxWWN3NXAyS3M4QUt0V0RtbXRCUnpmOWlCbDgzaTZwQ01sSlkwWkU5OWQtNWNHN0ZVWEUzRjhUSFRBWVI1YnR3UlB6SXBYVXc3SnJNTE02Vjk0STB4VWdTV3dpVjM2ZmE3NlVsVzFkUTNSbnJOdTRtbmpVa2NtclN5UjQxUjRSbGkwWmRoOXdLMmJXc0Ryck11cTc3cGRGSTN0RWY0T3lJaHh6VDdn?oc=5",
-      "medio": "hoy diario del magdalena",
-      "fecha": "2026-12-28T22:28:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "China, Rusia y otras naciones solicitan reunión de emergencia al Consejo de Seguridad de la ONU por el bombard",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOWphTHdIcUhuWU52VkswLTN2empWeU5IVUxtMVJlUS04WndFNmdDR3diLUJMNGtscnBOWmozN1R6TE0zbVdTeE1XTlhFUXFRTjZuWnlnVTEwZXNsYUMwS09lbmExOUp0RVRzbGxiXzJXQk9teXRCc21EazYxMERDekF1aG9IcU1PdGQyX3d2QnYtUk0tR0RrOHZQMUdtc0FWRmNnZUtURlFhZ1ROU1RDckNza0FTX1d2eWRJQmk0TmtTcDFuRU9CV1lJQklTRWtnMkZJSl9YamdYTzNZUUlkeDhTaWczYXktcHREak9jYjNmcnVY0gHuAUFVX3lxTFBydmU5QUVpOFg2bU1WOWo4V2g4QUt2bkdiMWNYb2xLS2I5RXFfTm5SUGdGS3NFZ3J3YjFkTlY1c29GYjFkc2d3MmpXMnNCbENSTldqV3VETWdTSnJoVmZUSHNEZ09wYUI1TDlpZFZGUDFVd1FHZm8zSE9XX3YtTUNoZE9ZWGU4NVhfVkpHcVhIa0tqeEZfN0xqYTVnM25qRFZJSW96Y0VsMUNad0RnVVVteFJaYTJLdzlja2NrRkdsdzdLdUwyLUNZUUllR0JmU0tzNXVBanc5N3NieG1rRmsxNjN6MTFnbGtmZzN5QlE?oc=5",
-      "medio": "Diario Crónica, Comodoro",
-      "fecha": "2026-12-28T22:25:27.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Rusia y China piden una reunión de emergencia del Consejo de Seguridad por el ataque a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekU0dW4zRWozS2FWczI5N25MOTVSYUdOV0JGNFh3RFU1OGozR3B5TUp5Y29ZQjVWc3Fpb1hOdzdPdk95R21sVGVEQlpzaDNYWGt6UjdkaXdIbEZCNGlwQmRMWXJNV0JPekJfaGVyYzV1ZDZ0UmkzNEJwUnc3WlNzWF9VcHRYUjJXY1lxYUZEYVNwSGh3WTgtZ3RlZHJYRnFSdC03VHpQc2hWQmJnc2NPa2NheEs5N2ZKcVoyZDBfRklLcG8?oc=5",
-      "medio": "Minuto30",
-      "fecha": "2026-12-28T22:06:37.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Por pedido de China, Rusia y más países habrá reunión de emergencia del Consejo de Seguridad de la ONU por el",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGFoay13aDgyU1FKVGI4cVE3RGQzeDRoT1pOMm1qSlBsRzJqSlF2Yll2SlZzbnk5OHF2RHFSWndNcEFJVXN4YXhlRm9GRGtaem14NXZFX08xQUxCT0JnTkg3VjVEZkppM1dxTVMzR1FxM05SSmw0YlRmVUR5Nl9IY05QRXRXU0xSV2NFdHhFa1MyNE1RVWJ0Z1Jnb0pnNFNnTkZyc0xmVHZhcXplM0RGTldJTVNoTkYzeTRPamNwWnRrZW9FZlpsS1ROSWZHS2lLY0dXT0ZVNmRMNkpjMmtLTXVRVmtwT1R4QUswatIB8gFBVV95cUxNamlmOXd4bm10SlYwZkFHOHpzSXRSclB3Uk9DV3pRRG5CWVZyUVhjMWt5aEh5dWdQYUtkRFRkcklaQlF3ZzdxUlhlc2VnYnlZUE1PeDNlcFY2RkFYSEJkUWl6c3ZsVWxBaElDdXVWOTVMUWJXRGtUcUtVX2llVG1ISkE3WGM5UWg0QUFmUTZTdjF4WFBmMkRaZTM2M01hYmZOOTJ4RXBNcC1WeWRObVlXUEt4SmpSOWhHN200WFlhTVhJQTdEMW52VzNzRnpCYm8tUkxoYTY3NlE4allFamVDRmVBYjZ0NDl5U016Tk8yYm13dw?oc=5",
-      "medio": "Crónica",
-      "fecha": "2026-12-28T21:39:07.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Lula denuncia ante el Consejo de Seguridad de la ONU la agresión de EE.UU. a Cuba; exige acciones para combatir el «unilateralismo»",
-      "url": "https://www.radiosantafe.com/2026/12/29/lula-denuncia-ante-el-consejo-de-seguridad-de-la-onu-la-agresion-de-ee-uu-a-cuba-exige-acciones-para-combatir-el-unilateralismo/",
-      "medio": "Radio Santa Fe",
-      "fecha": "2026-12-28T21:16:00.000Z",
-      "resumen": "–El presidente brasileño, Luiz Inácio Lula da Silva, publicó este 28 de diciembre una carta abierta dirigida al Consejo de Seguridad Organización de las Naciones Unidas, en la cual denuncia la ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "Rusia y China piden reunión urgente del Consejo de Seguridad de la ONU tras bombardeo de EE. UU. a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnbW5rdjdxWHdLNDVyVVBjOXNEWS05M0dQVVNrSERqdW5LOXpZUWlzWVUzZmJneWtVVmtn?oc=5",
-      "medio": "Howl.Link",
-      "fecha": "2026-12-28T21:15:47.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "China, Rusia y más países piden reunión de emergencia del Consejo de Seguridad de la ONU por el ataque a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXVVTjZGTkxLZTB0bUxhbVdXYUtvSmJob3p4NV8zOHNVeDRDN0lUaGU1WjAxcjg3NEc1RXQtSHZEQTNWVm1QalhIN0FJdzlOYkR5LUJaMldhNU1nSmlpOUtXejFIRFRfY094bnJpZDN5MUZFN1hFWWF1dkREbnREQ253Sm9ib1JINVJrSjJ0ZG42R0kzdXVkcGlBTlJ0MS1SaHdBTWw3d1pnUXVmT0tWaFpUV18wTmM1a2d2T25aRDRnLUZvMC1WbFBWUV9rV1ZuRm91OG9OR1ViZ9IB3wFBVV95cUxQVTNTUjJQY3o3bXd2cW1sTG1BQUxBcm11LTd6WWx3NDN5SzlVRUxrWmV4VDdIVWhVbjJrR0dBWG9ZTlpsdTNwVFEyU2traW1tT01SNlBCOTcxUDNWUEFlWEJseTB1UUtncHlRSE1pMHk4a0xyR0p5eGQxM19Eb2hRVF9GUWdNWDd6TEdKVWl1dkhoY2VhX2ZoS2V6Z2xFMGhpaU9KYXNWaGhpSWtfQ2pJMUhNRGpMWVFCVjJPb2xDRTVuOEJUWG5LMkdPTDVsVU5Ta3hRU2pkb3BXd2R5d1Zj?oc=5",
-      "medio": "Crónica",
-      "fecha": "2026-12-28T20:13:51.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "América Latina se divide en la ONU ante ataque de EE. UU. contra Cuba",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/29/america-latina-dividido-ante-ataque-de-ee-uu-contra-cuba/3761446",
-      "medio": "Diario Libre",
-      "fecha": "2026-12-28T19:39:00.000Z",
-      "resumen": "México, Brasil y Panamá piden frenar la escalada militar y promover el diálogoArgentina y Colombia respaldan la cooperación con Washington y cuestionan al Gobierno cubano ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.4P1-_aCravrYSPrS4Fo_XA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Tras ataque a Cuba, Rusia y China piden reunión de emergencia del Consejo de Seguridad de la ONU",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZnZEZjZqNmhiOURPUVJ4dlhOd0VPY0htQURsWThyNVQyRUp3ekFGemZaOGZ4a0tCUERRVmloRFI4UmVJR0NMdnlrTXJ0MlVIZkh6bE9HZWJESlJ5bjg0cTU2QjMycDU2cDZNWll2eXlJSjJGaTBPTUdfMzVzd3RpdGNWeXdvTGhwNms2YmhGUnVFdGtaOEd4aEdJVmFvY2U3MnZnUFExQlVNR3IzLVpOWTBIbHVQWkFRZFNYb0g4T3JLaGplQWVTYkJR?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-28T19:33:42.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cuba solicita una reunión de emergencia del Consejo de Seguridad de la ONU tras ataques",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaXBMQVZYZEJ0OU05Mk1tSTJYcnpJU3pSaHBiX2xFN2dOMlRjenZVRG53NjJyZkZZeGhPSWtYZ2FCX3JsUkVTWk5jU2NrNzIwSXZoYWp3eHFNcmRXZWJFOWpWQkd2YTdNclJHUEtPNjJBN1VyMlBzUTdIYWRQZ29MNlVQUTRfSGdlNVFTQmUzcjBqWWRNZm9DYTVva3hXdmR1OENRMlhWYTItYm5UOE9SZGwyeDdyMlBHY2xvcWFuVkJfMkF6VGVKdmJ4TVjSAcwBQVVfeXFMT2xtaFEzY3ltM1Jqak1uak51MXhuNVFWUXozSFRXeE8xN1JFUDBDblR1SEpLS2Q4RERMalZkeGdMY29PTVU3Q2M0QTFTMDVINm1HaGV3dW9ueFRiM28ycThiYk41ZVpJYzNlYnJVWnlNZzNQc2dSRC16cFV3ZFZSX0lEc19KS0ttMllEeklrS0tqTzREQ1EtemwxNnczT2liVVBEQndreXJYSjcyNERtdmMtV0ZrT3BCTjE5cEJFcHZScTVyemRZWVZJNU5r?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-12-28T19:17:39.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Rusia y China solicitan una reunión de emergencia del Consejo de Seguridad por los ataques de EEUU contra Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMFcxMmpBZG1BY2lwNDlYem1XTkpiRlRhbEdSREVpTHIxaG0xaU5BUVlCaEEzVjRCV05FNHhGbTNkdm92SmxMWVd4VmFiVzZQakt1NmdXeFV4NC16LXdFTHJuUzVicDExU0o1dFBMbVBuNnNXSGNya0k5SUlVOEZPU1Y1ZnBmQ1ExMFlJcTF3bEFnVG5JTDFSWXBoV2hfa2p1N1NnX2lvR3JmR1owTHZNQlFHdS0wdW56bnVURXRvbW5JUkNrQkdsMW0ydllkMDZ3c21GYlE1VFRXZ1FSYWtIcFFkMVkzcTBKNVp5a0gydTBqdFBDa0HSAZACQVVfeXFMUEdfaVpHS3ZGQjEtZ1d0YlJfeEc2SUZtQ3A1VzU3WFlFRG81Vlp1bHJhY1RDakxXVkYwaDhPdzd3TjZLVTcyNWpmSnJSNll3YVJLRnlmenBwdjl3bnJlb2djeV9RN3ZndFR5NW83V0VBWUFOUGJndjl4VktCX1Z6V25wVHdWbEtGSzlXYVZ5T1pucmNSUGx1VXdMWWVIS25BSjVWT2hoLWxJZ3VGRE10cm9ZVUVaTlB6bF9QTENONmtidlVmNXM2VTVjN2VXTkUwZFhTT1B5YTBIUU56NWduekg1TVdRQ2VSVmk0OV9JSUVtYkFPU0E2LWRXUGRzUVk2NW5GSHgtTVlmaGtaemRDd2M?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-28T18:30:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU se reunirá de emergencia este martes por el ataque de Estados Unidos a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUJ1c3FvSDJZZHBkbWg0bzBMZzcyYTZLRmlFSUJEYk9sZ1ItdnNCd3pXRUwxU3hoeThLVUVheGoweHdVam1MYTZDLVVRQlFPSXBDclloMzI5YVlaalM3WlpGZnpDSEtDVkJ1UlR5T2tOUDN6azJJV002X2hGVjZKeldXa1JxcHo3U29mY0I4a1QydzBkNTVpZHdYbVVQbWF0TlRfZVJrZW5FOVU3UFowdF96YlNrT2JnaTA1dE1KV2lJMnFR?oc=5",
-      "medio": "LA RAZÓN.CO",
-      "fecha": "2026-12-28T16:17:00.000Z",
-      "resumen": "Ernesto Soberón, embajador cubano ante Naciones Unidas, informó que su país pidió esa cita y otra de la Asamblea General.",
-      "imagen": "http://www.bing.com/th?id=ONUT.WKhRDRbQQfRfZ4jNLRkywQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad de la ONU se reúne este martes de urgencia por Cuba",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGhOMjZBNTJ0WU1qYUhtUmd2YVRwNkczSVB2TFRyUnptNFEwUXRibk1xX1Z5aTV6RE1uc01Eek5TM2dsb2NiOVY4V1QtMTB1RnMxbDRtTjFpTDBYeDNRZEU3eExKeUdjRzM4V2Y2X1ZuRjNUeHFfbnRRbGlYUFduazI1OVhjaExxQjNOeGZVbGJVS255aWJHMmg4NTlaYUZNWDZ5amQ4ekRvaVprNmc?oc=5",
-      "medio": "Minuto30",
-      "fecha": "2026-12-28T15:59:00.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU se reúne este martes de emergencia por los ataques de Estados Unidos contra Cuba, a pedido de Cuba, Rusia y China.",
-      "imagen": "http://www.bing.com/th?id=ONUT.6NfGF65W-tB21IhH46U4Xw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Colombia cuestiona ante la ONU legitimidad soberana del régimen cubano",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1poWEtxYjBONjRJd3F3aWVyQklEV2Mzd2dGNnJVNkhNZzdsVUU5QzNyOXJZT1lTai15MUVpY3BtUTJsQXI4Nnc2OG5iQ2ttbTJLWk51MW56ODE5QXRmVzFmcW9BU0U1RE9WeFdhOUNYVEVVaW1pbHFhdG9GMWd0T3hwS0RHTGlFNWFzTkJ5d2syVVlPc0w5VmlsOXhGZWRJck56SlBNTlROaFk2SVN5Qg?oc=5",
-      "medio": "El Nuevo Siglo",
-      "fecha": "2026-12-28T15:59:00.000Z",
-      "resumen": "Colombia intervino ante el Consejo de Seguridad de la ONU para señalar que la soberanía no puede encubrir violaciones de derechos humanos en Cuba, recordando el apoyo del régimen al M-19 y las Farc.",
-      "imagen": "http://www.bing.com/th?id=ONUT.k_r-EVAcYeNMXfsK3Lpv-A&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Lula consideró “inaceptables” los ataques contra Cuba y apoyó una convocatoria de emergencia al Consejo de Seguridad de la ONU",
-      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/lula-considero-inaceptables-los-ataques-contra-cuba-y-apoyo-una-convocatoria-de-emergencia-al-consejo-de-seguridad-de-la-onu/",
-      "medio": "la diaria",
-      "fecha": "2026-12-28T14:21:00.000Z",
-      "resumen": "El presidente de Brasil consideró que “la verdadera amenaza para la paz y la seguridad” internacional es el unilateralismo y repudió la ofensiva de Estados Unidos, que recibió amplio rechazo internaci ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.T0e4DdMj7ZafRQn7YDmA9w&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EEUU a Cuba",
-      "url": "https://www.msn.com/es-mx/noticias/other/consejo-de-seguridad-de-onu-celebrar%C3%A1-este-martes-una-sesi%C3%B3n-sobre-ataques-de-eeuu-a-cuba/ar-AA2kuFPp",
-      "medio": "Aristegui Noticias on MSN",
-      "fecha": "2026-12-28T14:02:26.000Z",
-      "resumen": "China y Rusia, miembros permanentes del Consejo de Seguridad, solicitaron también la reunión en relación \"con el uso ilegal de la fuerza por parte de EE.UU. contra Cuba\", indicó la Misión de Rusia ant ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.Nyx2DtQ6rKgCexby76qLbA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad se reúne este martes tras bombardeo de EE.UU. sobre Cuba",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXl0QnF3eHlFYUlGNXpVRW9MM3JqdWdrempWQUx1M2dsbnRObWVUYUYxdXZlRG8tenV3b2d3WEN2OUhiZzlnU0Nwbk5scjl6YkdTdlltVnJnQVMwamxqbUhtNjczUWxTOS1RYThnSkU0Q1BOd0N1WW14cTZTQWZiS0JEWHk5dG1ORkcyOXdXOVBIal8wWnI3bVpiVDYtbUhGWDZLYg?oc=5",
-      "medio": "La Opinión Cúcuta",
-      "fecha": "2026-12-28T12:51:00.000Z",
-      "resumen": "El Consejo de Seguridad de la ONU se reunirá este martes a las 10.00 horas (10:00 a. m. hora de Colombia) para tratar en sesión de emergencia el bombardeo de la pasada noche de aviones de combate esta ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.Y6Fi2ScgeCJEH1HBBOjTNw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Consejo de Seguridad de la ONU se reunirá de emergencia tras ataque de Estados Unidos a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGdYTnI3cVR5RHg4QlFBN1pmc3Nxb01nWjg2Q1lyaUo0ZWkybVJYU3NfTk02TVBvdjFBY2dvRmVfZG1kZkdBV1R0S2FzVTdFYllUOFBFX01STm5DTDhzXzR1SzFYcHpUMUFJWV95c0sxc3lGN1VsS0lCZkd1d0pYSDk5QmV4OGJCREhFakdZdnlrRDc2X05Oc0J3Mmc3WEdFM0YxQ0NhclNXZVB1TW9RZ2xQS3pkQUpMdzdMcjFDSGV0NDRFem85OHFLR2VveDZXakV6bTRwc1NaY2Z0?oc=5",
-      "medio": "Emisoras Unidas",
-      "fecha": "2026-12-28T11:57:00.000Z",
-      "resumen": "El último mes de 2026 albergará una reunión de emergencia del Consejo de Seguridad de la ONU tras la agresión contra Cuba.",
-      "imagen": "http://www.bing.com/th?id=ONUT.TiNZGo5G9LRUHgPYCEf3ZA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Latinoamérica condena ataque de Estados Unidos a Cuba: México ofrece diálogo y Brasil cuestiona a la ONU",
-      "url": "https://www.cnnchile.com/mundo/latinoamerica-condena-ataque-de-estados-unidos-a-cuba-mexico-ofrece-dialogo-y-brasil-cuestiona-a-la-onu/",
-      "medio": "CNN Chile",
-      "fecha": "2026-12-28T11:48:00.000Z",
-      "resumen": "Los gobiernos de la región manifestaron distintas posturas frente a la ofensiva estadounidense. Mientras México se ofreció como mediador y Brasil anunció una carta al Consejo de Seguridad, Argentina y ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.CIRCFnuxWfEdNsB5KWUU8w&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Cuba solicita reunión de emergencia del Consejo de Seguridad de la ONU tras ataques",
-      "url": "https://www.msn.com/es-co/noticias/otras/cuba-solicita-reuni%C3%B3n-de-emergencia-del-consejo-de-seguridad-de-la-onu-tras-ataques/ar-AA2kugub",
-      "medio": "Diario La República on MSN",
-      "fecha": "2026-12-28T11:17:39.000Z",
-      "resumen": "Guzmán, que condenó el ataque y afirmó que Cuba no tenía planes de atacar a Estados Unidos, hizo estas declaraciones en la sede de la ONU ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.dIm-plNbVeptqAheHq50PQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Lula da Silva prepara carta al Consejo de Seguridad de la ONU tras ataque de EU contra Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXo3bnRaUGpOODJpa0NzWllGQ0Z6b1RXeGowNUNLZUZ0ejlLbThJOXR2V2lfVmw3djBnbzAxT3Z6RTNiVkVheFpIWEdOMVFJUjAzd2JTdkVLSGtkUm13M3JSMDZxVWJSaFlEdXdHUDJnZE5VN3pDSWVxckRwOEljaC1sUFE4VzZuczk4eXZyVFljV3picUVMUGxsbDNuNm1yT2ZSZm5yNEJEblVUOWpBVGhWQ0NtTUEwb3fSAb8BQVVfeXFMTkpWeEh5WU9GTmNTWEVaLTFJX09PV3BoQ3ROSGY0WjJWc2NuX1ZGZGo1U1dCLWEyR241SlBtcDduTnpnU2NvN3k5QnNtSDFHaWZ5U2VYR1B1dVljdjJ6UTBFRXROd292aDYxaXd4YzloVmdYRTMzQkhIX2JZdHZBWV9CLTNJZzQ5NTFwZ3FIU1pZaUxGdVY2WDdiN3JKQkp5ZmZxVjM0UHFJTmRZdEU4ZnI5empfSFNzblZCN3ZfUDg?oc=5",
-      "medio": "Por Esto!",
-      "fecha": "2026-12-28T10:10:00.000Z",
-      "resumen": "El presidente de Brasil, Lula da Silva, prepara una carta abierta al Consejo de Seguridad de la ONU ante la falta de respuesta del organismo al ataque estadounidense contra Cuba.",
-      "imagen": "http://www.bing.com/th?id=ONUT.CEa9woFfAUX6xLxdIbV5qw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "El Consejo de Seguridad de ONU se reunirá este martes para abordar el ataque de EE. UU. a Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUtxMDRXeFFqQ2pBR1NjekprV3FQR2lwbUsyV3dDTklJaXNTTXlfTm5SOFFwcFFiakVGN04zcUNfWEpHQ3FVOFBibTFISE1xUnc5Xy04aWVPOWE3eTZCMXM1NWFqNF9CNDhzZG9yR1UzbTIwbVdXUi1uT29ZbFhqLTVVWW5zVkFtWlZWYVRJZmktWEZSWDBzRGZWZkFyQW56OVlhdWdSQ0dNOGNzUlhWdjFLdUxQUVhKNF9r?oc=5",
-      "medio": "France 24",
-      "fecha": "2026-12-28T08:25:55.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "‘El reto es regular uso de drones y garantizar protección de civiles’: Mauricio Gaona, embajador de Colombia ante la ONU",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORjRQRnN0WXlMYVNaanZTUnBGc0YzandQQUYxN0hpaXdSWFBuYThYTU5Zbmk0djFyMWxiZDhVTXVZZmowUXNQRFFUcEt2US02dEZqT2RFVEw3TVlKWlRKR3BJbE94TzVLa0ZSTFdIY04zUWk0SVJLWUc3VnpBR2FXdHp2LXdVRGRlQmhDaTc5b1I2LVNxakVzU1hiNFVYSHVzVDZTeUVBQzZuamtxZ05JamlkVlFuMnRqQlR2UFZoQUt1X1pSMEtQQU5KTWRlZG55WnN3cklpUHp5WGhZc0h6RXpoZEgxYjJwcFItZzZiTUhwY3RFUEpHUzVpSdIBgAJBVV95cUxNU3Q4ZzRJLWlCRTk3QzRuaVd1N2ZvLW00Q2R0R1VtR3FUeWJZUVRheko0WWtXeUJJOHdoSVg3VWREZ1prbmE1LTVtdXZ5cTE5R2l3MXNEd1hXTlNOcDBqQklhMERDU0F0dUtXenJ4M1dUQU55UWcyS011WXE2eVlhUmkyVHhGRmZMazRDTmxkZnhNSkdRMWZGTk5ZX1NUcG5tR096aXBhekZEcDlhTUs4WVhPMjRCZE9CV05GajEwd2hrRFQwS3k5RzNsT1RjRU9DbGd4Vm9WbldJWUdPaTdOaE05NVFYa2tqY0c3TXBkV2JVTXNHNlJFbl9NdFlkV2s0?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-28T03:01:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "‘Pensar que se necesita otro candidato latinoamericano no corresponde al consenso alcanzado por Celac’: Mauricio Gaona sobre María Ángela Holguín",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORjRQRnN0WXlMYVNaanZTUnBGc0YzandQQUYxN0hpaXdSWFBuYThYTU5Zbmk0djFyMWxiZDhVTXVZZmowUXNQRFFUcEt2US02dEZqT2RFVEw3TVlKWlRKR3BJbE94TzVLa0ZSTFdIY04zUWk0SVJLWUc3VnpBR2FXdHp2LXdVRGRlQmhDaTc5b1I2LVNxakVzU1hiNFVYSHVzVDZTeUVBQzZuamtxZ05JamlkVlFuMnRqQlR2UFZoQUt1X1pSMEtQQU5KTWRlZG55WnN3cklpUHp5WGhZc0h6RXpoZEgxYjJwcFItZzZiTUhwY3RFUEpHUzVpSdIBgAJBVV95cUxNU3Q4ZzRJLWlCRTk3QzRuaVd1N2ZvLW00Q2R0R1VtR3FUeWJZUVRheko0WWtXeUJJOHdoSVg3VWREZ1prbmE1LTVtdXZ5cTE5R2l3MXNEd1hXTlNOcDBqQklhMERDU0F0dUtXenJ4M1dUQU55UWcyS011WXE2eVlhUmkyVHhGRmZMazRDTmxkZnhNSkdRMWZGTk5ZX1NUcG5tR096aXBhekZEcDlhTUs4WVhPMjRCZE9CV05GajEwd2hrRFQwS3k5RzNsT1RjRU9DbGd4Vm9WbldJWUdPaTdOaE05NVFYa2tqY0c3TXBkV2JVTXNHNlJFbl9NdFlkV2s0?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-28T03:01:00.000Z",
-      "resumen": "",
-      "imagen": ""
-    },
-    {
-      "titulo": "Regulación de drones y civiles en la ONU: Mauricio Gaona",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0Y1RSdEFDYkhTV2d0aWNMclNIYzlxdTdYa05VN1ZPU29pd1UwRkJlWFc2eTh3ZlZSUG82dmZJWFFkTjFtSGh1bHRiQWJ4aE10NmU5blYyVGdXZkRtTmtTLWFUbWRkVmphY1E1azIwTHM4WmdH?oc=5",
-      "medio": "Estrella Digital Colombia",
-      "fecha": "2026-12-27T19:01:00.000Z",
-      "resumen": "El escenario global actual enfrenta desafíos sin precedentes donde la innovación armamentística supera con creces la velocidad de los tratados in ...",
-      "imagen": "http://www.bing.com/th?id=ONUT.f3uQFScn_ayHoyDifKb4Vg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Rusia y China piden reunión de la ONU para este martes por ataque a Cuba",
-      "url": "https://www.vanguardia.com/mundo/2026/12/28/rusia-y-china-piden-reunion-de-la-onu-para-este-martes-por-ataque-a-cuba/",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-27T16:00:00.000Z",
-      "resumen": "La sesión tendrá lugar este martes en medio de los reclamos de Cuba contra Washington por la operación militar en una instalación del puerto de La Habana.",
-      "imagen": "http://www.bing.com/th?id=ONUT.JFRt9MF86Tmlje6fhDGasA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Latinoamérica condena el ataque de EE.UU. a Cuba y cuestiona la inacción de la ONU",
-      "url": "https://www.lavozdemichoacan.com.mx/mundo/latinoamerica/latinoamerica-condena-ataque-eeuu-cuba-cuestiona-inaccion-onu-2026/",
-      "medio": "La Voz de Michoacán",
-      "fecha": "2026-12-27T16:00:00.000Z",
-      "resumen": "Gobiernos latinoamericanos condenaron el ataque de EE. UU. a Cuba y cuestionaron a la ONU, mientras Argentina y Colombia respaldaron la ofensiva.",
-      "imagen": "http://www.bing.com/th?id=ONUT.z56YN899jd7mS9QrXrmV5g&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "ONU: vetar o liderar",
-      "url": "https://gda.com/detalle-de-la-noticia/?article=6260794",
-      "medio": "gda",
-      "fecha": "2026-12-26T16:00:00.000Z",
-      "resumen": "Naciones Unidas atraviesa un momento muy complejo. Existe un amplio consenso sobre su importancia, pero también sobre su ineficacia en algunas áreas, sobre todo, en su misión principal: garantizar la ...",
-      "imagen": ""
-    },
-    {
-      "titulo": "\"Más de 2,6 millones de personas afectadas en 2026 por escalada del conflicto en Colombia\": ONU",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFNjVnI3M0p4eVRvaGF6RDhhdk55dlVocmxUTnkwcF9jcFU3R2FOdXNiMU1VMkVLY3U4ODRVcVZUamhza0JobnF3cE04RjBIanI2cXpVeGVwZm1rQjRoOF9MZmJhNTJFMlVZRnRWeXBzNEFYa0hkU3NKMW9fRjVrWDJMNEtvQS1tX2Rz0gGLAUFVX3lxTFBZWTJEMC1KZkpiSzFsU0hfRXhjQmNxeW5hNlJxdzZpSy0xNldZTXY2T2N1QmhCNjQ4OE1wTDE4WHIzZE1OTTZJNVZNVHI5OTNpUzZhR1EyUG1ndzM5VWszazl2aWp6Sl9XNFp5VGo5VXV5TjFwaUMwNnZ0WUh1WHRlbk8zeEJwS3RDS00?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-12-26T10:13:08.000Z",
-      "resumen": "",
-      "imagen": ""
+      "titulo": "Mauricio Gaona enciende la ONU con dura respuesta a Cuba: \"Nuestro lugar es la democracia\"",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHNpQ3NHS3F6eWt0VXhoRW12dEhFanBwQUpqNFdqNVIzYnRBMUpTb2x2MExCeW9TazlhS2ZHUnJnN2lNckZLZ0ZwTFlqd0dxRk5WX0o5ZUQxTVhTNlJzdThhSlNXQWxRendxbnFaNksxM01kZ0FaN0M2LVo0TFJYS3YxZ0U2bVhFSXdVaG0wNnBhTVVGbmxyY3g2S3BfZ3BZV3c?oc=5",
+      "medio": "Minuto60",
+      "fecha": "2026-12-29T04:36:00.000Z",
+      "resumen": "EE. UU. fue blanco de duras críticas en una reunión de urgencia del Consejo de Seguridad de la ONU, dominada por las condenas de Rusia y China.",
+      "imagen": "http://www.bing.com/th?id=ONUT.ia-GSiZxzCKivvFTZYaGFg&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [
